@@ -364,6 +364,25 @@ def fred_last(series):
     return num(rows[-1][1])
 
 
+def treasury_2y():
+    """美國財政部每日殖利率曲線（FRED 從 GitHub 常連不上時用）。"""
+    r = S.get(f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{TODAY.year}/all",
+              params={"type": "daily_treasury_yield_curve", "field_tdr_date_value": str(TODAY.year), "page": "", "_format": "csv"}, timeout=60)
+    r.raise_for_status()
+    rows = list(csv.DictReader(io.StringIO(r.text)))
+    if not rows:
+        raise RuntimeError("財政部殖利率沒有資料")
+    return num(rows[0].get("2 Yr"))
+
+
+def us2y():
+    try:
+        return treasury_2y()
+    except Exception as e:  # noqa: BLE001
+        log(f"財政部 2 年債失敗（{e}），改用 FRED")
+        return fred_last("DGS2")
+
+
 # ---------------- 新聞 ----------------
 POS = ("大漲", "上漲", "反彈", "收紅", "創高", "新高", "買超", "回升", "升值", "利多", "走強", "攻上")
 NEG = ("大跌", "下跌", "重挫", "收黑", "崩", "賣超", "下修", "貶值", "利空", "走弱", "跌破", "失守")
@@ -654,10 +673,10 @@ def main():
             I[key] = q[0]
             I["rates_date"] = f"{q[3]} 美股"
             rates.append(dict(id="rates", group="美國公債與美元", item=nm, long=None, short=None, value=round(q[0], 2), unit=u, note=f"{q[2]:+.2f}", asof=I["rates_date"]))
-    y2 = safe("美 2 年債", lambda: fred_last("DGS2"))
+    y2 = safe("美 2 年債", us2y)
     if y2 is not None:
         I["us2y"] = y2
-        rates.append(dict(id="rates", group="美國公債與美元", item="美 2 年債（FRED）", long=None, short=None, value=y2, unit="%", note="", asof=I.get("rates_date", "—")))
+        rates.append(dict(id="rates", group="美國公債與美元", item="美 2 年債", long=None, short=None, value=y2, unit="%", note="", asof=I.get("rates_date", "—")))
         if I.get("us10y"):
             rates.append(dict(id="rates", group="美國公債與美元", item="10 年減 2 年利差", long=None, short=None, value=round((I["us10y"] - y2) * 100), unit="基點", note="", asof=I.get("rates_date", "—")))
     if rates:
