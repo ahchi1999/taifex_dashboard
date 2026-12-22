@@ -1,0 +1,35 @@
+name: 每日更新儀表板
+
+on:
+  schedule:
+    - cron: "50 8 * * 1-5"    # 台北 16:50：日盤、法人、P/C、融資
+    - cron: "40 22 * * 1-5"   # 台北隔天 06:40：夜盤、美股
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: 抓資料
+        run: python collector/collect.py
+      - name: 存檔
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git commit -m "更新資料 $(TZ=Asia/Taipei date +%Y-%m-%d_%H%M)" || echo "沒有變更"
+          git pull --rebase -q || true
+          git push

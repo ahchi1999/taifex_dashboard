@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>台指期看盤儀表板</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{--bg:#f6f4ef;--panel:#fff;--fg:#1f2328;--muted:#6b6f76;--line:#e4e0d8;--up:#c8453f;--down:#1f8a5a;--mid:#b8862b;--accent:#2f5fb3;--soft:#f0ede6}
+@media (prefers-color-scheme:dark){:root{--bg:#17181a;--panel:#212326;--fg:#ececec;--muted:#9da1a8;--line:#34373b;--soft:#2a2c30;--accent:#7fa6ef}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 0}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;max-width:1100px;margin:0 auto}
+h1{font-size:19px;font-weight:600;margin:0}
+.upd{font-size:12px;color:var(--muted)}
+nav.tabs{display:flex;gap:4px;max-width:1100px;margin:8px auto 0;overflow-x:auto}
+nav.tabs button{border:0;background:none;color:var(--muted);font:inherit;padding:8px 12px;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+nav.tabs button.on{color:var(--fg);border-bottom-color:var(--accent);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:16px 16px calc(90px + env(safe-area-inset-bottom))}
+section.tab{display:none;flex-direction:column;gap:14px}section.tab.on{display:flex}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{font-size:15px;margin:0 0 10px;font-weight:600}
+.muted{color:var(--muted)}.small{font-size:12px}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.kpi .v{font-size:26px;font-variant-numeric:tabular-nums;font-weight:600}
+.kpi .k{font-size:12px;color:var(--muted)}
+.score{display:flex;align-items:center;gap:16px}
+.dot{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-size:22px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--soft)}
+.chip.up{border-color:var(--up)}.chip.down{border-color:var(--down)}
+.sig{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sig:last-child{border-bottom:0}
+.badge{font-size:13px;padding:3px 10px;border-radius:999px;font-weight:600;white-space:nowrap;align-self:start}
+.b-up{background:color-mix(in srgb,var(--up) 15%,transparent);color:var(--up)}
+.b-down{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
+.b-mid{background:var(--soft);color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--muted);font-weight:500;font-size:12px;border-bottom:1px solid var(--line);padding:6px 8px}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{overflow-x:auto}
+.ind{border-bottom:1px solid var(--line);padding:10px 0;cursor:pointer}
+.ind:last-child{border-bottom:0}
+.ind .row{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center}
+.ind .name{font-weight:500}.ind .val{font-variant-numeric:tabular-nums;text-align:right}
+.ind .more{display:none;margin-top:8px}.ind.open .more{display:block}
+.spark{display:block;width:100%;height:56px}
+.news a{color:inherit;text-decoration:none}.news a:hover{text-decoration:underline}
+.news li{padding:8px 0;border-bottom:1px solid var(--line);list-style:none}
+.news ul{padding:0;margin:0}
+.tag{font-size:11px;padding:1px 7px;border-radius:999px;margin-right:6px;border:1px solid var(--line)}
+.warn{font-size:12px;color:var(--mid)}
+svg text{fill:var(--muted);font-size:11px}
+@media (max-width:700px){
+  nav.tabs{display:none}
+  .bottom{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:6}
+  .bottom button{border:0;background:none;color:var(--muted);font:inherit;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 6px}
+  .bottom button span{font-size:18px;line-height:1}
+  .bottom button.on{color:var(--accent);font-weight:600}
+}
+@media (min-width:701px){.bottom{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>台指期看盤儀表板</h1><span class="upd" id="upd"></span></div>
+  <nav class="tabs" id="tabs"></nav>
+</header>
+<main>
+  <section class="tab" id="t-home">
+    <div class="card">
+      <div class="score"><div class="dot" id="dot"></div>
+        <div><div style="font-size:18px;font-weight:600" id="scoreText"></div><div class="small muted" id="counts"></div></div></div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="card"><h2>回測訊號</h2><div id="homeSignals"></div></div>
+    <div class="grid" id="kpis"></div>
+    <div class="card"><h2>今天摘要</h2><p id="lead" style="margin:0"></p><div id="segs" class="small muted" style="margin-top:8px"></div></div>
+    <p class="small muted">紅色偏多、綠色偏空。只整理公開資料，不是買賣建議；進出場請自己確認後操作。</p>
+  </section>
+
+  <section class="tab" id="t-signals">
+    <div class="card"><h2>回測選出的三個訊號</h2><div id="sigList"></div></div>
+    <div class="card"><h2>加權指數與 60 日線</h2><div id="chartMa"></div></div>
+    <div class="card"><h2>P/C 未平倉比（≥ 100% 偏多、< 70% 偏空）</h2><div id="chartPc"></div></div>
+    <p class="small muted">回測期間 2008 年起，報酬用加權指數計算、每筆扣約 16 點成本，訊號出現隔天才進場。過去績效不代表未來。</p>
+  </section>
+
+  <section class="tab" id="t-news">
+    <div class="card"><h2>摘要</h2><p id="lead2" style="margin:0"></p><div id="segs2" class="small" style="margin-top:8px"></div></div>
+    <div class="card"><h2>未來一週要看</h2><div id="watch"></div></div>
+    <div class="card news"><h2>新聞標題</h2><ul id="newsList"></ul>
+      <p class="small muted">標題來自 Google 新聞，偏多／偏空標籤是依標題關鍵字自動判斷，不列入計分。</p></div>
+  </section>
+
+  <section class="tab" id="t-ind">
+    <div class="card"><h2>13 項指標（點開看細項與走勢）</h2><div id="indList"></div></div>
+  </section>
+
+  <section class="tab" id="t-fut">
+    <div class="grid" id="futKpi"></div>
+    <div class="card"><h2>微台各月份</h2><div class="wrap"><table><thead><tr><th>月份</th><th>時段</th><th class="num">收盤</th><th class="num">漲跌</th><th class="num">最高</th><th class="num">最低</th><th class="num">成交量</th><th class="num">未平倉</th></tr></thead><tbody id="futRows"></tbody></table></div><p class="small muted" id="futNote"></p></div>
+  </section>
+
+  <section class="tab" id="t-cal">
+    <div class="card"><h2>接下來的事件</h2><div class="wrap"><table><thead><tr><th>日期</th><th>事件</th><th>類別</th><th>日期確定</th></tr></thead><tbody id="evRows"></tbody></table></div></div>
+    <div class="card"><h2>資料抓取狀態</h2><div id="runInfo" class="small"></div></div>
+  </section>
+</main>
+<nav class="bottom" id="bottom"></nav>
+
+<script>
+const TABS = [["home","總覽","◎"],["signals","訊號","↗"],["news","新聞","☰"],["ind","指標","▦"],["fut","期貨","≋"],["cal","行事曆","▣"]];
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const nf = (v, d = 2) => v === null || v === undefined ? "—" : Number(v).toLocaleString("en-US", {maximumFractionDigits: d});
+const sg = (v, d = 0) => v === null || v === undefined ? "—" : (v > 0 ? "+" : "") + nf(v, d);
+const cls = (s) => s > 0 ? "up" : (s < 0 ? "down" : "flat");
+const word = (s) => s > 0 ? "偏多" : (s < 0 ? "偏空" : "中性");
+const STATE_CLS = {"偏多": "b-up", "多頭": "b-up", "衝上30": "b-up", "偏空": "b-down", "出場": "b-down"};
+
+function show(id) {
+  if (!TABS.some(([t]) => t === id)) id = "home";
+  TABS.forEach(([t]) => { $("t-" + t).classList.toggle("on", t === id); });
+  document.querySelectorAll("[data-tab]").forEach((b) => b.classList.toggle("on", b.dataset.tab === id));
+  history.replaceState(null, "", "#" + id); window.scrollTo(0, 0);
+}
+TABS.forEach(([id, name, icon]) => {
+  const a = el("button", "", name); a.dataset.tab = id; a.onclick = () => show(id); $("tabs").appendChild(a);
+  const b = el("button"); b.dataset.tab = id; b.onclick = () => show(id);
+  b.append(el("span", "", icon), document.createTextNode(name)); $("bottom").appendChild(b);
+});
+
+async function load(name) {
+  const r = await fetch("data/" + name + ".json?t=" + Date.now(), {cache: "no-store"});
+  if (!r.ok) throw new Error(name); return r.json();
+}
+
+function line(points, opts = {}) {
+  // points: [{x: label, y: value}]; opts: bands [{y, color, label}], series2
+  const w = opts.w || 640, h = opts.h || 180, pl = 48, pr = 10, pt = 10, pb = 22;
+  const all = points.map((p) => p.y).concat((opts.series2 || []).map((p) => p.y)).concat((opts.bands || []).map((b) => b.y)).filter((v) => v !== null);
+  if (points.length < 2) return "<p class='small muted'>資料還不夠畫圖</p>";
+  let lo = Math.min(...all), hi = Math.max(...all); const pad = (hi - lo) * 0.08 || 1; lo -= pad; hi += pad;
+  const X = (i) => pl + i * (w - pl - pr) / (points.length - 1), Y = (v) => pt + (h - pt - pb) * (1 - (v - lo) / (hi - lo));
+  let s = `<svg viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="${opts.label || ""}">`;
+  [lo + pad, (lo + hi) / 2, hi - pad].forEach((v) => { s += `<line x1="${pl}" x2="${w - pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pl - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v, v > 1000 ? 0 : 1)}</text>`; });
+  (opts.bands || []).forEach((b) => { s += `<line x1="${pl}" x2="${w - pr}" y1="${Y(b.y)}" y2="${Y(b.y)}" stroke="${b.color}" stroke-dasharray="4 3"/><text x="${w - pr}" y="${Y(b.y) - 3}" text-anchor="end" style="fill:${b.color}">${b.label}</text>`; });
+  const path = (ps, color, wd) => { const pts = ps.map((p, i) => p.y === null ? null : `${X(i)},${Y(p.y)}`).filter(Boolean); return `<polyline fill="none" stroke="${color}" stroke-width="${wd}" points="${pts.join(" ")}"/>`; };
+  if (opts.series2) s += path(opts.series2, "var(--mid)", 1.5);
+  s += path(points, "var(--accent)", 2);
+  const step = Math.max(1, Math.floor(points.length / 5));
+  points.forEach((p, i) => { if (i % step === 0 || i === points.length - 1) s += `<text x="${X(i)}" y="${h - 6}" text-anchor="middle">${p.x.slice(5).replace("-", "/")}</text>`; });
+  const last = points[points.length - 1]; s += `<circle cx="${X(points.length - 1)}" cy="${Y(last.y)}" r="3.5" fill="var(--accent)"/>`;
+  return s + "</svg>";
+}
+
+function badge(state) { return el("span", "badge " + (STATE_CLS[state] || "b-mid"), state); }
+
+function renderSignals(target, rows, full) {
+  target.innerHTML = "";
+  rows.forEach((s) => {
+    const d = el("div", "sig");
+    const left = el("div");
+    left.append(el("div", "", s.name), el("div", "small muted", s.value + "（" + s.asof + "）"));
+    if (full) left.append(el("div", "small", s.action), el("div", "small muted", s.rule));
+    else left.append(el("div", "small", s.action));
+    d.append(left, badge(s.state)); target.appendChild(d);
+  });
+}
+
+(async function main() {
+  let ind, sig, fut, det, hist, ev, news, run;
+  try {
+    [ind, sig, fut, det, hist, ev, news, run] = await Promise.all(["indicators", "signals", "futures", "details", "history", "events", "news", "run"].map(load));
+  } catch (e) { document.querySelector("main").innerHTML = "<p>資料讀取失敗，請稍後重新整理。</p>"; return; }
+  $("upd").textContent = "更新：" + ind.updated;
+  const H = {}; hist.rows.forEach((r) => { (H[r.id] = H[r.id] || []).push(r); });
+
+  // 總覽
+  const score = ind.score, lab = score >= 3 ? 1 : (score <= -3 ? -1 : 0);
+  $("dot").textContent = sg(score); $("dot").style.background = lab > 0 ? "var(--up)" : (lab < 0 ? "var(--down)" : "var(--mid)");
+  $("scoreText").textContent = "綜合 " + sg(score) + "，" + word(lab);
+  const sigs = ind.rows.map((r) => r.signal);
+  $("counts").textContent = `偏多 ${sigs.filter((s) => s > 0).length} 項、偏空 ${sigs.filter((s) => s < 0).length} 項、中性 ${sigs.filter((s) => s === 0).length} 項（≥ +3 偏多、≤ −3 偏空）`;
+  ind.rows.forEach((r) => $("chips").appendChild(el("span", "chip " + cls(r.signal), r.name + "：" + word(r.signal))));
+  renderSignals($("homeSignals"), sig.rows, false);
+  const near = fut.rows.find((r) => r.slot === "日盤近月"), night = fut.rows.find((r) => r.slot === "夜盤近月");
+  const tx = H.taiex || [], txl = tx[tx.length - 1], txp = tx[tx.length - 2];
+  const kpi = (k, v, sub, c) => { const d = el("div", "card kpi"); d.append(el("div", "k", k), el("div", "v", v), el("div", "small " + (c || ""), sub)); return d; };
+  if (txl) $("kpis").appendChild(kpi("加權指數 " + txl.date.slice(5).replace("-", "/"), nf(txl.value, 0), txp ? sg(txl.value - txp.value) + " 點" : "", txp ? cls(txl.value - txp.value) : ""));
+  if (near) $("kpis").appendChild(kpi("微台日盤近月 " + near.month, nf(near.close, 0), sg(near.chg) + " 點", cls(near.chg)));
+  if (night) $("kpis").appendChild(kpi("最近夜盤 " + night.month, nf(night.close, 0), sg(night.chg) + " 點", cls(night.chg)));
+  const lead = news.rows.find((r) => r.kind === "lead");
+  $("lead").textContent = lead ? lead.text : "—"; $("lead2").textContent = lead ? lead.text : "—";
+  news.rows.filter((r) => r.kind === "seg").forEach((r) => {
+    [$("segs"), $("segs2")].forEach((t) => { const p = el("div"); p.append(el("b", "", r.title + "："), document.createTextNode(r.text)); t.appendChild(p); });
+  });
+
+  // 訊號
+  renderSignals($("sigList"), sig.rows, true);
+  const tx120 = tx.slice(-120), ma = tx120.map((p) => { const i = tx.indexOf(p); if (i < 59) return {x: p.date, y: null}; const w = tx.slice(i - 59, i + 1); return {x: p.date, y: w.reduce((a, b) => a + b.value, 0) / 60}; });
+  $("chartMa").innerHTML = line(tx120.map((p) => ({x: p.date, y: p.value})), {series2: ma, label: "加權指數與 60 日線"}) + "<p class='small muted'>藍線：加權指數；黃線：60 日均線</p>";
+  const pc = (H.pc || []).slice(-120);
+  $("chartPc").innerHTML = line(pc.map((p) => ({x: p.date, y: p.value})), {bands: [{y: 100, color: "var(--up)", label: "100%"}, {y: 70, color: "var(--down)", label: "70%"}], label: "P/C 未平倉比"});
+
+  // 新聞
+  const watch = news.rows.filter((r) => r.kind === "watch");
+  $("watch").innerHTML = "";
+  if (!watch.length) $("watch").appendChild(el("p", "small muted", "未來一週沒有排定的大事件。"));
+  watch.forEach((w) => { const p = el("div", "small"); p.append(el("b", "", w.title), document.createTextNode("　" + w.text)); $("watch").appendChild(p); });
+  news.rows.filter((r) => r.kind === "news").forEach((n) => {
+    const li = el("li"); const tag = el("span", "tag " + (n.impact === "偏多" ? "up" : n.impact === "偏空" ? "down" : "flat"), n.impact);
+    const a = el("a", "", n.title); a.href = n.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    li.append(tag, a, el("div", "small muted", (n.source || "") + "　" + (n.date || ""))); $("newsList").appendChild(li);
+  });
+
+  // 指標
+  ind.rows.forEach((r) => {
+    const d = el("div", "ind"); const row = el("div", "row");
+    const left = el("div"); left.append(el("div", "name", r.name), el("div", "small muted", r.detail));
+    const v = r.value === null ? "—" : nf(r.value) + (r.unit === "%" ? "%" : r.unit ? " " + r.unit : "");
+    row.append(left, el("div", "val", v), badge(word(r.signal)));
+    const more = el("div", "more small");
+    more.append(el("div", "muted", "資料時間：" + r.asof + "　規則：" + r.rule));
+    const hp = (H[r.id] || []).slice(-60);
+    if (hp.length > 2) { const s = el("div"); s.innerHTML = line(hp.map((p) => ({x: p.date, y: p.value})), {h: 120, label: r.name + "走勢"}); more.appendChild(s); }
+    const rows = det.rows.filter((x) => x.id === r.id);
+    const groups = [...new Set(rows.map((x) => x.group))];
+    groups.forEach((g) => {
+      const gr = rows.filter((x) => x.group === g); const hasLS = gr.some((x) => x.long !== null && x.long !== undefined);
+      const t = el("table"); t.innerHTML = `<thead><tr><th>${g}</th>${hasLS ? "<th class='num'>多</th><th class='num'>空</th>" : ""}<th class='num'>${hasLS ? "淨額" : "數值"}</th><th>說明</th></tr></thead>`;
+      const tb = el("tbody");
+      gr.forEach((x) => { const tr = el("tr"); tr.append(el("td", "", x.item));
+        if (hasLS) { tr.append(el("td", "num", nf(x.long, 0)), el("td", "num", nf(x.short, 0))); }
+        tr.append(el("td", "num " + (hasLS ? cls(x.value) : ""), nf(x.value) + (x.unit && x.unit !== "口" ? " " + x.unit : "")), el("td", "muted", (x.note || "") + (x.asof ? "（" + x.asof + "）" : ""))); tb.appendChild(tr); });
+      t.appendChild(tb); const w = el("div", "wrap"); w.style.marginTop = "8px"; w.appendChild(t); more.appendChild(w);
+    });
+    d.append(row, more); d.onclick = (e) => { if (!e.target.closest("a")) d.classList.toggle("open"); };
+    $("indList").appendChild(d);
+  });
+
+  // 期貨
+  if (near) $("futKpi").appendChild(kpi("日盤近月 " + near.month + "（" + near.date + "）", nf(near.close, 0), sg(near.chg) + " 點", cls(near.chg)));
+  if (night) $("futKpi").appendChild(kpi("夜盤 " + night.month + "（" + night.date + "）", nf(night.close, 0), sg(night.chg) + " 點", cls(night.chg)));
+  fut.rows.forEach((r) => { const tr = el("tr");
+    [[r.month + (r.slot ? "（" + r.slot.slice(2) + "）" : "")], [r.session], [nf(r.close, 0), "num"], [sg(r.chg), "num " + cls(r.chg)], [nf(r.high, 0), "num"], [nf(r.low, 0), "num"], [nf(r.volume, 0), "num"], [nf(r.oi, 0), "num"]]
+      .forEach(([t, c]) => tr.appendChild(el("td", c || "", t))); $("futRows").appendChild(tr); });
+  $("futNote").textContent = night ? night.note : "";
+
+  // 行事曆
+  ev.rows.forEach((r) => { const tr = el("tr"); [[r.date], [r.event], [r.kind, "muted"], [r.sure, "muted"]].forEach(([t, c]) => tr.appendChild(el("td", c || "", t))); $("evRows").appendChild(tr); });
+  $("runInfo").innerHTML = "";
+  $("runInfo").appendChild(el("div", "", "這次執行：" + run.updated + "（台北時間）"));
+  $("runInfo").appendChild(el("div", run.failed.length ? "warn" : "muted", run.failed.length ? "沒抓到 " + run.failed.length + " 項（沿用上次數值）：" : "全部抓取成功"));
+  run.failed.forEach((f) => $("runInfo").appendChild(el("div", "warn", "・" + f)));
+
+  show((location.hash || "#home").slice(1).replace(/[^a-z]/g, "") || "home");
+})();
+</script>
+</body>
+</html>
