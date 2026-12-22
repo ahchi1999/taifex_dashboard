@@ -156,35 +156,71 @@ def get_futures():
 CONTRACTS = (("臺股期貨", "大台"), ("小型臺指期貨", "小台"), ("微型臺指期貨", "微台"))
 
 
+def inst_rows_taifex():
+    rows = []
+    for cid in ("TXF", "MXF", "TMF"):
+        rows += taifex_csv("/cht/3/futContractsDateDown", {"commodityId": cid}, days=12)
+    if not rows:
+        raise RuntimeError("期交所三大法人下載沒有資料")
+    out = []
+    for r in rows:
+        out.append(dict(date=iso(col(r, "日期")), name=(col(r, "商品名稱") or "").strip(), who=(col(r, "身份別") or "").strip(),
+                        long=num(col(r, "多方未平倉口數")), short=num(col(r, "空方未平倉口數")), net=num(col(r, "多空未平倉口數淨額"))))
+    return out
+
+
+FINMIND_NAMES = {"TX": "臺股期貨", "MTX": "小型臺指期貨", "TMF": "微型臺指期貨"}
+FINMIND_WHO = {"外資": "外資", "Foreign": "外資", "投信": "投信", "Investment": "投信", "自營": "自營商", "Dealer": "自營商"}
+
+
+def inst_rows_finmind():
+    out = []
+    start = (TODAY - timedelta(days=14)).isoformat()
+    for fid, name in FINMIND_NAMES.items():
+        r = S.get("https://api.finmindtrade.com/api/v4/data", params={"dataset": "TaiwanFuturesInstitutionalInvestors", "data_id": fid,
+                                                                      "start_date": start, "end_date": TODAY.isoformat()}, timeout=60)
+        r.raise_for_status()
+        for x in r.json().get("data") or []:
+            who = next((v for k, v in FINMIND_WHO.items() if k in str(x["institutional_investors"])), None)
+            if not who:
+                continue
+            lo, sh = x["long_open_interest_balance_volume"], x["short_open_interest_balance_volume"]
+            out.append(dict(date=x["date"], name=name, who=who, long=lo, short=sh, net=lo - sh))
+    if not out:
+        raise RuntimeError("FinMind 三大法人也沒有資料")
+    return out
+
+
 def get_institutional():
-    rows = taifex_csv("/cht/3/futContractsDateDown", {}, days=12)
+    try:
+        rows, src = inst_rows_taifex(), "期交所"
+    except Exception as e:  # noqa: BLE001
+        log(f"期交所三大法人失敗（{e}），改用 FinMind")
+        rows, src = inst_rows_finmind(), "FinMind"
 
     def series(name, who):
-        rs = [r for r in rows if (col(r, "商品名稱") or "").strip() == name and (col(r, "身份別") or "").strip().startswith(who)]
-        return sorted(rs, key=lambda r: col(r, "日期"))
+        return sorted([r for r in rows if r["name"] == name and r["who"].startswith(who)], key=lambda r: r["date"])
 
     fx = series("臺股期貨", "外資")
     last, prev = fx[-1], fx[-2]
-    d = col(last, "日期")
-    f_net = num(col(last, "多空未平倉口數淨額"))
-    f_chg = f_net - num(col(prev, "多空未平倉口數淨額"))
+    d = last["date"]
+    f_net, f_chg = last["net"], last["net"] - prev["net"]
     det, tmf_net = [], 0.0
     for name, short in CONTRACTS:
         for who in ("外資", "投信", "自營商"):
             rs = series(name, who)
-            cur = [r for r in rs if col(r, "日期") == d]
+            cur = [r for r in rs if r["date"] == d]
             if not cur:
                 continue
             r = cur[-1]
-            net = num(col(r, "多空未平倉口數淨額"))
-            p = [x for x in rs if col(x, "日期") < d]
-            chg = net - num(col(p[-1], "多空未平倉口數淨額")) if p else None
-            det.append(dict(id="foi", group=f"{short}未平倉", item=who, long=num(col(r, "多方未平倉口數")), short=num(col(r, "空方未平倉口數")),
-                            value=net, unit="口", note="" if chg is None else f"較前日 {chg:+,.0f} 口", asof=iso(d)))
+            p = [x for x in rs if x["date"] < d]
+            chg = r["net"] - p[-1]["net"] if p else None
+            det.append(dict(id="foi", group=f"{short}未平倉", item=who, long=r["long"], short=r["short"], value=r["net"], unit="口",
+                            note="" if chg is None else f"較前日 {chg:+,.0f} 口", asof=d))
             if short == "微台":
-                tmf_net += net or 0
-    log(f"三大法人期貨：{d}")
-    return iso(d), int(f_net), int(f_chg), tmf_net, det
+                tmf_net += r["net"] or 0
+    log(f"三大法人期貨：{d}（{src}）")
+    return d, int(f_net), int(f_chg), tmf_net, det
 
 
 def get_pc():
@@ -321,7 +357,7 @@ def last2(sym):
 
 
 def fred_last(series):
-    r = S.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": series}, timeout=30)
+    r = S.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": series, "cosd": (TODAY - timedelta(days=30)).isoformat()}, timeout=90)
     r.raise_for_status()
     rows = [x.split(",") for x in r.text.strip().splitlines()[1:]]
     rows = [x for x in rows if num(x[1]) is not None]
