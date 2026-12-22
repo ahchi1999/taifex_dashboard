@@ -1,0 +1,20 @@
+{
+"updated": "2026-12-22 08:11",
+"failed": [
+"三大法人期貨：IndexError list index out of range",
+"美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
+],
+"log": [
+"08:11:51 加權指數：到 2026-12-21，96 天",
+"08:11:51 期貨行情 TMF：日盤 2026/12/21，6 個月份",
+"08:11:52 /cht/3/futContractsDateDown 2026-12-10~2026-12-22 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"08:11:52 [失敗] 三大法人期貨：IndexError list index out of range",
+"08:11:52 P/C 比：2026-12-21",
+"08:11:54 選擇權最大未平倉：2026/12/21 202701",
+"08:11:55 前十大交易人：2026-12-21",
+"08:11:56 外資現貨：2026-12-21",
+"08:11:56 融資餘額：2026-12-21",
+"08:12:27 [失敗] 美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
+"08:12:29 新聞：12 則"
+]
+}
