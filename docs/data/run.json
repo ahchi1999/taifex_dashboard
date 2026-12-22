@@ -1,19 +1,21 @@
 {
-"updated": "2026-12-22 08:16",
-"failed": [],
+"updated": "2026-12-23 00:11",
+"failed": [
+"新聞：HTTPError 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E6%8C%87%E6%9C%9F%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+],
 "log": [
-"08:16:55 加權指數：到 2026-12-21，96 天",
-"08:16:56 期貨行情 TMF：日盤 2026/12/21，6 個月份",
-"08:16:56 /cht/3/futContractsDateDown 2026-12-10~2026-12-22 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"08:16:56 /cht/3/futContractsDateDown 2026-12-10~2026-12-22 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"08:16:57 /cht/3/futContractsDateDown 2026-12-10~2026-12-22 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"08:16:57 期交所三大法人失敗（期交所三大法人下載沒有資料），改用 FinMind",
-"08:16:58 三大法人期貨：2026-12-21（FinMind）",
-"08:16:58 P/C 比：2026-12-21",
-"08:17:00 選擇權最大未平倉：2026/12/21 202701",
-"08:17:01 前十大交易人：2026-12-21",
-"08:17:02 外資現貨：2026-12-21",
-"08:17:02 融資餘額：2026-12-21",
-"08:17:04 新聞：12 則"
+"00:11:54 加權指數：到 2026-12-22，97 天",
+"00:11:55 期貨行情 TMF：日盤 2026/12/22，6 個月份",
+"00:11:55 /cht/3/futContractsDateDown 2026-12-11~2026-12-23 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:11:55 /cht/3/futContractsDateDown 2026-12-11~2026-12-23 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:11:55 /cht/3/futContractsDateDown 2026-12-11~2026-12-23 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:11:55 期交所三大法人失敗（期交所三大法人下載沒有資料），改用 FinMind",
+"00:11:56 三大法人期貨：2026-12-22（FinMind）",
+"00:11:57 P/C 比：2026-12-22",
+"00:11:59 選擇權最大未平倉：2026/12/22 202701",
+"00:12:01 前十大交易人：2026-12-22",
+"00:12:01 外資現貨：2026-12-22",
+"00:12:01 融資餘額：2026-12-22",
+"00:12:04 [失敗] 新聞：HTTPError 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E6%8C%87%E6%9C%9F%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
 ]
 }
