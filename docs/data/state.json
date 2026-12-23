@@ -21,19 +21,19 @@
 "margin_date": "2026-12-23",
 "margin_yi": 4202.30102,
 "margin_chg_yi": -41.03024,
-"usdtwd": 33.069000244140625,
-"usdtwd_chg": 0.0532989501953125,
+"usdtwd": 33.05799865722656,
+"usdtwd_chg": 0.04229736328125,
 "fx_date": "2026-12-23",
-"adr_premium_pct": 9.773063639102197,
+"adr_premium_pct": 10.290448792337404,
 "us_date": "2026-12-23 美股",
-"sox_pct": -5.139249284018577,
-"nasdaq_pct": -0.9253291884897985,
-"nvda_pct": -4.128956615586832,
-"us_vix": 16.790000915527344,
+"sox_pct": -4.817095017810924,
+"nasdaq_pct": -0.6762357298826349,
+"nvda_pct": -3.6552588233212613,
+"us_vix": 16.290000915527344,
 "vix_date": "2026-12-23 美股",
-"us10y": 5.019999980926514,
+"us10y": 5.0320000648498535,
 "rates_date": "2026-12-23 美股",
-"dxy": 106.4229965209961,
+"dxy": 106.3759994506836,
 "oi_date": "2026-12-23",
 "foreign_oi": -98603,
 "foreign_oi_chg": 6563,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 342.74,
+"value": 344.47,
 "unit": "美元",
-"note": "-4.27%",
+"note": "-3.79%",
 "asof": "2026-12-23 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.07,
+"value": 33.06,
 "unit": "",
 "note": "",
 "asof": "2026-12-23 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2266.81,
+"value": 2277.5,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-23 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 9.77,
+"value": 10.29,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-23 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -5.14,
+"value": -4.82,
 "unit": "%",
-"note": "收 9,605.24",
+"note": "收 9,637.86",
 "asof": "2026-12-23 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.93,
+"value": -0.68,
 "unit": "%",
-"note": "收 24,785.79",
+"note": "收 24,848.10",
 "asof": "2026-12-23 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -4.13,
+"value": -3.66,
 "unit": "%",
-"note": "收 135.60",
+"note": "收 136.27",
 "asof": "2026-12-23 美股"
 },
 {
@@ -510,9 +510,9 @@
 "item": "美 10 年債",
 "long": null,
 "short": null,
-"value": 5.02,
+"value": 5.03,
 "unit": "%",
-"note": "+0.01",
+"note": "+0.02",
 "asof": "2026-12-23 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.42,
+"value": 106.38,
 "unit": "",
-"note": "+0.26",
+"note": "+0.22",
 "asof": "2026-12-23 美股"
 },
 {
@@ -543,7 +543,7 @@
 "item": "10 年減 2 年利差",
 "long": null,
 "short": null,
-"value": 17,
+"value": 18,
 "unit": "基點",
 "note": "",
 "asof": "2026-12-23 美股"
@@ -1151,13 +1151,13 @@
 "news": [
 {
 "kind": "news",
-"title": "台指期 震盪保守看待 期貨商：消化賣壓後再拚上攻",
+"title": "快訊／美國11月PCE出爐！費半開盤「跳水又V轉」 台指期夜盤漲逾500點",
 "text": "",
 "impact": "待觀察",
 "cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZGVlQTZqSTd4THBNQ0FLaTZhdnBHb0I0bnMwMmVxUFY1WG1aUW9kQzdpRzZJODd2YVBrVFh0b1VEQnluejZPZE1IQXp2bXQtd0djWUlPQXRkamvSAWBBVV95cUxQekJDbl9zeXRpUEZtdlYwSzF3SDk2Y3pvMUFQd25RRzhKYmtaZTJQdlFiSEtRd0VYMFhtWDZZTW1BS0xDSlRyVnh3M2RveXM0VTBPM09zX243a1FVZXlCdjE?oc=5",
-"date": "2026-12-23 23:42"
+"source": "TVBS新聞",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mcHhFSUtXclh2bThTb2pnV0xfTkJqYlBrcV85c3kxRGtzbldoMGU2dENxc2pxSnJzU2VLSUExWExpMGRFZHVLTzFRb1NYMGc?oc=5",
+"date": "2026-12-23 22:53"
 },
 {
 "kind": "news",
@@ -1207,7 +1207,17 @@
 "cat": "國際",
 "source": "永豐金證券",
 "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSThNTlhvNmRyN2hfek5lZlhKUlkxZk1FbjdUYkx0Vkl4c1JBUTBrbkRsNnNzT2hiMzJOYjJYMzBKNC1BYXpBRGFQZjBveFAyM1c5a3VMWXZJRzRXLXVjZGtXa0RnOVkzSGFwVmMwR2Q0a01iem5vbTRER3lmZ1AxcTNpczZ6YjRneEprVW5BbUw4bDZwdGdyMXNPVXJYZUw2cmhCcHZRZUUyV29WaUQ4V05SeXQ4Ylc3VlJIeU1mYjZTai1MUkd3RHluN1JxcG1UOXNaaWxqOWtkdFVnbUNZa0ZsNXhXcmxQclVaMi1GbVM5VUk5NUY0RkxwWjlxaDAwS25XNGJLLVQ5TkhjTlRzUHRRZS1MdlJLMXJVQmxiMDJ5QTlpVVRaeFo0LW05d2RFMlZzNXFVSFZkYkhoU2lBSF8ybGh0TzFLeDdWb25sZWdUZkhBUUd4alljNkh4ZUU?oc=5",
-"date": "2026-12-23 18:36"
+"date": "2026-12-23 18:37"
+},
+{
+"kind": "news",
+"title": "【1224台股盤前】急殺1,396點外資反手買超約略104億！盤面動能猶存蓄勢反彈，動能排行鎖定【中華資安】【安碁資訊】【浩鼎】｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "偏多",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNMlZxUDg0VkU1MG5sSmt1Y0drcUxHNW9UNHg1ZE04UHlXVlAwcEE2cUFzTV91Q3V4UWpXa3ExU3d2ZUFEOURlcDYzbzZkMGhQZ1VuVEFKbGZVa1VmRWlzN3RrRHo4a2pRWnZSV1FjajlnSzBkU2VVMnNDVGtJNFBDdURhVXRoNmtkaTA3eFhKV3dDZDhSRURVRzNWaVpRenUyQmRiWWw5aTlyUjZhSWlqSl96Qmk3ZUptZnZQeXgyVnlTNXAtQUtLWGdJNnlMTEFPTmtWR3g2eldRQ1JMaFE3VWFWNzhscGpUSXJMRktGczU2cmVCSkI2TFBWb180YW10M256SWVjVkpTdkNZOUo4RTA1RWtwOTQyWWRWZU5ZNzhBcmQ1SEQxRjkwbWRucUIyZU94T3hJNW9XTUZ5Z3pTbnBuYXZUTnRpWmZJbEFpam9vbllRZnNfSGVGTVhaeGhmTlNMdmlMVVI3eGU3R3FSRlJad0YxVjRZSDFSSEc3WFpGUkdTb21lal9JS2tQOEZQTi1JS1NCeTFnR280dy1zS1NaRnZPWmpIOUFKT2gxMWdORzNUWnRHbmlvRkdwODAxS2hIU1hkVS0zbW4yNlRuWm9TbVl2c3ZPdnZ2NG1tQWZWU2xWWkhmSC1QVHBDY2xCU1VVenFHWGJVNHQtSlZzUlZVa0J1ZjJLU3o0RVBIdnl6c1JtVWI2bVd5X3lCSFBsd0FyUVFoNHBITWpXVGFfamNxZ2lWUWQyX3Z2SXBMRXRjblhnQUFlR2dNVFdZeUVQMkRRemd1SWlnVDgxQzZ3Rm01VHFsdHN4UThUSVZWbXNkV09nYVNsa3hTUTRwSWxKLUNDUGFiQTZoYWpEUEtnOWpvQW40c2c?oc=5",
+"date": "2026-12-23 17:22"
 },
 {
 "kind": "news",
@@ -1248,16 +1258,6 @@
 "source": "工商時報",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdXpRNGtLMmJBM09vbFd6NGZ4M3YzdG9FTFpVcmhSRVp3NTcwOWxMQ2tGU0lscUJJX0J2ZmZ6d1U4ZGFqR083T1UwV25nd2dWZW8tbmtvaHBkTW9sdVlV?oc=5",
 "date": "2026-12-23 15:46"
-},
-{
-"kind": "news",
-"title": "【1223台股盤前】週五台美股休市！盤中衝高走低跌853點、明晚美PCE與GDP登場，主本比鎖定【東捷資訊】【啟碁】【安碁資訊】｜豐雲學堂2026 年 12 月",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPM1RlTEZ4a2U4MnVLOHZSQWNIMXdJdTRGVEJ6MTNZRER3WExxTHVZQUVKUkVlaWptcUhQTjkzb2FhM29wOG5Za3RIT0hCcjhuejAzTE1fZm10NmFzUHVwVGh0bnA0OHo5cW9YeGh6OU5zU3Etc2FQTXBUM1A4YjdhZlVpazFJeTFLcHhLMWt3RTlyOFprNk1qSUZGVjZIZzlFM0FpLVN0WG9Mc0FZd0h3V1FVcjlRNkVLZVh2VkZydVRVV3pUZ1RGQm9Nd1FVRG5uLVo2QUZ3VkdyNHRLc1hwZk1GbXpqbDBiZGdUY0thSDJHSTBEMFNyTjRfcWpMXzJ4WHhKcjE4d25ScUdydUNNWldaUFhuMnZ1VVJEMTNuSUhzcElmS0FSSU4wYU5QNmlQZ3V4YzctQnpZMWg2T1E5czNvUjBmSTBTdTZpTnc4MzRmcGZ5UkdjUm9mTEcwNUNrRzNlaVNhSnNNZmZRTmNZQnFZX0JOTk1vZnRGREdBa0tja0phTkJjU2JSMzZVU2ZOSHJNcU1Kb1NWVTNvTzE5OWw3TEFjVGZBa0tTY0tzVVp5RmU5aVFOLU9xcGxSbjBzcnBHNUFvVENUaU9YeTVBNEpwbDh0RW9MS29FQndGNEt2bEJGNC1LdnkydzN0NFVyS1EzLUp3akJnWVlZeXdBNWdVNmU3cmcyaURSMDhRcjhzQjNLbHEtTDZHUmlqWGJvM0RnLU1DaklkTS1ROXJaaWRZcVQ1eF93aUhXbndpVGxNYkFtSGVOMVo3cWlMa01fYnBocU5yaTY3c2pyc0pTcERWQ0RmbnBQdmY1ZHVXdUpoXy1NUFhxZ3hjcUNPYXJ0MXc?oc=5",
-"date": "2026-12-23 08:08"
 },
 {
 "kind": "news",

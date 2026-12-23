@@ -1,19 +1,19 @@
 {
-"updated": "2026-12-24 00:00",
+"updated": "2026-12-24 01:27",
 "failed": [],
 "log": [
-"00:00:17 加權指數：到 2026-12-23，98 天",
-"00:00:18 期貨行情 TMF：日盤 2026/12/23，6 個月份",
-"00:00:18 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"00:00:18 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"00:00:18 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
-"00:00:18 期交所三大法人失敗（期交所三大法人下載沒有資料），改用 FinMind",
-"00:00:19 三大法人期貨：2026-12-23（FinMind）",
-"00:00:19 P/C 比：2026-12-23",
-"00:00:22 選擇權最大未平倉：2026/12/23 202701",
-"00:00:23 前十大交易人：2026-12-23",
-"00:00:23 外資現貨：2026-12-23",
-"00:00:24 融資餘額：2026-12-23",
-"00:00:26 新聞：12 則"
+"01:27:27 加權指數：到 2026-12-23，98 天",
+"01:27:27 期貨行情 TMF：日盤 2026/12/23，6 個月份",
+"01:27:27 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"01:27:27 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"01:27:27 /cht/3/futContractsDateDown 2026-12-12~2026-12-24 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"01:27:27 期交所三大法人失敗（期交所三大法人下載沒有資料），改用 FinMind",
+"01:27:28 三大法人期貨：2026-12-23（FinMind）",
+"01:27:28 P/C 比：2026-12-23",
+"01:27:31 選擇權最大未平倉：2026/12/23 202701",
+"01:27:32 前十大交易人：2026-12-23",
+"01:27:32 外資現貨：2026-12-23",
+"01:27:33 融資餘額：2026-12-23",
+"01:27:34 新聞：12 則"
 ]
 }
