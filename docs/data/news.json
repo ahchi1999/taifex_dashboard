@@ -1,94 +1,139 @@
 {
-"updated": "2026-12-23 10:53",
+"updated": "2026-12-24 00:00",
 "rows": [
 {
 "kind": "lead",
-"text": "加權指數 12/22 收 38,667，跌 853 點。外資現貨賣超 158 億，台指期淨空單 105,166 口（較前日 +2,322）。13 項指標加總 -3，偏空。回測訊號：P/C 偏空、60 日線出場。"
+"text": "加權指數 12/23 收 37,271，跌 1,396 點。外資現貨買超 104 億，台指期淨空單 98,603 口（較前日 +6,563）。13 項指標加總 -1，中性。回測訊號：P/C 偏空、60 日線出場。"
 },
 {
 "kind": "seg",
 "title": "偏多",
-"text": "台積電 ADR 溢價、外資台指期淨未平倉、近月基差、前十大交易人淨部位"
+"text": "台積電 ADR 溢價、外資現貨買賣超、外資台指期淨未平倉、近月基差、前十大交易人淨部位"
 },
 {
 "kind": "seg",
 "title": "偏空",
-"text": "費半／那指／輝達、夜盤漲跌、外資現貨買賣超、選擇權 P/C 未平倉比、新台幣匯率、微台散戶多空比、美 10 年債殖利率"
+"text": "費半／那指／輝達、夜盤漲跌、選擇權 P/C 未平倉比、新台幣匯率、微台散戶多空比、美 10 年債殖利率"
 },
 {
 "kind": "seg",
 "title": "結論",
-"text": "綜合 -3（偏空）。這段是程式依數字自動寫的，不含新聞判讀。"
+"text": "綜合 -1（中性）。這段是程式依數字自動寫的，不含新聞判讀。"
+},
+{
+"kind": "watch",
+"title": "FOMC 會議紀要（台灣時間凌晨）",
+"text": "2026-12-31（是）"
 },
 {
 "kind": "news",
-"title": "台股弱中透強、神龍擺尾？郭哲榮喊買4族群6檔「這2被動元件」最看好：股價會還他公道",
+"title": "台指期 震盪保守看待 期貨商：消化賣壓後再拚上攻",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZGVlQTZqSTd4THBNQ0FLaTZhdnBHb0I0bnMwMmVxUFY1WG1aUW9kQzdpRzZJODd2YVBrVFh0b1VEQnluejZPZE1IQXp2bXQtd0djWUlPQXRkamvSAWBBVV95cUxQekJDbl9zeXRpUEZtdlYwSzF3SDk2Y3pvMUFQd25RRzhKYmtaZTJQdlFiSEtRd0VYMFhtWDZZTW1BS0xDSlRyVnh3M2RveXM0VTBPM09zX243a1FVZXlCdjE?oc=5",
+"date": "2026-12-23 23:42"
+},
+{
+"kind": "news",
+"title": "快訊／美股開盤漲跌互見 台指期夜盤拉高167點堅守37K",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "Yahoo新聞",
+"url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPb3RueXN1dFNZVTVqdFEyeEtsZDFrbGJmNDM4b0VvVG9fdEhqLWxnQmhtVURjMmxQTE5nZXJ0RGt3TjJXbWVZVXF1VnJTdFpCNkZqbkhsNHUyS3AzNVZHV2NYaWtJbGo4MEJHbWl2TVMyWFhaeE5mSkJzM2Ixb1RMbl9vM1c2eFNWcTRjRFhtUUl1YjIybmgwazdDN1czcmVQWkVOd2gtVzN3ZTg2am83TWtPdHdsRXg3MGh2b0Z2NUpCSUw0MDh6UGh5ZDhNVjRrQkcway1yeDRTejdNTUVuQlBFalhDNUJPNmN3bzlFMHFVdzlxLTVmVERGcVpOaGttaWlMVFM1ZTk0X3ZlNWc1bHdGNkE4dG03UVZsN2Z4SkFZV053UFNkZTM1azdjY2V5ek5XTXRHYUtpb3AxMWdCNzBUTGdFVWgxcmEyYktR?oc=5",
+"date": "2026-12-23 22:44"
+},
+{
+"kind": "news",
+"title": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "udn",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vWkFCZ1NmUVdaQV90TDVpcHFwcTFERnMtclVaUkxnRDdqYVNFZGZvQW54YmFWZXpVb1ZFdnlHQkJONk4tWjFTNEVuam5xNTFC?oc=5",
+"date": "2026-12-23 22:40"
+},
+{
+"kind": "news",
+"title": "輝達發功 台指期夜盤上半場一掃陰霾",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "udn",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZQTJ3eHBpQmg2bDVJNmVDR2ZPTFRPUDBvTkFwX1BTY0tISHE3RGI4aXJpTl9PWGdYOExzWGJVUXkzWktuX1dpMnZVU2NzNFNr0gFWQVVfeXFMTXRoT2tZVGNBejdVb05kUGlvNk5mMDJpMEMyT3ZjMmF4cDJ2U2ZBZVpObFRhRVVfSkcxV0dNMHd1MllHYkV5Vm9zX2k2Y1hyN3UxTTBSZFE?oc=5",
+"date": "2026-12-23 21:04"
+},
+{
+"kind": "news",
+"title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "CMoney投資網誌",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXZ1Y1k0UV9TaG1zN2lMMTBmQXo1cUNidTFxRUtmazVHWXo1OElMOHFUamRMcEZTZkxTZUV1WjFEM0VNLWFNYkhmcy1KUnRPbXBtY01GUTZOaS1tODlHV3BhWkxxZ3lOTGhDLTdrZW1HY0owQ21JWEZtbEwzOEJKeVZjcGZVRzlFQ3AydExSSlY?oc=5",
+"date": "2026-12-23 20:08"
+},
+{
+"kind": "news",
+"title": "【美股盤前1223】 費半還能漲嗎？從科技巨頭看市場｜豐雲學堂 2026 年 12 月",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSThNTlhvNmRyN2hfek5lZlhKUlkxZk1FbjdUYkx0Vkl4c1JBUTBrbkRsNnNzT2hiMzJOYjJYMzBKNC1BYXpBRGFQZjBveFAyM1c5a3VMWXZJRzRXLXVjZGtXa0RnOVkzSGFwVmMwR2Q0a01iem5vbTRER3lmZ1AxcTNpczZ6YjRneEprVW5BbUw4bDZwdGdyMXNPVXJYZUw2cmhCcHZRZUUyV29WaUQ4V05SeXQ4Ylc3VlJIeU1mYjZTai1MUkd3RHluN1JxcG1UOXNaaWxqOWtkdFVnbUNZa0ZsNXhXcmxQclVaMi1GbVM5VUk5NUY0RkxwWjlxaDAwS25XNGJLLVQ5TkhjTlRzUHRRZS1MdlJLMXJVQmxiMDJ5QTlpVVRaeFo0LW05d2RFMlZzNXFVSFZkYkhoU2lBSF8ybGh0TzFLeDdWb25sZWdUZkhBUUd4alljNkh4ZUU?oc=5",
+"date": "2026-12-23 18:36"
+},
+{
+"kind": "news",
+"title": "陳嘉偉喊「敢拉起來大逆不道」！今放空台股13檔全公開 示警無均線支撐最慘下場",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
 "source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOTzBrMUpiR19pNzJUN0lQeE1hTFlUUm1oT1RsMzczYzZBbERGU0xTaUJyS2tuX0dEZHk0aFdDY1YtQ1B2OGFKdXRjdlRvbEVyN0V2YW5iQVZzWGF2cDJhT1kwWHZmal9xYzN6V01Ub3g2NkRCVC1mbHRyS3FQR2twMlhScTFqS3VyVlk0cmpLVFg5cGFnQV82OHkzemVEWmQ5Wl9IY0VtMDNCeUNOZi1HM1NETjdmQzRQMzFZV203TFIzYVRNcDE1cmJfZU5RQllPUmVNYXJPZ20yaDZTd2Z2TFRiazJQdmtNVmkyZ0VkTDZlVnl6Q0VIVUtlTHphN3dTdUxmU2xKUVY5WmJQNnMteFRGd09qaFpBcXB2aUNRWUNIQkRTTi03ekZfNElhLWltU3ZEZUw0dXFCOHdEMmlqbUFxdEt0MmxyYVVOeFBUOEd5UlM1OG9ybk0yLThURGlfUncwUU1wOVRpSUtDdWViMzF1VjJhUHQ1dUNhbnJMOTUxQ05JSzhLM1pIVzhuMTlfbVZaOVIwbGE0Sldm?oc=5",
-"date": "2026-12-23 09:28"
+"url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOT0Q2azB3TFV0cjFMOEhfeWVnYjRxTFBTVkxUYWhOdnJFeXlJQTBTU1BaYmtXdVhteExENVNrWnQ0aDhWS3BDYzZNSGl0enJGMndvaUtqWjhmRVJpOVI3MGJac0tNeVpMRUdaSVB4SHJiZkpYNnZXZ2gzeXAwV0dEdVl4X291YXJyenRiTW14X3FGRW9DYS1kRGlKN0d4cVliOEctWWc0WHJ0cG8zcDdMQ2VmX0FDOUVsZ19rODcwbHNobHA3eGpfR25HYjN3a01nUXJkTjNRN2JBUGV4SEpXZmFhSlVONUhuQU5yNFJGeUE3TkF3OENxV0JDVC1vNy1mZHFIa05PV3NwMXNadEhLM2cxcDFUNzA2d05sMlZWdk5SUmc3T1kxU2syeC1ZNzBDd29yQ0hfVm9MYTZvYUY3dnRHRUs2UnRiT3FsRUlESzRUWFl2VFcyU2FKMjFqam9Ib2VvaGZyZTFXdDY1SjRyMEV1MGFuaXhrRVY5XzV1VjZMb256ZEZjNlV0enZmakRRYWt5UGhiQ1NETFF4QWtVeWJGajdGUGMyZ2VPYnZFWkVzVFhDQ3NFdFVuMm5YOG5fc19LeVFFTFJ0T2YyOFFZRGxhWTc4cERhX1JNTG1vWk5vdw?oc=5",
+"date": "2026-12-23 17:10"
 },
 {
 "kind": "news",
-"title": "【12/22 美股收盤】費半重挫逾 4%，輝達遭降評，台股要留意什麼？",
+"title": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223",
 "text": "",
 "impact": "偏空",
-"cat": "國際",
-"source": "口袋證券",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LMDUwbVJSTGJHNzgycTZRZzYwTWNobWUxT0gyNkxMOFppQUJqNVo1TXZSYzNwOE5jc1QtRW0zeW5oYVF0OXEtajdtUmc2RUJ2Q2duUUlnTmUycUhuR2V6c3hQRGRtdw?oc=5",
-"date": "2026-12-23 08:49"
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYWpjUkpTMDdLQjBIazdqX25WcW82RDhYaXIwMjNaTlhDTnhkNlM2aUhWXzNGR3pVNG5BTlNwdkhEZWJzZ3VOLVhySTJJNXBweXA4ZHluWktQa1h0WXZHZjVVTDVmTTBHZmxudGc2aDdaaXc0N2U2M2tJa0FiUWRTRkx2STRBcnByeFZjTXczNFg4RGQxMjVqc1dYQjlVVW1xTDJaeE9UcGNOMG9xOUg4NDR4b3FVLTNFMURtOF9tSk92d2RzSW1QS0QwakppTlRBWDdUYVQxd0ZLWDRQa21TWHN2LURQRy1EOHRKXzVfVDJVT3NKczAzT3BwbEFnakg4UlJGcms2SDZ5XzY1QXJvYktrVElDd25ENnRNYnhkdUF5YjlOZlRGVmlRQ1BrVGVmeEVvOHRpOXlyTE5aaENrcENKRjkxanNCcWJtM3AxeGZWZWJfTW5ZY01rUThaTW8xRnl5Ujd2RkIwM2lrc0wzVEU0cVlpZTBYLUYtV1pTcGxuSm5uUThISUxtblVlTUpaSU9OQzloSjNmb0pRZUFZVEx5RjFCRTF1RE5UaXZYU1lja3FzOWxtc0laUmRFVHQzdzRKa3lPeGxfOFZiM0E3UWRSV3FaZVpoZEZ6QktMRFFCYnJnM0Q0MHRYSWhLWlZBZEhPUGI3NUpSR2tFUnhmYnV5U3pwS3Y2bjlJMXp5TWV1dVJxWGtWSkNlbEppdzNsWWRXOEFvTnN1TklIUTFBbS1Rb3RVQllRLTU3UjVEOUFselNEZFE?oc=5",
+"date": "2026-12-23 16:44"
 },
 {
 "kind": "news",
-"title": "台股成輝達命運共同體！謝金河揭「股價同步走勢」：個股慘跌7、8成",
+"title": "台股今天殺得有點兇！ 專家見數據嘆：果然自己人",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
-"source": "自由財經",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aUmxTZmdPLV8tY2wxRDlLMUZIVWhMNmZjUjRGNUU2U0hVTG9OeVhQUTRvNldDUnI1RFFud2dfWWxzcm1YZ0NoaXVGcUYyUmdTWElyZGlnaF9tVFlFb0530gFkQVVfeXFMUENTNVFHRjZweFpXeElIOEtWZXlyTmI5dE5IdDd6bUVBYzNrS0RpWUR3WHFTTGU1YVJ4S2k5TTlaRW1idUlIQ0FiWWxTaDJ6TlhqR2loQ21UWXhIa2pMRGJQYjBzcQ?oc=5",
-"date": "2026-12-23 07:55"
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNNkI3eE9CRmZLa2N2SXZUT2pGYzVJYnFxVldFY2Zwc1ZqMmJkTFRNblN5WUJQNTVVQUdOQUl2VGRhN0pmMjlIeWF4TnJsSVgzOGplVnFxZ05TWXBwODJJQlp2WXNlbFp6NF9IcEpuNkU2RkxIN2NjRUgySTFwaE90WUJvM3hTTWwwN2VHbHkwZDRXZGIxRzFPTTVXNzFrZ0ZPZnI5U08xZ3J0WDMzSDBVZGNEYUtKQzRQdEJYVmZIVUlnVDY4TkRQQmZmVWk0bi15ZnQ5aUdzUkpVNXlyNmNNT2pkNnZWUHRrVjQwZkhLMU1WOXFTN3pDTDkyY1Q3RnZoU0xGUDFSLUdHdFRhZkdnRWZtc0xzNmhKUlRRWXJIS3gwdDZiOENpREdGNXhzSFdNUzRHczlta0xPaEFhV1E4bU5LN0U4Zzk2U2R3eDB3?oc=5",
+"date": "2026-12-23 16:37"
 },
 {
 "kind": "news",
-"title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌",
+"title": "國安基金加碼初審通過台指期夜盤反彈- 證券",
 "text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVZHTlc0YjA0MExWWVJLM2xicjN5MHBGdFhuR0NOS05XWU1jOHBhMFR1YVpFWGVuQVFFYWZKZHhEM05mZl8xTThtWHVwZDdlRVE1S2lhcXBveTU00gFiQVVfeXFMTVlTcW9faGZ0bjFMQnJNTmVUSzBVU1hJdTJPM19HRXFoRkJrMnVRZUFoOEZqalpBN3I4Z2tpQnRXZUhCX1JJWC1lYUtITnNyNnZfdmdNMVlwY2oyVFVveVF2TlE?oc=5",
-"date": "2026-12-23 07:10"
+"impact": "偏多",
+"cat": "台指期",
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdXpRNGtLMmJBM09vbFd6NGZ4M3YzdG9FTFpVcmhSRVp3NTcwOWxMQ2tGU0lscUJJX0J2ZmZ6d1U4ZGFqR083T1UwV25nd2dWZW8tbmtvaHBkTW9sdVlV?oc=5",
+"date": "2026-12-23 15:46"
 },
 {
 "kind": "news",
-"title": "今日漲停股｜網通資安、工業電腦與機器人齊攻，啟碁、研華、中磊領軍亮燈1221｜豐雲學堂2026 年 12 月",
+"title": "【1223台股盤前】週五台美股休市！盤中衝高走低跌853點、明晚美PCE與GDP登場，主本比鎖定【東捷資訊】【啟碁】【安碁資訊】｜豐雲學堂2026 年 12 月",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
 "source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQampQRlBFQkJnS1dZNlhlendRV21pX0ZsSzl2dlNOUVdCQmlDRzhXU0NiZ3N0XzVTaEJYS1lQQ1NsYnJub3g3N1RVWDZudUhvWTlOYXlyY3VlaVl6d2duSWV5N0tESUUzZzVWN0RaUzNDdzRXdXRwYWdMd2MteGl1VVp6UlY5NUdodFYyS3dnS1RHZ2ZhUVFRS0J3bUZ3aVZtR1pSWmllMmFxS1JsRURMc1pjTHhkOGE1QmhPTHBDU3ljcmFjZnJXaXZha0lPLXVPaDhqT1ZrMk1zaWNVNjBmbUpLR1Q0TFpKRDR1TzFtYWdjSkpuTkktYWNhTEpuLU9FZEdXaThZWElCM21fUEVhelpMa2YySEhNU2J2UldIYTRDbUUtaDlHbi1FSDV1VGRMNUdrN0JkdkhZeXhWQ3hWTmlkUW1wMk52NVFWekF1dEMxa09mOXFSR1lIdWl5ZjBxNHJqcV82RU5taVgxZWw2ME53N0hJN1c1Y09hTi1rR21VaGlaUFV4ZWdhdUZXaG5XSWFLSkxHMUc1cmhEODQtdTJlcVBwelpJOEFYbF9fU2VfWXFsUlVqSEhTeG1NN0cwczVyNWU5Z3hZbjRWb2tWR3pPNFEyRGJleFRmTTZQR1hRamZCZ1o0enhIOA?oc=5",
-"date": "2026-12-23 06:53"
-},
-{
-"kind": "news",
-"title": "台股殺逾2％還有人搶買！三大法人逆勢加碼15檔 威剛、上銀、達發全入列",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOcXdvYVJPYlFBLUE3LUlwZWJOb3p0UFBELTZwQjhUZHV4bWxDZ21aYlQ2dDRfWS0wVFlob2x3VEIzakJxMm1nS051T1lhdXU1N2kyNF9yTFVCcnZLQmo5SVd1MFlLNU1maEIyVW5TWk85aDUyU2xnQTh5NVhIM1UtQ095aHNldVFPLWsxYTJCZlNodlAxQ3piUVZraFdzZE5nZTE3ckRGZERZd0VRQ1dnNHNrczdwWnRSM2g3QS1OV0JVcTVYQVpDY2RGM29qc0hOSWVKelhqY0F2TEhKdHIwdzdjbnVfb2tMMngxMHZKRjRFVXNmMmtXZnFPRGVuQUxjeG1OcUY0VVVaZ2x5dG56MldPQ0NOS2Z5bkJZZlhROFl1REQwRVV3eld4VGxUbUUzR05PdlFTZ0hYVks5SW0zXzExSHNQUkxhNl93VjNjdTMxZlJXNDRlZ1kyRFVFMVh6ZnBHN0M0RVVRSXpU?oc=5",
-"date": "2026-12-23 06:50"
-},
-{
-"kind": "news",
-"title": "美推晶片限制衝擊AI！美股4大指數全收黑 那指跌271點、費半挫4.5%",
-"text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "三立新聞",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QUHBhYUU3MEZId3h6ejNmSjJlWkM3YVRWOEkzOU5NWDZjU29CMXZNZEJpZzFJcjVJd2RBd1FNNmdMcXM5RHdEWmV1cw?oc=5",
-"date": "2026-12-23 06:12"
+"url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPM1RlTEZ4a2U4MnVLOHZSQWNIMXdJdTRGVEJ6MTNZRER3WExxTHVZQUVKUkVlaWptcUhQTjkzb2FhM29wOG5Za3RIT0hCcjhuejAzTE1fZm10NmFzUHVwVGh0bnA0OHo5cW9YeGh6OU5zU3Etc2FQTXBUM1A4YjdhZlVpazFJeTFLcHhLMWt3RTlyOFprNk1qSUZGVjZIZzlFM0FpLVN0WG9Mc0FZd0h3V1FVcjlRNkVLZVh2VkZydVRVV3pUZ1RGQm9Nd1FVRG5uLVo2QUZ3VkdyNHRLc1hwZk1GbXpqbDBiZGdUY0thSDJHSTBEMFNyTjRfcWpMXzJ4WHhKcjE4d25ScUdydUNNWldaUFhuMnZ1VVJEMTNuSUhzcElmS0FSSU4wYU5QNmlQZ3V4YzctQnpZMWg2T1E5czNvUjBmSTBTdTZpTnc4MzRmcGZ5UkdjUm9mTEcwNUNrRzNlaVNhSnNNZmZRTmNZQnFZX0JOTk1vZnRGREdBa0tja0phTkJjU2JSMzZVU2ZOSHJNcU1Kb1NWVTNvTzE5OWw3TEFjVGZBa0tTY0tzVVp5RmU5aVFOLU9xcGxSbjBzcnBHNUFvVENUaU9YeTVBNEpwbDh0RW9MS29FQndGNEt2bEJGNC1LdnkydzN0NFVyS1EzLUp3akJnWVlZeXdBNWdVNmU3cmcyaURSMDhRcjhzQjNLbHEtTDZHUmlqWGJvM0RnLU1DaklkTS1ROXJaaWRZcVQ1eF93aUhXbndpVGxNYkFtSGVOMVo3cWlMa01fYnBocU5yaTY3c2pyc0pTcERWQ0RmbnBQdmY1ZHVXdUpoXy1NUFhxZ3hjcUNPYXJ0MXc?oc=5",
+"date": "2026-12-23 08:08"
 },
 {
 "kind": "news",
@@ -99,46 +144,6 @@
 "source": "自由財經",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKd2NxckRiUVhueG9ueHNuWGJwQldKUXFURWFwVERTOUdBa2xCSEN3YnF5QnhMTE4wR3Q3N0taQTdSQTI5VHlVeHptZGxMRTJ6cUJkSWpKZHVBMUZRZ2400gFkQVVfeXFMTXA0VEFUcmFCaVpEby1ubVQ1N09QM1FmaGN0ekNPZXBEaUZ3MmRNdDB2Y2pTbkJpWGktRWpkSDJ3dzUwMXV3RmZPbUlJS0tSU0kyWjkzM3JUQXYxUlg4RTZTdUl0Uw?oc=5",
 "date": "2026-12-23 05:58"
-},
-{
-"kind": "news",
-"title": "台指期外資淨空單減- 日報",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSWtTWGFpYzIxei1lUWJ6cTV2TFJKc2ZwaVVGR3dwN0NQMHFiTllxWXJLZkxKcTRjUmk3Q2w0MFlua2pwQWt2Z2piRG9hdjlUdXJkOURwblQ5ZmNBTWZB?oc=5",
-"date": "2026-12-23 03:00"
-},
-{
-"kind": "news",
-"title": "快訊／美國祭史上最嚴晶片管制！台指期夜盤再摔800點 台積電ADR盤前挫4％",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "FTNN 新聞網",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UM3dsNGdNUXZuOUdWTzFOUVVSc05VWHJrc1luOWp3cUlNVEEwN2lfa005X3M1a0ZFQmZWUFpReFJsXzJGckxnZ1k3Yw?oc=5",
-"date": "2026-12-22 22:03"
-},
-{
-"kind": "news",
-"title": "38K恐失守！台指期夜盤急殺 台積電ADR、輝達盤前跌逾5％",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "Yahoo新聞",
-"url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQSTNtYXI3UVY3WE4zVDlXS0FabzR0ZWRneHUtQllHOHRmYnhla0dOQzhUTWIybVBuWkJSdFI2SmNnRkUwcFRBZUpOblZrYWVoMEppOWZnY0Fub3ZWdUoxT2NCZTZZVDY1cXJwbHU2OUl0S2JrR1NDeVotVG90U3dqNzVlMDVmMC1VdE1OWE9aaHZOd2JZTWZqNmE1SnowcXVuZ0NudUlqZDFWNlhrM2VOSnRpY0xaMlR1ck9mRGlfRGhPQ01JZjJmSTRnWkcwTEdMWk9CeUt1TDhCdDFqSE9keE5fbktheG9qY3dFLXdHRXpuUng0aXhlS2VDcXBBTzZUd3V0ZVlhTlNMOEFqNDNFcktyVnlZSGpVWk05SE9JWlJiX1FyZDZBdmhodUdESUJjYVlqYnFqZDc3b2Y4UGlxTFg3REQ?oc=5",
-"date": "2026-12-22 21:45"
-},
-{
-"kind": "news",
-"title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85azVCU01TaFgyZzFQSEE4c2t3WHFBSXgzTFA2c3BBNEViZW1CNnI2clpLYWtVeU5ra0MzLWFkdmxGcXpfRHdKd1E4Yy1CNU5BYmozTlNHS2ZVRUnSAWBBVV95cUxNeW1DRTZvZWZzbklGVnNQN0lGZjM2OUNSZkFVZmdPeUpwYko3RGVzQ2FrNFUtOTA3QVNtTzNYS0JHVjhOcUNHWDBhcWhIS2Z1RExCMVVndDQwWmZuNVo4N2s?oc=5",
-"date": "2026-12-22 21:10"
 }
 ]
 }
