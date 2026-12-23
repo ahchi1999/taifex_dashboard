@@ -24,16 +24,16 @@
 "usdtwd": 33.05799865722656,
 "usdtwd_chg": 0.04229736328125,
 "fx_date": "2026-12-23",
-"adr_premium_pct": 10.290448792337404,
+"adr_premium_pct": 11.136505136721864,
 "us_date": "2026-12-23 美股",
-"sox_pct": -4.817095017810924,
-"nasdaq_pct": -0.6762357298826349,
-"nvda_pct": -3.6552588233212613,
-"us_vix": 16.290000915527344,
+"sox_pct": -4.054767093257694,
+"nasdaq_pct": -0.2794552858660926,
+"nvda_pct": -1.8488443495660811,
+"us_vix": 15.869999885559082,
 "vix_date": "2026-12-23 美股",
-"us10y": 5.0320000648498535,
+"us10y": 5.026000022888184,
 "rates_date": "2026-12-23 美股",
-"dxy": 106.3759994506836,
+"dxy": 106.34700012207031,
 "oi_date": "2026-12-23",
 "foreign_oi": -98603,
 "foreign_oi_chg": 6563,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 344.47,
+"value": 347.11,
 "unit": "美元",
-"note": "-3.79%",
+"note": "-3.05%",
 "asof": "2026-12-23 美股"
 },
 {
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2277.5,
+"value": 2294.97,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-23 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 10.29,
+"value": 11.14,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-23 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -4.82,
+"value": -4.05,
 "unit": "%",
-"note": "收 9,637.86",
+"note": "收 9,715.05",
 "asof": "2026-12-23 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.68,
+"value": -0.28,
 "unit": "%",
-"note": "收 24,848.10",
+"note": "收 24,947.37",
 "asof": "2026-12-23 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -3.66,
+"value": -1.85,
 "unit": "%",
-"note": "收 136.27",
+"note": "收 138.82",
 "asof": "2026-12-23 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.38,
+"value": 106.35,
 "unit": "",
-"note": "+0.22",
+"note": "+0.19",
 "asof": "2026-12-23 美股"
 },
 {
@@ -1171,16 +1171,6 @@
 },
 {
 "kind": "news",
-"title": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "udn",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vWkFCZ1NmUVdaQV90TDVpcHFwcTFERnMtclVaUkxnRDdqYVNFZGZvQW54YmFWZXpVb1ZFdnlHQkJONk4tWjFTNEVuam5xNTFC?oc=5",
-"date": "2026-12-23 22:40"
-},
-{
-"kind": "news",
 "title": "輝達發功 台指期夜盤上半場一掃陰霾",
 "text": "",
 "impact": "待觀察",
@@ -1191,9 +1181,9 @@
 },
 {
 "kind": "news",
-"title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+"title": "【即時新聞】台積電股價下跌80元！受美股費城半導體重挫拖累",
 "text": "",
-"impact": "待觀察",
+"impact": "偏空",
 "cat": "國際",
 "source": "CMoney投資網誌",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXZ1Y1k0UV9TaG1zN2lMMTBmQXo1cUNidTFxRUtmazVHWXo1OElMOHFUamRMcEZTZkxTZUV1WjFEM0VNLWFNYkhmcy1KUnRPbXBtY01GUTZOaS1tODlHV3BhWkxxZ3lOTGhDLTdrZW1HY0owQ21JWEZtbEwzOEJKeVZjcGZVRzlFQ3AydExSSlY?oc=5",
@@ -1258,6 +1248,16 @@
 "source": "工商時報",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdXpRNGtLMmJBM09vbFd6NGZ4M3YzdG9FTFpVcmhSRVp3NTcwOWxMQ2tGU0lscUJJX0J2ZmZ6d1U4ZGFqR083T1UwV25nd2dWZW8tbmtvaHBkTW9sdVlV?oc=5",
 "date": "2026-12-23 15:46"
+},
+{
+"kind": "news",
+"title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌",
+"text": "",
+"impact": "偏空",
+"cat": "國際",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVZHTlc0YjA0MExWWVJLM2xicjN5MHBGdFhuR0NOS05XWU1jOHBhMFR1YVpFWGVuQVFFYWZKZHhEM05mZl8xTThtWHVwZDdlRVE1S2lhcXBveTU00gFiQVVfeXFMTVlTcW9faGZ0bjFMQnJNTmVUSzBVU1hJdTJPM19HRXFoRkJrMnVRZUFoOEZqalpBN3I4Z2tpQnRXZUhCX1JJWC1lYUtITnNyNnZfdmdNMVlwY2oyVFVveVF2TlE?oc=5",
+"date": "2026-12-23 07:10"
 },
 {
 "kind": "news",

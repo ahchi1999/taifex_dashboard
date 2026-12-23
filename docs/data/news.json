@@ -1,14 +1,14 @@
 {
-"updated": "2026-12-24 01:27",
+"updated": "2026-12-24 03:08",
 "rows": [
 {
 "kind": "lead",
-"text": "加權指數 12/23 收 37,271，跌 1,396 點。外資現貨買超 104 億，台指期淨空單 98,603 口（較前日 +6,563）。13 項指標加總 +0，中性。回測訊號：P/C 偏空、60 日線出場。"
+"text": "加權指數 12/23 收 37,271，跌 1,396 點。外資現貨買超 104 億，台指期淨空單 98,603 口（較前日 +6,563）。13 項指標加總 +1，中性。回測訊號：P/C 偏空、60 日線出場。"
 },
 {
 "kind": "seg",
 "title": "偏多",
-"text": "台積電 ADR 溢價、外資現貨買賣超、外資台指期淨未平倉、近月基差、前十大交易人淨部位"
+"text": "台積電 ADR 溢價、外資現貨買賣超、外資台指期淨未平倉、美股 VIX、近月基差、前十大交易人淨部位"
 },
 {
 "kind": "seg",
@@ -18,7 +18,7 @@
 {
 "kind": "seg",
 "title": "結論",
-"text": "綜合 +0（中性）。這段是程式依數字自動寫的，不含新聞判讀。"
+"text": "綜合 +1（中性）。這段是程式依數字自動寫的，不含新聞判讀。"
 },
 {
 "kind": "watch",
@@ -47,16 +47,6 @@
 },
 {
 "kind": "news",
-"title": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "udn",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vWkFCZ1NmUVdaQV90TDVpcHFwcTFERnMtclVaUkxnRDdqYVNFZGZvQW54YmFWZXpVb1ZFdnlHQkJONk4tWjFTNEVuam5xNTFC?oc=5",
-"date": "2026-12-23 22:40"
-},
-{
-"kind": "news",
 "title": "輝達發功 台指期夜盤上半場一掃陰霾",
 "text": "",
 "impact": "待觀察",
@@ -67,9 +57,9 @@
 },
 {
 "kind": "news",
-"title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+"title": "【即時新聞】台積電股價下跌80元！受美股費城半導體重挫拖累",
 "text": "",
-"impact": "待觀察",
+"impact": "偏空",
 "cat": "國際",
 "source": "CMoney投資網誌",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXZ1Y1k0UV9TaG1zN2lMMTBmQXo1cUNidTFxRUtmazVHWXo1OElMOHFUamRMcEZTZkxTZUV1WjFEM0VNLWFNYkhmcy1KUnRPbXBtY01GUTZOaS1tODlHV3BhWkxxZ3lOTGhDLTdrZW1HY0owQ21JWEZtbEwzOEJKeVZjcGZVRzlFQ3AydExSSlY?oc=5",
@@ -134,6 +124,16 @@
 "source": "工商時報",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdXpRNGtLMmJBM09vbFd6NGZ4M3YzdG9FTFpVcmhSRVp3NTcwOWxMQ2tGU0lscUJJX0J2ZmZ6d1U4ZGFqR083T1UwV25nd2dWZW8tbmtvaHBkTW9sdVlV?oc=5",
 "date": "2026-12-23 15:46"
+},
+{
+"kind": "news",
+"title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌",
+"text": "",
+"impact": "偏空",
+"cat": "國際",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVZHTlc0YjA0MExWWVJLM2xicjN5MHBGdFhuR0NOS05XWU1jOHBhMFR1YVpFWGVuQVFFYWZKZHhEM05mZl8xTThtWHVwZDdlRVE1S2lhcXBveTU00gFiQVVfeXFMTVlTcW9faGZ0bjFMQnJNTmVUSzBVU1hJdTJPM19HRXFoRkJrMnVRZUFoOEZqalpBN3I4Z2tpQnRXZUhCX1JJWC1lYUtITnNyNnZfdmdNMVlwY2oyVFVveVF2TlE?oc=5",
+"date": "2026-12-23 07:10"
 },
 {
 "kind": "news",
