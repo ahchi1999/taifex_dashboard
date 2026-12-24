@@ -21,19 +21,19 @@
 "margin_date": "2026-12-23",
 "margin_yi": 4202.30102,
 "margin_chg_yi": -41.03024,
-"usdtwd": 33.07600021362305,
-"usdtwd_chg": -0.00189971923828125,
+"usdtwd": 33.04100036621094,
+"usdtwd_chg": -0.036899566650390625,
 "fx_date": "2026-12-24",
-"adr_premium_pct": 12.07398427715165,
+"adr_premium_pct": 11.95539157176908,
 "us_date": "2026-12-23 美股",
-"sox_pct": 1.745123549415073,
-"nasdaq_pct": 1.1435490391352943,
+"sox_pct": 1.7451740823199113,
+"nasdaq_pct": 1.143541146439353,
 "nvda_pct": 4.357819018742082,
 "us_vix": 15.680000305175781,
 "vix_date": "2026-12-23 美股",
 "us10y": 5.0279998779296875,
-"rates_date": "2026-12-23 美股",
-"dxy": 106.24299621582031,
+"rates_date": "2026-12-24 美股",
+"dxy": 106.23500061035156,
 "oi_date": "2026-12-23",
 "foreign_oi": -98603,
 "foreign_oi_chg": 6563,
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.08,
+"value": 33.04,
 "unit": "",
 "note": "",
 "asof": "2026-12-23 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2314.33,
+"value": 2311.88,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-23 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 12.07,
+"value": 11.96,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-23 美股"
@@ -479,7 +479,7 @@
 "short": null,
 "value": 1.75,
 "unit": "%",
-"note": "收 9,831.26",
+"note": "收 9,831.27",
 "asof": "2026-12-23 美股"
 },
 {
@@ -523,8 +523,8 @@
 "short": null,
 "value": 106.24,
 "unit": "",
-"note": "-0.13",
-"asof": "2026-12-23 美股"
+"note": "-0.14",
+"asof": "2026-12-24 美股"
 },
 {
 "id": "rates",
@@ -535,7 +535,7 @@
 "value": 4.86,
 "unit": "%",
 "note": "",
-"asof": "2026-12-23 美股"
+"asof": "2026-12-24 美股"
 },
 {
 "id": "rates",
@@ -546,7 +546,7 @@
 "value": 17,
 "unit": "基點",
 "note": "",
-"asof": "2026-12-23 美股"
+"asof": "2026-12-24 美股"
 }
 ],
 "futures": [
@@ -1151,6 +1151,36 @@
 "news": [
 {
 "kind": "news",
+"title": "2027 年台股封關日是 2/1，2/11 開紅盤，想在過年前拿到賣股的錢，最晚哪天賣？",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iZUgyWl9fMkVfUEZUSmZJNWtJOEZTT1phTklOUHBqZXRLMUVVblYtbVp3dy1rSGJkc29xU3EybGRjUkZiZ096TzRBQ3NPNGlPOGRuNmRRZ1pMaGJ6V1pVUDJMSjdodw?oc=5",
+"date": "2026-12-24 13:27"
+},
+{
+"kind": "news",
+"title": "【1222台股盤前】大盤暴漲千點強攻站回月線！外資回補逾四百億，外本比策略鎖定【6285 啟碁】、【4915 致伸】、【2618 長榮航】｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmJJX19FT0JkVzRFb3lZT2toNFhiSlFiYi0zdV9EU0huVkFOeHBtUHREek9oTGM3QnhHRWd5cWV5QjN0c2ZqcGVJNTIwUkdZcEJQc2ZfN09uRmdyUFdLOEtoVU5qeHZRVGU4OVVhZ1JFbC1LX1JBaVZtb0x5Y1FlRG52VzlnUTZFT0NfVzBnWXBjdU5FbUlrVDF1TnNEWnVDNUxhaGtfQ0Y1aG12aXpkVEhEeG8wQWlHM2tibGJJRUpTWEtTcXczMER0eVNaeDk4b2wtTHZWTmp4WWVSR2RIS0VoN2JVRF9USEpVSWJwc3F3U0tEZjhLRUgxOVhVQkVVZENWNUxZc0VLazEtbEpPNE1wSDU3c2g4QVZoZ1dxQXNSVlFNcm1IWmNNcTZ4UjBINVBpUUZlYXNQZ3VmeEYwTFBOSHFyREV3WmU4X1JNb0xYby1LWE9qY2NvWHlNNElMWVI1d2JHX0NlQW5xZlF6YlZlbU1PbkZUd3NuUjJtaEp6QzllODNuWlhIYXRIb3pWNXNqTXFuUHdaY1BuczVDMERfdzRqRnowaGFJVlYydXJYbjlFclpYQkJXSl9oSDFma2l3M3JxR1p4Q2VHdnF2Umd1OEQxeU55SlBqOVlMVFRlNTZNdkFQYXRnR0xWOFB3YV9IYlRQdVhxMlhoejhWX2lnbDRGWUNKV2tTNUN1Q3FzcjBQVzhqSkhENHhoZmpoQ3VydlI3WU1XN2tVOUZQME9nTGtYbHhyYjJxdlZBSi1hc2pKbFBiU2FDZ191NG9vbHZnUFpjZWU4M0hobS1lRVNyQWRQelJYclNyUGFRSWNVV0U?oc=5",
+"date": "2026-12-24 10:54"
+},
+{
+"kind": "news",
+"title": "台股2天暴跌2249點！ 多頭總司令看好「這類股」：價值逐漸浮現",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQcGlrNU1hWHJQRjdwYzBqLW9VSUFMVUg2NnF0aDd0UnZBYl9KbXJUcEtWc1pWUmxlenhONVNMZ2VPa2gzY1JRMVF2MFdRVGE2dFo2U01sRTZtSkFZZmhoQ05tNXpSRHhRLUVuclBWdk9leV9PSEtRZDhnU25qZ3VTYjRIYTNjSUNhMURfQmdhN0RCTTBOd28yOVVnM2FJdmxwTV9XWG5meVFNWTU2ZGtSTmpTSmdUa1lCMXJ2RzJoemJNZHR1aXZOTE90YUEwMlNVdVlZT3NoZG5kQ0ttS2lLcXF2Q3FFZ1kwcm0wZW9yUVBiWHdXbzl2N3AwX2hwclZHYjQwTVNsa2VmVkttZXpKblVIUk53M2Uyd2ZDX2F0UlctRlV6Wk5VNks4eVVSMEN1OGpsWXJpeFJMZVN5VnBjUFVkOGthTGFHTlRqekV3RDIyVXYtVlo4NFlpNzNlT0YxX3FpaDZaQzhnVGR5eGc?oc=5",
+"date": "2026-12-24 10:43"
+},
+{
+"kind": "news",
 "title": "輝達一天之內補回大半跌幅，費半卻沒跟上 SpaceX傳下2,500億美元大單，沒帶動全部晶片股",
 "text": "",
 "impact": "待觀察",
@@ -1158,26 +1188,6 @@
 "source": "優分析 UAnalyze",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IQU9LUFhTVXFvZ2dmZGViNWpOZHhMN3o4cHNCaVhVTFFPSW5yVUhKR29xcnpBYlRETGJaZTN2aTA5STNsSU5fTzFrVWN3OUdIbGVOZWt3?oc=5",
 "date": "2026-12-24 10:10"
-},
-{
-"kind": "news",
-"title": "外資今年提款3兆空前絕後！台股回檔該逃命還是抄底？朱岳中點破3大關鍵指標《雅筑會客室》EP77｜朱岳中、張雅筑",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxNVXdsZEI5RVlCN3MtTDhJOFRvc0c2MlZZU1dpWmZiMk9EVExXTFZVVlJYelRIdGZZV1NOMXdvMTdQNnZyaHZNS2wwdFFxcElxSjkxUzc1Mno4eC1YTGNXX3FTVWdYNWYyQ0ZhbU1aUWZMck5IcVp3NFlnVTVQWW96aVJqSnhuUWxhSWhkQnhXRm1JRkdZOWZhYUppUS1CNVpRXzNCd0FhZkp4TVRWanZib1dUNkM0RVpaZFl3OWE4Um9xd1hZTXVNd0JHY1dfMU5LVU91cGhwbm5NQ2trWG9jY3JUSnVjUlVnTlQ2N2p3MW9uNGtLMmVGWXo2dXJZNXg2cDJvc05scEhPdWtNTUp1bTJJeWtFZjZ2U09NZjE2ZmlUWDVlYWxTTFZqU1dNSVR1SFo0d2RfZ0JVRU9MUXJBSlpLV0RGc2VvODhRUml1UnJXTmZNRkViTXhZQmpWNG9CXzEtcjd6RXFGUkk1WkxLVk1WRjBNSV9EaS1tSFh5S05OR3NSN2dmb0c2dmxVZnREQ0J5M0NhUklHWGxqWmlHRDRrYktPdWFhRUhsSEdhUGpBbzVoYlZwZzdNeW1kZTAzT0E3OUd1SzdocnBuTXR2RFlNLXhTVVU4OU92SVNBdzgxeFdFQ2ctWF9EbkViNmxEb283akRLMWlKeVQ1R2o2WlcwVVcxYkM0Z1RiZ0F1WEJmQVdJb01mNTdFX01UUTllY3JSdmJBQlExeUJzMXZ1ZlFNVDd0cFVKcWJPX1RoTEtwREN0bGhrc0ltZUNmSWpBT3VrVWJ3S0FvR2V5R29rdHNyMnVhS2pObjRzWDlXcGNiLU1MUmZRUENfeld4dnRPUV9kcDF6eWRLSGh0N0FzdWNEWG5sZW5yWGc?oc=5",
-"date": "2026-12-24 09:49"
-},
-{
-"kind": "news",
-"title": "台股開高一度大漲近720點！台積電領軍五大權值股 挑戰重返3.8萬關",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "UDN",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VRTRfRWFLNkRSMkFJdGIzQnlfWGpENmR1LVVvYkQ3WVBITWFjNmgxckoxaEIxdVh1aWxxOVU4SUxSanNlZHNGY28wdDBsUkx60gFWQVVfeXFMTjgzX2x5Z3lEZzVlMXlDWWtBMHowd0xtd0VMZ2dmUzA4dFlwdzdaSVhkeUVkcXZSR0owYnhYUk9RNi1zQk9MeEpfZHVzR1JrMEI3YXVPZWc?oc=5",
-"date": "2026-12-24 09:15"
 },
 {
 "kind": "news",
@@ -1201,20 +1211,10 @@
 },
 {
 "kind": "news",
-"title": "台指期夜盤漲近800點投顧：台股跌勢止緩醞釀反彈| 證券",
-"text": "",
-"impact": "偏多",
-"cat": "台指期",
-"source": "中央社 CNA",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZmdqS0t0NC0yeFduaEZXM04zOVhlZFlJb19od3diejJ4QmhOc1JZYTZMa29KdXhkekxtVGs3UzRHbnQwZWQ4b1hrcGRDaVJ0NUYwUlIwSTlyWnBLaFE?oc=5",
-"date": "2026-12-24 07:57"
-},
-{
-"kind": "news",
 "title": "台股今天拚反彈？台指期夜盤強彈近800點 台積電期貨收漲2.65%",
 "text": "",
 "impact": "偏多",
-"cat": "台股",
+"cat": "台指期",
 "source": "Yahoo股市",
 "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNZzdCazduckdVaFFldzM3TnM2VG0zZ3pkRHpZSlVzVDFmMmxkdUtxcGFxNXNRaVQzeHRwV1B3M0huenFwT2lFTlk5dTZuQkZvZUFqcGlXLWlkVnJNb2VpdXY2VU1ldEdULXZTNUwzQjVYU1kxNm8zTG56dG9iNnRPWlpSM2V0dE9FcnVUMHZMTkRJRnAySkh3czdac3VVUUE1TjNZUlZFRTJ4dGRMaS0yVUN5VlhMUTNtWndUTDhmRnk3a05OQWJjaHQybEFsTUtYLW5Xbk40YTRnYUl1Qk5vUXQ4aW1WLUtObVRtY085NlpqUGJrX3Z6R2tyT29UZTZfMW5VS1d6VEEtUENlTTEzRkZPLWRDclZQd0o0UGxnd2dQeWNzNGVyU19ZcFJtMWlTaGl3UEhBZXNZQzhtbDdnenRZWDlaalNGaGRLTUZja2M4MDNvdmxVT0xoQkxydkNVR0ppcU9TbXczQ2c0NnJjY0JNLWoyeTAxNWNn?oc=5",
 "date": "2026-12-24 07:30"
@@ -1231,13 +1231,13 @@
 },
 {
 "kind": "news",
-"title": "輝達帶動晶片股走揚 美股收紅費半漲逾1.7%",
+"title": "輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
 "text": "",
 "impact": "偏多",
 "cat": "國際",
-"source": "UDN",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiVjZudFZ3NmphYzdUMWJnYWZpZzhUekVNRzY5SUZCYm1Del9mdzRkTzNvV2Jzd0dtamxrOHRPTXFUcG9PY192Wi05SnFEOEo3?oc=5",
-"date": "2026-12-24 06:28"
+"source": "自由財經",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tbmRkbE11YUJpZlBDeHBaSnVTWUgxd1FobE13TTY1a01LZU1Yc2dPTnA5V2lhTnJ2MjZhTDVqX1FJaFJKWEdzeVJ2d2E0UDRoWmd1WmotdlVtZnlpVmFj0gFkQVVfeXFMTW94M2pQS0JFRl9HcmZIUmc5ZlFtbnE5VzRCUTE4NDk3d1MyTEEwcGF4S1FKQWJMSEd0SXNQZEhGaGg3aWVrYUJOSDRZeUZOSG1CSGVrMjNVM3JGYkY2M1RUd2ZJNg?oc=5",
+"date": "2026-12-24 07:10"
 },
 {
 "kind": "news",
