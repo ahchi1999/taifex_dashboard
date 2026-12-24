@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25 01:21",
+"updated": "2026-12-25 02:56",
 "rows": [
 {
 "id": "fspot",
@@ -381,9 +381,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 350.1,
+"value": 348.11,
 "unit": "美元",
-"note": "+0.07%",
+"note": "-0.50%",
 "asof": "2026-12-24 美股"
 },
 {
@@ -392,7 +392,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 32.98,
+"value": 32.99,
 "unit": "",
 "note": "",
 "asof": "2026-12-24 美股"
@@ -403,7 +403,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2309.4,
+"value": 2296.69,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -425,7 +425,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.93,
+"value": 8.33,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-24 美股"
@@ -436,9 +436,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -0.05,
+"value": -0.9,
 "unit": "%",
-"note": "收 9,825.90",
+"note": "收 9,743.25",
 "asof": "2026-12-24 美股"
 },
 {
@@ -447,9 +447,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": 0.76,
+"value": 0.63,
 "unit": "%",
-"note": "收 25,218.36",
+"note": "收 25,187.15",
 "asof": "2026-12-24 美股"
 },
 {
@@ -458,9 +458,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": 1.19,
+"value": 0.72,
 "unit": "%",
-"note": "收 142.49",
+"note": "收 141.83",
 "asof": "2026-12-24 美股"
 },
 {

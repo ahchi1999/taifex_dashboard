@@ -21,19 +21,19 @@
 "margin_date": "2026-12-24",
 "margin_yi": 4203.9539,
 "margin_chg_yi": 1.65288,
-"usdtwd": 32.981998443603516,
-"usdtwd_chg": -0.0959014892578125,
+"usdtwd": 32.987998962402344,
+"usdtwd_chg": -0.08990097045898438,
 "fx_date": "2026-12-24",
-"adr_premium_pct": 8.933942041620124,
+"adr_premium_pct": 8.334451279049437,
 "us_date": "2026-12-24 美股",
-"sox_pct": -0.054583092452531456,
-"nasdaq_pct": 0.7567093370273836,
-"nvda_pct": 1.1931027368076164,
-"us_vix": 14.960000038146973,
+"sox_pct": -0.8952719817387544,
+"nasdaq_pct": 0.6320256502857502,
+"nvda_pct": 0.7243834174746722,
+"us_vix": 14.819999694824219,
 "vix_date": "2026-12-24 美股",
-"us10y": 5.0320000648498535,
+"us10y": 5.0279998779296875,
 "rates_date": "2026-12-24 美股",
-"dxy": 106.06199645996094,
+"dxy": 106.06400299072266,
 "oi_date": "2026-12-24",
 "foreign_oi": -99484,
 "foreign_oi_chg": -881,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 350.1,
+"value": 348.11,
 "unit": "美元",
-"note": "+0.07%",
+"note": "-0.50%",
 "asof": "2026-12-24 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 32.98,
+"value": 32.99,
 "unit": "",
 "note": "",
 "asof": "2026-12-24 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2309.4,
+"value": 2296.69,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.93,
+"value": 8.33,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-24 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -0.05,
+"value": -0.9,
 "unit": "%",
-"note": "收 9,825.90",
+"note": "收 9,743.25",
 "asof": "2026-12-24 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": 0.76,
+"value": 0.63,
 "unit": "%",
-"note": "收 25,218.36",
+"note": "收 25,187.15",
 "asof": "2026-12-24 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": 1.19,
+"value": 0.72,
 "unit": "%",
-"note": "收 142.49",
+"note": "收 141.83",
 "asof": "2026-12-24 美股"
 },
 {
@@ -1160,9 +1160,9 @@
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jY0twenYxejNaZ2ZaRHRLQ2FMQmxhNGxxWjZualZQbUZVcEZSUU1QQWloZW1pY1BydHJ0WjFnYUdQclpyazVoRlRnNklVNE4yTVp3aVBwdFhZUdIBX0FVX3lxTE5PVHd4OTBXUG5nVnlyOW40dnhjYjVjLUNHZ0hxOGhfX3VTM2VHMXJ6X0pkem9yOGdSSnNqczFwd0ctWkp1dUZZRk9fV0VXSVlLcTFSbzB5TU94Y2hZanZJ?oc=5",
-"date": "2026-12-25 00:30"
+"source": "UDN",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WWC1Ia29rRnpiT0lkMWFaYTFHbHR5VHZxV2pmXzg0ZlZ1X0d0dU9OQm9tUUhGUXRoNWh2Sk9LVHJvMlFGNUlDdXRFeDFzQ0RmUVZr0gFYQVVfeXFMTVBuam1NaFZ2ZmhDN05fRDg0eVVDNGtDbHducTJGVk5IZGlGSVowbmJ0b3c0NjQyU01paFlSQ3d4a0tWckVyOERrYmZPNDAxNnMxcnIwNnZhbQ?oc=5",
+"date": "2026-12-25 01:59"
 },
 {
 "kind": "news",
@@ -1193,16 +1193,6 @@
 "source": "鉅亨網",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Cck5ETHlpUWtQVmdDX1F4NDluTVBwVkNPdWNmQ0o3SWhXRnB3VVNUT2NrZ2tHZ0xRb2hQczJpZTAyQWJOcmJPbWhWY1ozSFk?oc=5",
 "date": "2026-12-24 19:58"
-},
-{
-"kind": "news",
-"title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNRzNKdjZmX2U1cEMzVURybkhyRkduZG9ZTl9jUnE0UHNoNkFPR3ZVNHBIeTVJbnFyekNyWWU2MHFZVG9PUnlKMGxHYUVKNjlTVVJFYVg0U3pVOGdvVVcyQ0xTOGlpMnBzZXhQbVJaaFRpNW5RakJBUmhjLWlwelloeUVFV2M5a3VlV3VqcEVQUFB5SjZwLVc1em10M0tGYzFGRXR4bXJUaXpaNC00ekFHTG0wU2c2UUc1c011TWVKZ05GRGZWd0xUcUxIUE1DWEVsUU8zb0ZQTTFhMUIxaVpjYWZZa1QxVmxqQlUyVjdNWlNwMTMwWEgzczhMemNkbm5fa3NuQ0gxZ0RaY0dKX2NOa0wxMEdEZUhpM3hzYkRSSG9VUmZJaFZqQzd5OHpGWU5YMi1UNWlGMDc2U01mRUxvdnJZdVV4aU9MNUxGclRxUk94SUZSYUFZdG9tN3JKUk5hZC0zbzg3SVUtQzByUnJ5dUdhZUdidEljWlJQQUxHOVhCeHd0eG1sRkd0VVM1ZnVFNEs1dWRfR3NPZw?oc=5",
-"date": "2026-12-24 18:04"
 },
 {
 "kind": "news",
@@ -1243,6 +1233,16 @@
 "source": "永豐金證券",
 "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmJJX19FT0JkVzRFb3lZT2toNFhiSlFiYi0zdV9EU0huVkFOeHBtUHREek9oTGM3QnhHRWd5cWV5QjN0c2ZqcGVJNTIwUkdZcEJQc2ZfN09uRmdyUFdLOEtoVU5qeHZRVGU4OVVhZ1JFbC1LX1JBaVZtb0x5Y1FlRG52VzlnUTZFT0NfVzBnWXBjdU5FbUlrVDF1TnNEWnVDNUxhaGtfQ0Y1aG12aXpkVEhEeG8wQWlHM2tibGJJRUpTWEtTcXczMER0eVNaeDk4b2wtTHZWTmp4WWVSR2RIS0VoN2JVRF9USEpVSWJwc3F3U0tEZjhLRUgxOVhVQkVVZENWNUxZc0VLazEtbEpPNE1wSDU3c2g4QVZoZ1dxQXNSVlFNcm1IWmNNcTZ4UjBINVBpUUZlYXNQZ3VmeEYwTFBOSHFyREV3WmU4X1JNb0xYby1LWE9qY2NvWHlNNElMWVI1d2JHX0NlQW5xZlF6YlZlbU1PbkZUd3NuUjJtaEp6QzllODNuWlhIYXRIb3pWNXNqTXFuUHdaY1BuczVDMERfdzRqRnowaGFJVlYydXJYbjlFclpYQkJXSl9oSDFma2l3M3JxR1p4Q2VHdnF2Umd1OEQxeU55SlBqOVlMVFRlNTZNdkFQYXRnR0xWOFB3YV9IYlRQdVhxMlhoejhWX2lnbDRGWUNKV2tTNUN1Q3FzcjBQVzhqSkhENHhoZmpoQ3VydlI3WU1XN2tVOUZQME9nTGtYbHhyYjJxdlZBSi1hc2pKbFBiU2FDZ191NG9vbHZnUFpjZWU4M0hobS1lRVNyQWRQelJYclNyUGFRSWNVV0U?oc=5",
 "date": "2026-12-24 10:54"
+},
+{
+"kind": "news",
+"title": "台股2天暴跌2249點！ 多頭總司令看好「這類股」：價值逐漸浮現",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQcGlrNU1hWHJQRjdwYzBqLW9VSUFMVUg2NnF0aDd0UnZBYl9KbXJUcEtWc1pWUmxlenhONVNMZ2VPa2gzY1JRMVF2MFdRVGE2dFo2U01sRTZtSkFZZmhoQ05tNXpSRHhRLUVuclBWdk9leV9PSEtRZDhnU25qZ3VTYjRIYTNjSUNhMURfQmdhN0RCTTBOd28yOVVnM2FJdmxwTV9XWG5meVFNWTU2ZGtSTmpTSmdUa1lCMXJ2RzJoemJNZHR1aXZOTE90YUEwMlNVdVlZT3NoZG5kQ0ttS2lLcXF2Q3FFZ1kwcm0wZW9yUVBiWHdXbzl2N3AwX2hwclZHYjQwTVNsa2VmVkttZXpKblVIUk53M2Uyd2ZDX2F0UlctRlV6Wk5VNks4eVVSMEN1OGpsWXJpeFJMZVN5VnBjUFVkOGthTGFHTlRqekV3RDIyVXYtVlo4NFlpNzNlT0YxX3FpaDZaQzhnVGR5eGc?oc=5",
+"date": "2026-12-24 10:43"
 },
 {
 "kind": "news",
