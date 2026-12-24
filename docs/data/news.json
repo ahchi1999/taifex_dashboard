@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24 23:56",
+"updated": "2026-12-25 01:21",
 "rows": [
 {
 "kind": "lead",
@@ -27,13 +27,13 @@
 },
 {
 "kind": "news",
-"title": "快訊／美股聖誕行情發威！道瓊漲逾280點 台指期夜盤也猛衝",
+"title": "台股主、被動式ETF前十 台股科技、高息型寫佳績",
 "text": "",
 "impact": "待觀察",
-"cat": "台指期",
-"source": "TVBS新聞",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyQnpRQ0owelZLSWptMmxYWkJUeTFvZ2k2WG11WXdjZ1ZUQjZKQXVMVzUwTDV4ZjZKeEE4a0RyQ3E5V3dablI0MHpTeWFkWmM?oc=5",
-"date": "2026-12-24 22:50"
+"cat": "台股",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jY0twenYxejNaZ2ZaRHRLQ2FMQmxhNGxxWjZualZQbUZVcEZSUU1QQWloZW1pY1BydHJ0WjFnYUdQclpyazVoRlRnNklVNE4yTVp3aVBwdFhZUdIBX0FVX3lxTE5PVHd4OTBXUG5nVnlyOW40dnhjYjVjLUNHZ0hxOGhfX3VTM2VHMXJ6X0pkem9yOGdSSnNqczFwd0ctWkp1dUZZRk9fV0VXSVlLcTFSbzB5TU94Y2hZanZJ?oc=5",
+"date": "2026-12-25 00:30"
 },
 {
 "kind": "news",
@@ -67,16 +67,6 @@
 },
 {
 "kind": "news",
-"title": "【1224台股盤後】外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOaklHR0dFZzRrMkhGZUhkYlpXQi1OLUJyN21WN0Z5YkY5dERnR01uNU85UnpJMEJWOF9fdENESnNEbnVReEU4YjU0MmM2SDVCalN6V1A2b2kta210MXZXRjVfbTR2WExyNnd6VWFrRy1rV0ZPRG83ZDdQS0ZaUDZFQTZDNDlucGZsMklUeGxmVVFMd292WUVHVGxqRk9QUHAxM25qYU10bHVJVVg3SmlNcFZPd1ZKMVUxcnFJNUt3SUFWMnBDaXVWZzJxQnpLTnBoTHVUMWFUMkhjcUdpcXFidF9pdFdZVFJvdUNGbk1Id29LMTVKWFc2R3dqTE5YbWFJRnMwMTZ2Y3E3d0lhcm5RazNOaHlyOFExeTh2SFNMWEJNV3k4MXpTX0hlcVpMQ0dQNE5UWkl2azd6eTd0ZFJKN3hyUGxjbXEtTlVYWVduNy1PaU02QWNOSnV4QkRhNXV5YVpVVmtiVHNJSUV5cktFNUlHRGt1NXRNcG1Ddk9GTUFtRlFKM1dSNnludm5VMlN0aWVSUF9KVUdGZ01yQkYxSEpNdDN4Rjg1bG9UTkNLbTE2cTBaNkE1MjYzQTh5YjBwbktxYUVWYzFPaFROb1VVUmUxcW5RQnBBRzFCTjc1WFlOVHEwTmlxeHdzdXJyeHhsTXZacXB0VnBwd2VIaDJKcFkwNFRoREFFRERMUWJEcTZDaWNnQ1B2TkswRTdtVXF6Rk10RFEwVHJuR0FISFJGZzdMOGtuc2VTVVVGQ0M2WFJaMk45Sy1sN0hzZV95Y0JDMWxnbHJhSUEyWDN6NTZFcWhISTg?oc=5",
-"date": "2026-12-24 18:21"
-},
-{
-"kind": "news",
 "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
 "text": "",
 "impact": "待觀察",
@@ -84,6 +74,16 @@
 "source": "Yahoo股市",
 "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNRzNKdjZmX2U1cEMzVURybkhyRkduZG9ZTl9jUnE0UHNoNkFPR3ZVNHBIeTVJbnFyekNyWWU2MHFZVG9PUnlKMGxHYUVKNjlTVVJFYVg0U3pVOGdvVVcyQ0xTOGlpMnBzZXhQbVJaaFRpNW5RakJBUmhjLWlwelloeUVFV2M5a3VlV3VqcEVQUFB5SjZwLVc1em10M0tGYzFGRXR4bXJUaXpaNC00ekFHTG0wU2c2UUc1c011TWVKZ05GRGZWd0xUcUxIUE1DWEVsUU8zb0ZQTTFhMUIxaVpjYWZZa1QxVmxqQlUyVjdNWlNwMTMwWEgzczhMemNkbm5fa3NuQ0gxZ0RaY0dKX2NOa0wxMEdEZUhpM3hzYkRSSG9VUmZJaFZqQzd5OHpGWU5YMi1UNWlGMDc2U01mRUxvdnJZdVV4aU9MNUxGclRxUk94SUZSYUFZdG9tN3JKUk5hZC0zbzg3SVUtQzByUnJ5dUdhZUdidEljWlJQQUxHOVhCeHd0eG1sRkd0VVM1ZnVFNEs1dWRfR3NPZw?oc=5",
 "date": "2026-12-24 18:04"
+},
+{
+"kind": "news",
+"title": "台指期夜盤狹幅震盪 小跌14點",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "中時新聞網",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uOGlPYWItbWppT1hfUWlLbVNaanlVVWk1RmNvUzRFeWRzZHJYZTU1SVdEZ0xmWDVkb1FzM1YzR2dveWpiSWdwcW4zcVZ4SkJZYlFYcHJjTkZZeDR6OGRNWlJCZjZvZ3oyLWpjWDFn?oc=5",
+"date": "2026-12-24 17:50"
 },
 {
 "kind": "news",
