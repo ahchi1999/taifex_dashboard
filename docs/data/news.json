@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25 13:51",
+"updated": "2026-12-25 23:59",
 "rows": [
 {
 "kind": "lead",
@@ -27,23 +27,53 @@
 },
 {
 "kind": "news",
-"title": "台股高波動恐延續至明年首季！法人點名「五喜六憂」",
+"title": "為什麼我寫了一套自動化系統，每天整理台股新的競拍資訊（沙龍使用指南）",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
-"source": "UDN",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lUzVPMkYtaHBTVlRtSFJHcXhlb1Z2cHBvMFpRRm4ya0R4Q3dwaUdyMmVjck1lWG82SE9TNjUzQ3J2b0JrOUlaeUY3U1d5Vjdw0gFWQVVfeXFMTW5nbnFTRVE2R0RIcmZXTVJXNWdEUGxYX2YzSjhDUlRzSUk3bjBwSG1sZTlHRHNKQU5DaHJUTDR3N3FTMkJZNEJraEhocDFCSDdCeXNsLXc?oc=5",
-"date": "2026-12-25 13:18"
+"source": "vocus.cc",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wY2wxNlYwMElFTDE2MUdNeXlzMzRwc3dJczZvd0tMRnZaVkR5SC1XaGFoSWJDSjQ0c1FUWjZieW5mMU14ajVnaV9PRGxnU2pJZUN3WG9pWHROeXg1bFHSAWNBVV95cUxOZzZSb0NMWXhPYXlldlhORDgyYmpqM0pTd1E3d0kxMHZnNDJUOGJDQS05V0twMzVibXhOWXlXelZIakt1SUcweGRBelJuX1dpRmpKbnctVWNCWDNtMDV5Mzh2aDA?oc=5",
+"date": "2026-12-25 22:09"
 },
 {
 "kind": "news",
-"title": "【即時新聞】台股大漲768點重返3萬8！台積電領軍，這「3檔概念股」接棒上攻？",
+"title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！",
 "text": "",
-"impact": "偏多",
+"impact": "待觀察",
 "cat": "台股",
-"source": "CMoney投資網誌",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjlaa3JoeWFvaEdlaEx6VEs1ZkpQY05qX1VfaUpaN2tnd19BZm52YU40QXlqZThTOElyOGVkNmZjVUxSYXh4OUc3WkNNYjdlbExyVUYyTllmUzMzdW1VVnd3YVVPbnFiZk5VRmJjcDhPWTFZbFNCR1hTWEl5cWV4c3dyLVZWS2lrMGMxRll2WDk?oc=5",
-"date": "2026-12-25 11:02"
+"source": "StockFeel 股感",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
+"date": "2026-12-25 19:10"
+},
+{
+"kind": "news",
+"title": "TXF1! 台指期 15m 當沖實戰：如何用「時段流動性箱型與相對量能 RVOL」抓出夜盤假突破轉折？",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "TradingView",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJQ2xlYkltbHZUQVlWdDVXWGg2VkZPeWVfNEoxNGxjZVVOcHJlTGZKdmtjVTBwN3FmMmtObHg3VVkzaks3V19CVDhaVVp6eTh3c21MVGJkQWxVVWhn?oc=5",
+"date": "2026-12-25 18:31"
+},
+{
+"kind": "news",
+"title": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223",
+"text": "",
+"impact": "偏空",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYWpjUkpTMDdLQjBIazdqX25WcW82RDhYaXIwMjNaTlhDTnhkNlM2aUhWXzNGR3pVNG5BTlNwdkhEZWJzZ3VOLVhySTJJNXBweXA4ZHluWktQa1h0WXZHZjVVTDVmTTBHZmxudGc2aDdaaXc0N2U2M2tJa0FiUWRTRkx2STRBcnByeFZjTXczNFg4RGQxMjVqc1dYQjlVVW1xTDJaeE9UcGNOMG9xOUg4NDR4b3FVLTNFMURtOF9tSk92d2RzSW1QS0QwakppTlRBWDdUYVQxd0ZLWDRQa21TWHN2LURQRy1EOHRKXzVfVDJVT3NKczAzT3BwbEFnakg4UlJGcms2SDZ5XzY1QXJvYktrVElDd25ENnRNYnhkdUF5YjlOZlRGVmlRQ1BrVGVmeEVvOHRpOXlyTE5aaENrcENKRjkxanNCcWJtM3AxeGZWZWJfTW5ZY01rUThaTW8xRnl5Ujd2RkIwM2lrc0wzVEU0cVlpZTBYLUYtV1pTcGxuSm5uUThISUxtblVlTUpaSU9OQzloSjNmb0pRZUFZVEx5RjFCRTF1RE5UaXZYU1lja3FzOWxtc0laUmRFVHQzdzRKa3lPeGxfOFZiM0E3UWRSV3FaZVpoZEZ6QktMRFFCYnJnM0Q0MHRYSWhLWlZBZEhPUGI3NUpSR2tFUnhmYnV5U3pwS3Y2bjlJMXp5TWV1dVJxWGtWSkNlbEppdzNsWWRXOEFvTnN1TklIUTFBbS1Rb3RVQllRLTU3UjVEOUFselNEZFE?oc=5",
+"date": "2026-12-25 15:33"
+},
+{
+"kind": "news",
+"title": "台股狂彈768點別急著進場？陳嘉偉回補一半空單 下周鎖定這2檔補跌股",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOV21zMEdrYkF4OXM2Vk8tcWY1MVZ6Nnl0Uk1hWmpOSWRiQzRyVWM2eEdLVnFXTGZCclVhSHVYOW9FZEk2X3RGOEVlNVdsMkFVdmY3SEdlZHY4SWtaY1RYaHVfdnRUWXY1V2ZZbHBENUFVeU83UGU1R0txcV9OdnZiN0QyY1Z4RWJZNm4yRnZ3U21Ka3ZxZDZMbHZqYk9wQ2VUOHRpSGEwSWlwa1E0Nm8xTGRwSnZmNHE5Xy05LU9VNWQyWF9TR2llaVVScS1YYjNSZVhXZkZpWF9zYThmSHJ3NkVzNnh0cGpaWFBoOUxNUHhTRm9FcnlUa2t3Qjl4WHBVbnl5UmhpczhiZGhpbDVIS01SUmEzLV9ST0p2QXVUM25UcHAzVElPQWtDSGQydlplWmY2RTRiWlVFVkZLUERsbzlsWFdlY3IxYzV3eGZqTVRKQkJYMEJzNkJBWUxDWFNEVEltWTBIaVJQcW9qS3gzVnExbDl3YmNMSmUwNUJHLXlQQk15R3RrZE9HSkd0ZDZOSWV4bW5BenpjcmpQekhrSnFsOUJZR25C?oc=5",
+"date": "2026-12-25 13:15"
 },
 {
 "kind": "news",
@@ -57,6 +87,16 @@
 },
 {
 "kind": "news",
+"title": "美股平安夜多收紅！費半獨憔悴 台積電ADR下跌0.5％",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "旺得富理財網",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUVdmZEJUbHNnbG5XaEJjQ2pReWR6SnJKSzhLS25vUTl0WjlsLWNmYzBNUnpHWFVuLVBsb3hLLXZ6dndfaFpRQlJLV0JQclVlRjVnTmdBWktVR292enVVeUNVRzFQZDV0LXc?oc=5",
+"date": "2026-12-25 09:21"
+},
+{
+"kind": "news",
 "title": "美股｜三大指數齊紅迎耶誕行情 為何費半翻黑沒跟到？",
 "text": "",
 "impact": "待觀察",
@@ -67,16 +107,6 @@
 },
 {
 "kind": "news",
-"title": "川普將簽晶片管制！美股費半逆勢收黑　台指期高點急殺758點",
-"text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "Facebook",
-"url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOOXZRM2ZZZWtlMnFoQlZHRFEyUEpfRURlVzUyOU0zQV96b1dzSTBEQ2xrZGEyMjdlLVJpSTQ1eHBHdHlueGtNcFBzQTRhYnpncm9OUzBtUHdmZTBJOGJEU3RFanFrZzJPdWhQUEZTcWVtU01YSFR0SDZyTWotNjVTdVZjS2RGQkctdHItN1lzeEsybGFITXZQQ0xiLVVxLWwxOWN1OFBJUXNZYmN3T2JkUlA1Tmg2RElNODg5ZXpuN0RJZ3g4eWlOblJHT0VCZG80T2VYZ19aUG12LXJNNVllVHVfTWxsUjcwakJ6UnNWbGtua3k3QzZVTTVoc1czNm9oa3hJYW9BY3Q4SlkydlFsYWJ2a3FTaWsyRk83d0lkNjFuektqQmM0VkpuN25nVjVfLXpESzNaNkxlek42dnpBZjZvS2RjZWQ3UnVIS0h0QmYtVjBsWkdGWThqUGJrMWFhMUFaTGhZYlVWLWtQelhJTEVQenJUUXBjNDZobnlHTXU5TWZGZ1QyNGZEWWhPZw?oc=5",
-"date": "2026-12-25 07:14"
-},
-{
-"kind": "news",
 "title": "【美股盤勢】聖誕縮量交易，大盤收紅費半逆跌（2026.12.25）",
 "text": "",
 "impact": "偏多",
@@ -84,16 +114,6 @@
 "source": "CMoney投資網誌",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWXpYODRYS2pEVnNRY1QwU2ZiYTg1M0J2T3hDcWs2QUFEUndnZ1RuRUJhYjJjV0djMXRUOUtvLU16NXE2X3A4WGZPVGtreUNDUHdpVkJteGEyOVVmZDg3VVgtcHIybEpzamItSW95VjdqOWxCNU5tYVNKNDVMek9tbnNMam5HNC1aclBHNlVR?oc=5",
 "date": "2026-12-25 07:02"
-},
-{
-"kind": "news",
-"title": "台股重回3萬8仍不樂觀？陳重銘點年底反彈關鍵 行情全靠它撐了",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQd19vUzlFR29HeWYxb3c3dHltUXVTZlZHMDliZGN6Tm9Cb0l1eXozWjlkV2lsdE9FZXExOXMzem12bHRZdVFReVdUT2s1SGtLeVVHZFo5dHRIVWp3aGN6YkZackxxYmZXVE1MZUMzaEJ2VDNtZTVYemNxeVFmdmR5eW5HdkdicWtpMHFoY3ZkLUJVcnAyMVZJS0JkUF9JM19JaC1vM1lFREdRbTQ3ZVctYlppYmE2aDFUQkRBT2Y4dUF2VGl3ZGk3RVlzcmwzMlUwaWI5OXZsM2dRTHNERW1TNVI1dmR1VzFTajBGay1xREI1TUFuSzJsM0R6QVpJc1NEa3JURnk1NmFYY3dleEM5MW5ubTBKRFpHQVpSekZ2dzNESnZDQ1VXbEtSeU1Sd3dIbHBQSVlkdmZzTFVBamdOTS1FcWpkYjJXQnlhTXBGdURfYkpFSWl0SEJORlR4OExCSVp3bG5hZW1naUw4T3Z3d0t4eDNNRk1Ra3BKRWNsYVBVbFRRTWFhVkxHOGFRRE5mbldKMVVCQVk?oc=5",
-"date": "2026-12-25 06:45"
 },
 {
 "kind": "news",
@@ -117,33 +137,13 @@
 },
 {
 "kind": "news",
-"title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxObkh3SkJJWUtCRHktQjlkVWpYS1hLdXNtLXFYYWpCcFJnc2FnUEgyNEFqUVh4SVNkejdLMWpYWWIwWnFwbVk5ZXJ6SHRUS2NORWoxNEpMeHRIUzZzYlhwdlZjTVB3dXppYkg2d1JtU0ZfMHdfaGZGTm5hVHZzOVVfZTRrV0F5WnVySGkxTnQwS0Y2ODZkazNtYjJFM2pPSUh1c1N5VHdEWHJBdGZrWmk5VVVqNFdZYzdRUmM5TTYydV9KdmVXRTFxRWNqTGZTRGpiMTdfOGtBWmVENWNHUFMyVFRMSk9qSXVfOXpudGZ5LXRLd25jbGJud0JCSW1zdE1KUjhlU0hGWmdyMjR6dUQ3dm4wVlhDRGhrVFMxRUttUzdaQXlzaFVDaHE0eHVCMkRQRVhwNDUteHJUN2NzeUl2YVFoUW1na0xKQnNGNzV5aGdpNXg1SzdOOG1aOFdtNjdUX0VSX25TZzRKMFpoendrWjJYalBNQWxHeUdOd09kTUhVY0JXVWlkalBkUWVyUmdHTjhHd0paM3hYLVdNOFJmWEN2dlZGd1NXUjFuQ2FITi10QmpQd0JqcFVfcVFCcklGZFlhcGhtSUduWG9ZdWUxdng4OVdhd0NPem5PeUk4TDhxMzQwVEQzTl8xSEUzaDJTdE5IZF9rTFVQclZvQU1KRmRQVEZKV1c5X0o0Um55bEZ4T25TNVJVSl9QbDBLLTZjZHc?oc=5",
-"date": "2026-12-25 05:56"
-},
-{
-"kind": "news",
-"title": "快訊／美股聖誕行情發威！道瓊漲逾280點 台指期夜盤也猛衝",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "TVBS新聞",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyQnpRQ0owelZLSWptMmxYWkJUeTFvZ2k2WG11WXdjZ1ZUQjZKQXVMVzUwTDV4ZjZKeEE4a0RyQ3E5V3dablI0MHpTeWFkWmM?oc=5",
-"date": "2026-12-24 22:50"
-},
-{
-"kind": "news",
-"title": "台指期夜盤上半場由黑翻紅 蓄勢挑戰5日線",
+"title": "12月24日期交所夜盤行情",
 "text": "",
 "impact": "待觀察",
 "cat": "台指期",
 "source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWFZNYkQzVFNXV1ZJYXRaZEtIcTlFNU81R1lRbEdJVjhXYldaZVZFMUluT19kXzRHV3haaFZYUUxPdFFQTzloN0VWaHFiNVh5VVVrRHFjcGZuMHPSAWBBVV95cUxOaHVLb1VhMzJwT2lwN2RZQjQxaUpCekVCdmpyVXhrRUVJazVRQUVoeW9NMXBlbGxXRXhXOXZVd1NGWjYyNlJabUFTc25CVVM0VEstZThWZjdWY3NhZ3ZwelY?oc=5",
-"date": "2026-12-24 21:49"
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PSjUwSW9XNkgxTDVyWUJhV1NfSzVmUXhaNmVwTHpYNzVwa2owZFYzd1lZTFpnYVZuMWpnMzczbXgxTFFJZDE2cGtfTDRnODJ6T1dZNmJscUpNcW_SAWBBVV95cUxNSWtwazRQZkJULTNqaXZ0cnRPVjh4RE5ZMExNZ3hNdjYxZWNqNVRHLVN3SWxMaXBBSWJxNXRxWlIwQ0hZRV95S2hpaVBPV3Rtd0FGSE5Ob3g1Q0dlTFVkTjI?oc=5",
+"date": "2026-12-25 05:20"
 }
 ]
 }

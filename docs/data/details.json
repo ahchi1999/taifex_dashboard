@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25 13:51",
+"updated": "2026-12-25 23:59",
 "rows": [
 {
 "id": "basis",
@@ -403,7 +403,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2296.9,
+"value": 2296.48,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -425,7 +425,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.34,
+"value": 8.32,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-24 美股"
