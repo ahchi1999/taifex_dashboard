@@ -21,10 +21,10 @@
 "margin_date": "2026-12-24",
 "margin_yi": 4203.9539,
 "margin_chg_yi": 1.65288,
-"usdtwd": 32.98500061035156,
-"usdtwd_chg": -0.06869888305664062,
+"usdtwd": 32.98400115966797,
+"usdtwd_chg": -0.06969833374023438,
 "fx_date": "2026-12-25",
-"adr_premium_pct": 8.324604521610969,
+"adr_premium_pct": 8.321322269131493,
 "us_date": "2026-12-24 美股",
 "sox_pct": -0.8953017814252617,
 "nasdaq_pct": 0.6320256502857502,
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 32.99,
+"value": 32.98,
 "unit": "",
 "note": "",
 "asof": "2026-12-24 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2296.48,
+"value": 2296.41,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -1156,13 +1156,13 @@
 "news": [
 {
 "kind": "news",
-"title": "為什麼我寫了一套自動化系統，每天整理台股新的競拍資訊（沙龍使用指南）",
+"title": "12檔雙資力挺股 籌碼穩定 獲外資及投信聯手買超 | 市場焦點 | 證券",
 "text": "",
-"impact": "待觀察",
+"impact": "偏多",
 "cat": "台股",
-"source": "vocus.cc",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wY2wxNlYwMElFTDE2MUdNeXlzMzRwc3dJczZvd0tMRnZaVkR5SC1XaGFoSWJDSjQ0c1FUWjZieW5mMU14ajVnaV9PRGxnU2pJZUN3WG9pWHROeXg1bFHSAWNBVV95cUxOZzZSb0NMWXhPYXlldlhORDgyYmpqM0pTd1E3d0kxMHZnNDJUOGJDQS05V0twMzVibXhOWXlXelZIakt1SUcweGRBelJuX1dpRmpKbnctVWNCWDNtMDV5Mzh2aDA?oc=5",
-"date": "2026-12-25 22:09"
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTzVuMFRKTzZtQTNLNFdtRmdUdGZicFQ4dE9KTlR3UDVNZ0xLU216SU1FajJVMjJJQVNGV2h6MWlTSmJheGVkYjQ0YXA5LTVEWVNhODlHTUp1UQ?oc=5",
+"date": "2026-12-25 23:10"
 },
 {
 "kind": "news",
@@ -1172,7 +1172,7 @@
 "cat": "台股",
 "source": "StockFeel 股感",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
-"date": "2026-12-25 19:10"
+"date": "2026-12-25 19:26"
 },
 {
 "kind": "news",
