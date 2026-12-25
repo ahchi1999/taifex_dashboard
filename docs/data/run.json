@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25 10:45",
+"updated": "2026-12-25 13:51",
 "failed": [
 "期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
 "P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
@@ -7,15 +7,15 @@
 "前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown"
 ],
 "log": [
-"10:45:13 加權指數：到 2026-12-24，99 天",
-"10:45:13 [失敗] 期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
-"10:45:13 期交所三大法人失敗（403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown），改用 FinMind",
-"10:45:14 三大法人期貨：2026-12-24（FinMind）",
-"10:45:14 [失敗] P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
-"10:45:14 [失敗] 選擇權最大未平倉：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/optDataDown",
-"10:45:14 [失敗] 前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown",
-"10:45:15 外資現貨：2026-12-24",
-"10:45:15 融資餘額：2026-12-24",
-"10:45:17 新聞：12 則"
+"13:51:26 加權指數：到 2026-12-24，99 天",
+"13:51:26 [失敗] 期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
+"13:51:26 期交所三大法人失敗（403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown），改用 FinMind",
+"13:51:27 三大法人期貨：2026-12-24（FinMind）",
+"13:51:27 [失敗] P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
+"13:51:27 [失敗] 選擇權最大未平倉：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/optDataDown",
+"13:51:27 [失敗] 前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown",
+"13:51:28 外資現貨：2026-12-24",
+"13:51:28 融資餘額：2026-12-24",
+"13:51:30 新聞：12 則"
 ]
 }

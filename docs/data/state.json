@@ -21,19 +21,19 @@
 "margin_date": "2026-12-24",
 "margin_yi": 4203.9539,
 "margin_chg_yi": 1.65288,
-"usdtwd": 32.98500061035156,
-"usdtwd_chg": -0.06869888305664062,
+"usdtwd": 32.99100112915039,
+"usdtwd_chg": -0.0626983642578125,
 "fx_date": "2026-12-25",
-"adr_premium_pct": 8.324604521610969,
+"adr_premium_pct": 8.34431056416911,
 "us_date": "2026-12-24 美股",
-"sox_pct": -0.8952719817387544,
+"sox_pct": -0.8953017814252617,
 "nasdaq_pct": 0.6320256502857502,
 "nvda_pct": 0.7243834174746722,
 "us_vix": 14.819999694824219,
 "vix_date": "2026-12-24 美股",
 "us10y": 5.0279998779296875,
 "rates_date": "2026-12-24 美股",
-"dxy": 106.06400299072266,
+"dxy": 106.05999755859375,
 "oi_date": "2026-12-24",
 "foreign_oi": -99484,
 "foreign_oi_chg": -881,
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2296.48,
+"value": 2296.9,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.32,
+"value": 8.34,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-24 美股"
@@ -1156,6 +1156,26 @@
 "news": [
 {
 "kind": "news",
+"title": "台股高波動恐延續至明年首季！法人點名「五喜六憂」",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "UDN",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lUzVPMkYtaHBTVlRtSFJHcXhlb1Z2cHBvMFpRRm4ya0R4Q3dwaUdyMmVjck1lWG82SE9TNjUzQ3J2b0JrOUlaeUY3U1d5Vjdw0gFWQVVfeXFMTW5nbnFTRVE2R0RIcmZXTVJXNWdEUGxYX2YzSjhDUlRzSUk3bjBwSG1sZTlHRHNKQU5DaHJUTDR3N3FTMkJZNEJraEhocDFCSDdCeXNsLXc?oc=5",
+"date": "2026-12-25 13:18"
+},
+{
+"kind": "news",
+"title": "【即時新聞】台股大漲768點重返3萬8！台積電領軍，這「3檔概念股」接棒上攻？",
+"text": "",
+"impact": "偏多",
+"cat": "台股",
+"source": "CMoney投資網誌",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjlaa3JoeWFvaEdlaEx6VEs1ZkpQY05qX1VfaUpaN2tnd19BZm52YU40QXlqZThTOElyOGVkNmZjVUxSYXh4OUc3WkNNYjdlbExyVUYyTllmUzMzdW1VVnd3YVVPbnFiZk5VRmJjcDhPWTFZbFNCR1hTWEl5cWV4c3dyLVZWS2lrMGMxRll2WDk?oc=5",
+"date": "2026-12-25 11:02"
+},
+{
+"kind": "news",
 "title": "川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：「V轉規律」已啟動- 證券",
 "text": "",
 "impact": "待觀察",
@@ -1176,13 +1196,13 @@
 },
 {
 "kind": "news",
-"title": "川普將簽晶片管制法案！美股耶誕夜多收高、費半轉跌 台積電ADR跌0.50%",
+"title": "川普將簽晶片管制！美股費半逆勢收黑　台指期高點急殺758點",
 "text": "",
-"impact": "待觀察",
+"impact": "偏空",
 "cat": "國際",
-"source": "Yahoo新聞",
-"url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNT2FoSHZKM3J5bS1wTjN1cXFYNDRDWUVMRG0wX3lHODh0Zks0VnJENmc5RktabFJvVl9IME9UX0l0Xy1IUExpR0lkTlBLOWpuNlBYMkZPM3lEcDRUUFVVdHRoTGRTSF9ZalpxY0gycDlMaXdOLXpYLW5PaENZNWxTOW12YnFHM1Q4ZE8tUTZJdlVDV1ZfQWNkdTQ0WlRzOHo3M3c0dFB6U2hYOXY0V042Zm5wWjlIX3ZGQ3ZVMW82RlQ0RFhjX1ZVRVRRa3ZWeEVjb2JnWFE0RFBwSUJudmRUV2tMS2JCYUJzdUlwOWY3UzMyWDhMdUtNOUdKSzZMZjJfTzF2ZWg2a0h2b19tWWVQVDRHN3RyNUpRYkw5X0hNbUtDQktsb1lHc3pVTHJJSktBaXY4YXdUZVBDOTY2Y3h2YnBVZE16UzFmRmpYRVFRYU1ieEZwZEJxQTFTUldqSDUxc3AzN2xmQnlUTnJuZWlwTXl4THVqamlDX0w0WmZXOFgyelp5MlFHaXhMclA5MkxtZ04yNUZEbG4?oc=5",
-"date": "2026-12-25 08:48"
+"source": "Facebook",
+"url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOOXZRM2ZZZWtlMnFoQlZHRFEyUEpfRURlVzUyOU0zQV96b1dzSTBEQ2xrZGEyMjdlLVJpSTQ1eHBHdHlueGtNcFBzQTRhYnpncm9OUzBtUHdmZTBJOGJEU3RFanFrZzJPdWhQUEZTcWVtU01YSFR0SDZyTWotNjVTdVZjS2RGQkctdHItN1lzeEsybGFITXZQQ0xiLVVxLWwxOWN1OFBJUXNZYmN3T2JkUlA1Tmg2RElNODg5ZXpuN0RJZ3g4eWlOblJHT0VCZG80T2VYZ19aUG12LXJNNVllVHVfTWxsUjcwakJ6UnNWbGtua3k3QzZVTTVoc1czNm9oa3hJYW9BY3Q4SlkydlFsYWJ2a3FTaWsyRk83d0lkNjFuektqQmM0VkpuN25nVjVfLXpESzNaNkxlek42dnpBZjZvS2RjZWQ3UnVIS0h0QmYtVjBsWkdGWThqUGJrMWFhMUFaTGhZYlVWLWtQelhJTEVQenJUUXBjNDZobnlHTXU5TWZGZ1QyNGZEWWhPZw?oc=5",
+"date": "2026-12-25 07:14"
 },
 {
 "kind": "news",
@@ -1216,16 +1236,6 @@
 },
 {
 "kind": "news",
-"title": "台股迎「5大利多、6大利空」試煉　明年Q1仍處餘震期",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "ETtoday財經雲",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeTNkaTFDZHBiX3FManpuNXlQQkZPc3hnRlpkOXRmR1Q1TDgyNUFKT0xnT0lJLTF2X29MY0w4RHBGdGdwc3JxaGFMZE91RU9UNkHSAVBBVV95cUxOUXhOMGtPcl95Zkl2aEtEOHZuZi1BUEJLaUJzU1VlYkJTVlNjc3N3bWpMQVBwei03a1BzVzJONy1Ec3Z5cWV3dl9nNWtZSGJ3RA?oc=5",
-"date": "2026-12-25 06:05"
-},
-{
-"kind": "news",
 "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
 "text": "",
 "impact": "待觀察",
@@ -1243,16 +1253,6 @@
 "source": "永豐金證券",
 "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxObkh3SkJJWUtCRHktQjlkVWpYS1hLdXNtLXFYYWpCcFJnc2FnUEgyNEFqUVh4SVNkejdLMWpYWWIwWnFwbVk5ZXJ6SHRUS2NORWoxNEpMeHRIUzZzYlhwdlZjTVB3dXppYkg2d1JtU0ZfMHdfaGZGTm5hVHZzOVVfZTRrV0F5WnVySGkxTnQwS0Y2ODZkazNtYjJFM2pPSUh1c1N5VHdEWHJBdGZrWmk5VVVqNFdZYzdRUmM5TTYydV9KdmVXRTFxRWNqTGZTRGpiMTdfOGtBWmVENWNHUFMyVFRMSk9qSXVfOXpudGZ5LXRLd25jbGJud0JCSW1zdE1KUjhlU0hGWmdyMjR6dUQ3dm4wVlhDRGhrVFMxRUttUzdaQXlzaFVDaHE0eHVCMkRQRVhwNDUteHJUN2NzeUl2YVFoUW1na0xKQnNGNzV5aGdpNXg1SzdOOG1aOFdtNjdUX0VSX25TZzRKMFpoendrWjJYalBNQWxHeUdOd09kTUhVY0JXVWlkalBkUWVyUmdHTjhHd0paM3hYLVdNOFJmWEN2dlZGd1NXUjFuQ2FITi10QmpQd0JqcFVfcVFCcklGZFlhcGhtSUduWG9ZdWUxdng4OVdhd0NPem5PeUk4TDhxMzQwVEQzTl8xSEUzaDJTdE5IZF9rTFVQclZvQU1KRmRQVEZKV1c5X0o0Um55bEZ4T25TNVJVSl9QbDBLLTZjZHc?oc=5",
 "date": "2026-12-25 05:56"
-},
-{
-"kind": "news",
-"title": "台股拚重返40K 先過「升息、美債、晶片法」三關",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CbklMeGcyU2tFTmxudFNqZUp0eHlBclVYVWRrZmFMczRUVlJqbnNjbjltbVVRU1hma2FWeEEyY2NubkQ4WVlTQjd6aXZHV0xFX05KM3FsMGIxUdIBX0FVX3lxTFA2eDdjM3hPMTVFaGR6VWxqckZrVE5OSy13ZTl5TW40ZlVPLXg2cF9QRzhBNHJ6YklIM2hiZkxmYVpvakdxaTNmUHRid1JLQXJiMXZ6WTB4TExlLVZUYjZz?oc=5",
-"date": "2026-12-25 04:17"
 },
 {
 "kind": "news",
