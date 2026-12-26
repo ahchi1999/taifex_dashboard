@@ -21,10 +21,10 @@
 "margin_date": "2026-12-24",
 "margin_yi": 4203.9539,
 "margin_chg_yi": 1.65288,
-"usdtwd": 33.0536994934082,
-"usdtwd_chg": -0.024200439453125,
-"fx_date": "2026-12-24",
-"adr_premium_pct": 8.550215532691308,
+"usdtwd": 32.983001708984375,
+"usdtwd_chg": -0.07069778442382812,
+"fx_date": "2026-12-26",
+"adr_premium_pct": 8.318040016651995,
 "us_date": "2026-12-24 美股",
 "sox_pct": -0.8953017814252617,
 "nasdaq_pct": 0.6320256502857502,
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.05,
+"value": 32.98,
 "unit": "",
 "note": "",
 "asof": "2026-12-24 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2301.26,
+"value": 2296.34,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-24 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.55,
+"value": 8.32,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-24 美股"
@@ -1156,20 +1156,40 @@
 "news": [
 {
 "kind": "news",
-"title": "2026/12/26 早晨財經重點",
+"title": "費半跌近三成 富蘭克林揭2027投資策略！",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWRzQWludG1YVUxxY0N6Q3JwcV9kVXhkQXBaMTB4c0NFZHAyQkJKMVYtSGJBVEE5WVB3RUN5YkxvTklqd0hTWjlVOGtKZTVuT1NOcl85S2U4YVFxTlpFSmJqTVhGYjNRS3loMk5vOFBDUjZTcE1FMlNNc0xVRXE2UFdqb01COU81c1RuNnYzUmpldlpnMnBBSFBJM0xIb3NUWEkyWjliZ1c4Qk9NVzg2eFFLMjB1MUxGd213anVIY215R2h3ZllCV0tpN29IeUxMcXRRLWhQeFFwbmlYeDgxdTRKMlAzOHRIWnI0NnlLTGZkVEZiRXQxVjA0NTEySXpsdzN1NTRKTWJfSk1FZG5GS3Z4eFY1Zw?oc=5",
+"date": "2026-12-26 12:38"
+},
+{
+"kind": "news",
+"title": "簽約鎖到2033年！記憶體7年長約狂潮與費半獨跌真相｜讀懂財經・深度特輯",
 "text": "",
 "impact": "待觀察",
 "cat": "國際",
 "source": "vocus.cc",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4OGJ5NFFsQXM3OUFhSV9Ed0M0dzdRbDRRNkRLWXJnSGtFUUExeHJrU2Z1TWtFbGtwZmhoN3J4UFdLUWFHdWFPYnFEZVJTc2NRT0dUYndmU1VYelZQX0HSAWNBVV95cUxPeWtyMFZqRy1ZRWI0ZzFyNzcxNDE5b0FmXzlXMmJ1akZtQ1dVNWpwRzZFVHRJWHVNSzFaWVEyMjVicVNCLUhkQ3RrN2hGa0hoVVEyN2hqY0trc2NEWEpoRFJWcjQ?oc=5",
-"date": "2026-12-26 09:53"
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYcUZ5eDlLRzBlSUMtOHZkYzRDSnVQZ3Fhenkzam9GRUNKWmlpdFowVURSVDgyc2hoUGRtRFZnWURaZjJkU3RXQ2JMbmlVVk1McDRHZU9HRnRTUjVnN1HSAWNBVV95cUxOQUhKVGZxeXdvY0pac05PRk0xTndvYXFIZmJtakVibmtKeGh3VVl2anRlQUx6VFQtQkhvMUhyblIxUUhQSzFybndEMUtpU3UteEFSTV8xU2QwdGhVb0x4Wi1kZms?oc=5",
+"date": "2026-12-26 12:30"
+},
+{
+"kind": "news",
+"title": "台股10萬點不夠看？吳嘉隆喊13萬點起跳：台積電EPS要站上300元",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUFpFUU1XdDNrcE5TUXZhb1pZaG0tdFFhenBzVTNOMDlQSFd1WmhPV0dZZ3pYdUxDcDhuNnFkRC1yWmRxeWN6R3VqZWEyZm05d3JWbWswOUQ1MFBpQjRJcEtsM1g2dFV3YjZXU3JOUWJfNVhrTTZxOE5VOGFJeS1nUGx3Y1ZHMXhnZTlGZ0IyWDN4anpLRmxjbmpYQjJ0V2xmOGExQ2dQVTVETDgwOWlSQlpQaE9qemU3TEwtcDNkdEFva2UtRVdEMnYycFpQV0FCODN4dHd1VkdTajh6SjN4ZWVib0JydE5Mem9na0RicmZxRHp3Z1pjNC05TUJrSnB1eFNTekJhVVVBdUJXQjhKWlpfckxVdDNtV1pZU1pBMlJsV1RSSjBjQTJCZTFoeHJTOC1xRmpNcFR4VEt0MHVJLTV3QkVYSXJhb3ZGaFl6WVhuVmIzR2Q2aVRQc2FOSkZRWnRKRURtdktlaDgzdEQyMklJWQ?oc=5",
+"date": "2026-12-26 12:05"
 },
 {
 "kind": "news",
 "title": "台股下週開盤刺激了？台指期夜盤翻車 網兩極反應曝光",
 "text": "",
 "impact": "待觀察",
-"cat": "台指期",
+"cat": "台股",
 "source": "自由財經",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pbS1fVEZSUUhlU01Sc0dhb0RRak9PNlcxenZYVkpCT08wMEVia3MxdlFfOFR1SkNWVzFFSDlyeU1VbjdKU1o4QjJZVEhWenphc0dTOWRUeTRWTzhKU3VZ0gFkQVVfeXFMTmE4SWx2dThlTGFsZ1VBd0hrMG8wc2tyMmN6QmhBZFpYSXh1M0xnZjd3NzMtVURHZGVzd2xuZUZhalBKR2FOYjk3Q2FDWW9XYkZzRnQzaU5PLXRmMG5Zel9ETnhyUw?oc=5",
 "date": "2026-12-26 09:43"
@@ -1196,16 +1216,6 @@
 },
 {
 "kind": "news",
-"title": "台股重挫逾萬點免驚？《股民最大黨》杜金龍喊2027攻5萬3千點！",
-"text": "",
-"impact": "偏空",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSV9JR2FZOFZTOU1jUE1oTk1Uejg2NnNPcEsyRWp5M05KS2xOQlR0R0FwMFAwZjhVbndSdTJwOEU1dVdqVmlkdGtjYmRaa0xEU1NTX1BuZnBIcmNfT0l3azZ4Q2RoQnpmSnU3NEg3eFdqbkpWMXVFV0MxR0gyZE1PSjA0SHdxblFmYVZmOW5lMUZxdHdleVd1SnZURGJiLTcycm0tQ0RxVTJSXzd0UXJGV05yZWF5ZjBMX3Y3UERDUWRHcTExbGZFQmpsVkVKNDZPRVVrem1XVjZNd0RQWnlLNEZPQUlqSWhxeVQ1NGpoV1pITV9nVkNsaFh5SldDaG5JYUxoZHZrNkJETXJCbGQ0RjVVSUpmaURFWVNWOGkxT3VkTFNyVE8wclFMMlVoc2xtX2RTajZCT1R4THBEcnRfUlpneTJJVjRsSVZDa1hEbGJhWXd5ekNDWFJEWVhZZTJtcUhRajZkQ3l4dF9tSVE?oc=5",
-"date": "2026-12-26 08:17"
-},
-{
-"kind": "news",
 "title": "AI不再遍地黃金？2027年台股迎新考驗0056、00878等5檔ETF換股洩端倪- 證券",
 "text": "",
 "impact": "待觀察",
@@ -1216,13 +1226,13 @@
 },
 {
 "kind": "news",
-"title": "AI鬧錢荒》台股逾30檔AI股 越敢借越會賺",
+"title": "國泰費城半導體(00830) 個股概覽 | 個股 - 股市",
 "text": "",
 "impact": "待觀察",
-"cat": "台股",
-"source": "自由財經",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80Wnd6ZmthOXdkaGIzcXNtUDUtN0djZlFoTlNHZVBfc0RodEcwNkNpbWdVQ0FFQXFwSzRYVnJqX0dMZjlFR0FIMVVPZ09UeVV5WFctY1hqYkNoT2psbmRv?oc=5",
-"date": "2026-12-26 07:35"
+"cat": "國際",
+"source": "CMoney",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BaWotY0cxTGJxVG5Ba1ptU0k5WU44TmdMVW5Wb1VuVmROcDliYlREYVNpX1NXeUVBYU44b0lJdjNjRHR1Wkc4UzA2VktNbmxZZVNDUg?oc=5",
+"date": "2026-12-26 07:19"
 },
 {
 "kind": "news",
@@ -1233,16 +1243,6 @@
 "source": "非凡新聞台",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tZWxyWEV2UlQ0cER5RFR6ZkdNeGZ1dEdNUG5TWkNObVJ0RUI2M2VlSVAzR25nSTJPbTN2LXRRb2lnLWJMOE5ucXZPQTFlelVyRkxBY1JheGVEWGRo?oc=5",
 "date": "2026-12-26 03:21"
-},
-{
-"kind": "news",
-"title": "華爾街看明年美股掀多空論戰 AI 交易仍面臨兩大考驗",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YTTN3MnpwVHhJQ2RtamducVJkWE90S3JYalNJdnAxbHUtUUdIeEtCLWhpMnZGRW5TQktYcEtYcUlNZU54d2lTb3BQdmRBa2NFWWRQUTcwRmw0ZVlw0gFiQVVfeXFMTWFZellHREgzTmgzVFo2V3hvQkF5b2VjMnBoUV9UeXB2eV9zM3h5bHJsLVVBWldCSFlZeTU0d3V5ZmJha21qeGdvQllHVVZmU2lkdmtZa3hENlU4aXNrZEtwaUE?oc=5",
-"date": "2026-12-26 03:09"
 },
 {
 "kind": "news",
@@ -1266,13 +1266,13 @@
 },
 {
 "kind": "news",
-"title": "美中延長貿易休兵 美股多收高.費半逆勢收黑",
+"title": "TXF1! 台指期 15m 當沖實戰：如何用「時段流動性箱型與相對量能 RVOL」抓出夜盤假突破轉折？",
 "text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "Yahoo新聞",
-"url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOd1ItQ2U4elBhRG5COVVPTVY4UW9DYURRc0FBY0tBa2VGVFgwejNWY0ZDRjlEcHJYMmhEY0RJYjhYZWp3em93OTNnNW9WLVExMnhTbFpvYkVPUF82dzRTRE1wMnBnYVVBOHJkS3lPcV9pUVIwQWozQVoxcEFwLXFsRE1yYVZOZHRTcUxHYXZWd1lZN1VQNUFjdk5Ha29tdWRCZmVrSFVnUU9Pa191R1VxTzZTR3llV3FtYXFnOTQ2Q01TVENZcFdpY1BjQXR3bjlZcERzdzlUSjRINGNOeEp2eHJaMGlNSndiRVFtVENPM0RZbUFrNy1lSDJfOThiTV9NQlQwSm9sVzhManF1ZS1oRXctdjNIdHVZcUJvM21LbmNLeThVMkJhc0tIUHZTUWNiSFJZc0JkRlFFdw?oc=5",
-"date": "2026-12-25 12:23"
+"impact": "待觀察",
+"cat": "台指期",
+"source": "TradingView",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJQ2xlYkltbHZUQVlWdDVXWGg2VkZPeWVfNEoxNGxjZVVOcHJlTGZKdmtjVTBwN3FmMmtObHg3VVkzaks3V19CVDhaVVp6eTh3c21MVGJkQWxVVWhn?oc=5",
+"date": "2026-12-25 18:31"
 }
 ]
 }
