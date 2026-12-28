@@ -1,181 +1,16 @@
 {
-"updated": "2026-12-26 13:44",
+"updated": "2026-12-29 03:27",
 "rows": [
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202701（近月）",
-"long": null,
-"short": null,
-"value": 263.0,
-"unit": "點",
-"note": "期貨 38,303",
-"asof": "2026-12-24"
-},
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202702",
-"long": null,
-"short": null,
-"value": 403.0,
-"unit": "點",
-"note": "期貨 38,443",
-"asof": "2026-12-24"
-},
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202703",
-"long": null,
-"short": null,
-"value": 538.0,
-"unit": "點",
-"note": "期貨 38,578",
-"asof": "2026-12-24"
-},
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202706",
-"long": null,
-"short": null,
-"value": 890.0,
-"unit": "點",
-"note": "期貨 38,930",
-"asof": "2026-12-24"
-},
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202709",
-"long": null,
-"short": null,
-"value": 775.0,
-"unit": "點",
-"note": "期貨 38,815",
-"asof": "2026-12-24"
-},
-{
-"id": "basis",
-"group": "2026-12-24 日盤收盤減加權指數",
-"item": "202712",
-"long": null,
-"short": null,
-"value": 1102.0,
-"unit": "點",
-"note": "期貨 39,142",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "賣權未平倉",
-"long": null,
-"short": null,
-"value": 57700.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "買權未平倉",
-"long": null,
-"short": null,
-"value": 96253.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "未平倉比",
-"long": null,
-"short": null,
-"value": 59.95,
-"unit": "%",
-"note": "賣權 ÷ 買權",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "賣權成交量",
-"long": null,
-"short": null,
-"value": 133483.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "買權成交量",
-"long": null,
-"short": null,
-"value": 106583.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "臺指選擇權",
-"item": "成交量比",
-"long": null,
-"short": null,
-"value": 125.24,
-"unit": "%",
-"note": "賣權 ÷ 買權",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "近月 202701 最大未平倉履約價",
-"item": "買權",
-"long": null,
-"short": null,
-"value": 42000,
-"unit": "",
-"note": "未平倉 1,629 口",
-"asof": "2026-12-24"
-},
-{
-"id": "pc",
-"group": "近月 202701 最大未平倉履約價",
-"item": "賣權",
-"long": null,
-"short": null,
-"value": 30600,
-"unit": "",
-"note": "未平倉 1,018 口",
-"asof": "2026-12-24"
-},
-{
-"id": "top10",
-"group": "所有月份",
-"item": "前十大交易人",
-"long": 101991.0,
-"short": 87648.0,
-"value": 14343.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-24"
-},
 {
 "id": "fspot",
 "group": "大盤",
 "item": "加權指數收盤",
 "long": null,
 "short": null,
-"value": 38040.02,
+"value": 37870.34,
 "unit": "",
-"note": "+768.89 點",
-"asof": "2026-12-24"
+"note": "-169.68 點",
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -183,87 +18,153 @@
 "item": "成交金額",
 "long": null,
 "short": null,
-"value": 5883,
+"value": 5467,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202701（近月）",
+"long": null,
+"short": null,
+"value": 109.7,
+"unit": "點",
+"note": "期貨 37,980",
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202702",
+"long": null,
+"short": null,
+"value": 249.7,
+"unit": "點",
+"note": "期貨 38,120",
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202703",
+"long": null,
+"short": null,
+"value": 360.7,
+"unit": "點",
+"note": "期貨 38,231",
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202706",
+"long": null,
+"short": null,
+"value": 684.7,
+"unit": "點",
+"note": "期貨 38,555",
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202709",
+"long": null,
+"short": null,
+"value": 641.7,
+"unit": "點",
+"note": "期貨 38,512",
+"asof": "2026-12-28"
+},
+{
+"id": "basis",
+"group": "2026-12-28 日盤收盤減加權指數",
+"item": "202712",
+"long": null,
+"short": null,
+"value": 1009.7,
+"unit": "點",
+"note": "期貨 38,880",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "外資",
-"long": 6071,
-"short": 105555,
-"value": -99484,
+"long": 6590,
+"short": 105222,
+"value": -98632,
 "unit": "口",
-"note": "較前日 -881 口",
-"asof": "2026-12-24"
+"note": "較前日 +852 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "投信",
-"long": 102353,
-"short": 3736,
-"value": 98617,
+"long": 102145,
+"short": 3828,
+"value": 98317,
 "unit": "口",
-"note": "較前日 +2,252 口",
-"asof": "2026-12-24"
+"note": "較前日 -300 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "自營商",
-"long": 1749,
-"short": 4420,
-"value": -2671,
+"long": 1675,
+"short": 5015,
+"value": -3340,
 "unit": "口",
-"note": "較前日 -588 口",
-"asof": "2026-12-24"
+"note": "較前日 -669 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "外資",
-"long": 3641,
-"short": 2254,
-"value": 1387,
+"long": 4188,
+"short": 3924,
+"value": 264,
 "unit": "口",
-"note": "較前日 -716 口",
-"asof": "2026-12-24"
+"note": "較前日 -1,123 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "投信",
 "long": 106,
-"short": 142,
-"value": -36,
+"short": 144,
+"value": -38,
 "unit": "口",
-"note": "較前日 +7 口",
-"asof": "2026-12-24"
+"note": "較前日 -2 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "自營商",
-"long": 850,
-"short": 7300,
-"value": -6450,
+"long": 803,
+"short": 6324,
+"value": -5521,
 "unit": "口",
-"note": "較前日 -1,294 口",
-"asof": "2026-12-24"
+"note": "較前日 +929 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "外資",
-"long": 15226,
-"short": 776,
-"value": 14450,
+"long": 12074,
+"short": 886,
+"value": 11188,
 "unit": "口",
-"note": "較前日 +7,907 口",
-"asof": "2026-12-24"
+"note": "較前日 -3,262 口",
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
@@ -274,18 +175,18 @@
 "value": 0,
 "unit": "口",
 "note": "較前日 +0 口",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "自營商",
-"long": 2111,
-"short": 32255,
-"value": -30144,
+"long": 1654,
+"short": 31746,
+"value": -30092,
 "unit": "口",
-"note": "較前日 +2,473 口",
-"asof": "2026-12-24"
+"note": "較前日 +52 口",
+"asof": "2026-12-28"
 },
 {
 "id": "retail",
@@ -293,10 +194,10 @@
 "item": "三大法人淨未平倉",
 "long": null,
 "short": null,
-"value": -15694.0,
+"value": -18904.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "retail",
@@ -304,10 +205,109 @@
 "item": "全市場未平倉",
 "long": null,
 "short": null,
-"value": 81896.0,
+"value": 77947.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "賣權未平倉",
+"long": null,
+"short": null,
+"value": 32233.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "買權未平倉",
+"long": null,
+"short": null,
+"value": 72925.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "未平倉比",
+"long": null,
+"short": null,
+"value": 44.2,
+"unit": "%",
+"note": "賣權 ÷ 買權",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "賣權成交量",
+"long": null,
+"short": null,
+"value": 245422.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "買權成交量",
+"long": null,
+"short": null,
+"value": 298610.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "臺指選擇權",
+"item": "成交量比",
+"long": null,
+"short": null,
+"value": 82.19,
+"unit": "%",
+"note": "賣權 ÷ 買權",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "近月 202701 最大未平倉履約價",
+"item": "買權",
+"long": null,
+"short": null,
+"value": 42000,
+"unit": "",
+"note": "未平倉 1,633 口",
+"asof": "2026-12-28"
+},
+{
+"id": "pc",
+"group": "近月 202701 最大未平倉履約價",
+"item": "賣權",
+"long": null,
+"short": null,
+"value": 30600,
+"unit": "",
+"note": "未平倉 1,113 口",
+"asof": "2026-12-28"
+},
+{
+"id": "top10",
+"group": "所有月份",
+"item": "前十大交易人",
+"long": 102982.0,
+"short": 87558.0,
+"value": 15424.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -315,10 +315,10 @@
 "item": "自營商(自行買賣)",
 "long": null,
 "short": null,
-"value": 14.51,
+"value": -3.47,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -326,10 +326,10 @@
 "item": "自營商(避險)",
 "long": null,
 "short": null,
-"value": 6.18,
+"value": -2.81,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -337,10 +337,10 @@
 "item": "投信",
 "long": null,
 "short": null,
-"value": -49.9,
+"value": 23.44,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -348,10 +348,10 @@
 "item": "外資及陸資(不含外資自營商)",
 "long": null,
 "short": null,
-"value": 253.0,
+"value": 17.06,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -362,7 +362,7 @@
 "value": 0.0,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "fspot",
@@ -370,10 +370,10 @@
 "item": "合計",
 "long": null,
 "short": null,
-"value": 223.79,
+"value": 34.23,
 "unit": "億",
 "note": "",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 },
 {
 "id": "adr",
@@ -381,10 +381,10 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 348.11,
+"value": 346.12,
 "unit": "美元",
-"note": "-0.50%",
-"asof": "2026-12-24 美股"
+"note": "-0.57%",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "adr",
@@ -392,10 +392,10 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 32.98,
+"value": 33.05,
 "unit": "",
 "note": "",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 },
 {
 "id": "adr",
@@ -403,10 +403,10 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2296.34,
+"value": 2287.99,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 },
 {
 "id": "adr",
@@ -416,8 +416,8 @@
 "short": null,
 "value": 2120.0,
 "unit": "元",
-"note": "2026-12-24",
-"asof": "2026-12-24 美股"
+"note": "2026-12-28",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "adr",
@@ -425,10 +425,10 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.32,
+"value": 7.92,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 },
 {
 "id": "ustech",
@@ -436,10 +436,10 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -0.9,
+"value": 0.06,
 "unit": "%",
-"note": "收 9,743.25",
-"asof": "2026-12-24 美股"
+"note": "收 9,749.51",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "ustech",
@@ -447,10 +447,10 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": 0.63,
+"value": -0.43,
 "unit": "%",
-"note": "收 25,187.15",
-"asof": "2026-12-24 美股"
+"note": "收 25,078.12",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "ustech",
@@ -458,10 +458,10 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": 0.72,
+"value": -0.58,
 "unit": "%",
-"note": "收 141.83",
-"asof": "2026-12-24 美股"
+"note": "收 141.01",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "rates",
@@ -472,7 +472,7 @@
 "value": 5.03,
 "unit": "%",
 "note": "+0.00",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 },
 {
 "id": "rates",
@@ -480,10 +480,10 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.06,
+"value": 106.39,
 "unit": "",
-"note": "-0.31",
-"asof": "2026-12-24 美股"
+"note": "+0.33",
+"asof": "2026-12-28 美股"
 },
 {
 "id": "rates",
@@ -494,7 +494,7 @@
 "value": 4.85,
 "unit": "%",
 "note": "",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 },
 {
 "id": "rates",
@@ -505,7 +505,7 @@
 "value": 18,
 "unit": "基點",
 "note": "",
-"asof": "2026-12-24 美股"
+"asof": "2026-12-28 美股"
 }
 ]
 }
