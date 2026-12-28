@@ -21,19 +21,19 @@
 "margin_date": "2026-12-28",
 "margin_yi": 4177.33738,
 "margin_chg_yi": -26.61652,
-"usdtwd": 33.051998138427734,
-"usdtwd_chg": -0.00170135498046875,
+"usdtwd": 33.05500030517578,
+"usdtwd_chg": 0.001300811767578125,
 "fx_date": "2026-12-28",
-"adr_premium_pct": 7.924126738546211,
+"adr_premium_pct": 8.460939390967015,
 "us_date": "2026-12-28 美股",
-"sox_pct": 0.06424720319195831,
-"nasdaq_pct": -0.4328689115644546,
-"nvda_pct": -0.5816801364953106,
-"us_vix": 15.829999923706055,
+"sox_pct": 0.39329110858798977,
+"nasdaq_pct": -0.4670117552034836,
+"nvda_pct": 0.021151222526683,
+"us_vix": 15.520000457763672,
 "vix_date": "2026-12-28 美股",
-"us10y": 5.029999732971191,
+"us10y": 5.0360002517700195,
 "rates_date": "2026-12-28 美股",
-"dxy": 106.3949966430664,
+"dxy": 106.42900085449219,
 "oi_date": "2026-12-28",
 "foreign_oi": -98632,
 "foreign_oi_chg": 852,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 346.12,
+"value": 347.81,
 "unit": "美元",
-"note": "-0.57%",
+"note": "-0.09%",
 "asof": "2026-12-28 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.05,
+"value": 33.06,
 "unit": "",
 "note": "",
 "asof": "2026-12-28 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2287.99,
+"value": 2299.37,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-28 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 7.92,
+"value": 8.46,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-28 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": 0.06,
+"value": 0.39,
 "unit": "%",
-"note": "收 9,749.51",
+"note": "收 9,781.57",
 "asof": "2026-12-28 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.43,
+"value": -0.47,
 "unit": "%",
-"note": "收 25,078.12",
+"note": "收 25,069.52",
 "asof": "2026-12-28 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -0.58,
+"value": 0.02,
 "unit": "%",
-"note": "收 141.01",
+"note": "收 141.86",
 "asof": "2026-12-28 美股"
 },
 {
@@ -510,9 +510,9 @@
 "item": "美 10 年債",
 "long": null,
 "short": null,
-"value": 5.03,
+"value": 5.04,
 "unit": "%",
-"note": "+0.00",
+"note": "+0.01",
 "asof": "2026-12-28 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.39,
+"value": 106.43,
 "unit": "",
-"note": "+0.33",
+"note": "+0.37",
 "asof": "2026-12-28 美股"
 },
 {
@@ -543,7 +543,7 @@
 "item": "10 年減 2 年利差",
 "long": null,
 "short": null,
-"value": 18,
+"value": 19,
 "unit": "基點",
 "note": "",
 "asof": "2026-12-28 美股"
@@ -1161,13 +1161,23 @@
 "news": [
 {
 "kind": "news",
-"title": "台股量能探一個月低點 法人：短線觀盤留意三大變數",
+"title": "國泰費城半導體(00830) 成分股、配息、折溢價｜台股 ETF",
 "text": "",
 "impact": "待觀察",
+"cat": "國際",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heUt6MzZIMDVpNXN2QTNYN1VKdFZ1UTdsWW9xdW5iSzRKNVI0RE9SazNIS1ZZVVRZWmVSWGxMenJiSmwzTnRnZ29QX2xHSFhja3l3UHNVZC1iUFlXSk9ZNw?oc=5",
+"date": "2026-12-29 03:04"
+},
+{
+"kind": "news",
+"title": "台股下跌量縮國家隊救場- 日報",
+"text": "",
+"impact": "偏空",
 "cat": "台股",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LaTJiSTd2YnRRUG11dXlOM0xuendWNlZUSUhNdm5OZ3Rpd2dpTVBOdlJFdkNaazdlc2djTWVLVkI0bmJsNnE1eEJ0QlJhMjlYTWktT1dQMklPQdIBX0FVX3lxTE5wMm9BMzhKV0ZRaTZwbFVzTFZlcTBmMDA4SXM4UXMyZ2N0VXNpMklaNnYzdmNQRzFxMWctczlvTXBMWE1HM3hqRTE1MXlnWlZMTVoxcU9IZGM5YXBHcGhJ?oc=5",
-"date": "2026-12-29 03:01"
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFlIVkwxMGsyeWI3Mk1OUFJYbEhXb3VkNnhfTDF6NjhnTEYxZUNYTFRSVTFsUzVpcEtmRTlaTzJqMUVGZUVMTEp5QzJySmwzMmFKaElETGV1NlgyN1Zz?oc=5",
+"date": "2026-12-29 03:00"
 },
 {
 "kind": "news",
@@ -1258,16 +1268,6 @@
 "source": "自由財經",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHU245MndBSzhMdVRLRjE0UzhvZGpubFBobXJIY3RrMDJtQWlXZW5UOXkxYWUyUWdzWGFna3g2NkktQXJKY2FNWlR0VS1nYndSYVhOOXhLb1BobHRDSDFV0gFkQVVfeXFMTmJrSXFyMGpZVEhlLUkxRkJjOHYwdDdQTkhxSXpQLWZtT0hnOTJOdldPQUdvWEN3anJCSFhHTmM3UEVldE10dU1XV0RvQXkxVVo5UWs1SUNzRlJrbGMzMW4wcWR0UA?oc=5",
 "date": "2026-12-28 15:56"
-},
-{
-"kind": "news",
-"title": "【即時新聞】聯電受美晶片管制法案變數影響ADR收黑，費半下跌0.9%牽動後市！",
-"text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "CMoney投資網誌",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQai1oZ0N6TXo3N01PVE11UmFKVm5vdWVjOFVESW14cXIxRHBkQnlkdWcwemV1aE1nM0RKWjVZRDM0MkhCMDZVb1V6Wk53MjFiQm9zLUlJamNfc3prcWhHTkd3SUpsQUFFeVNibDRmM1lqVk9oWGQ0NHB5ZUpDT2tJanBHZTgzamRYWkpGaXR1c3o?oc=5",
-"date": "2026-12-28 14:42"
 },
 {
 "kind": "news",

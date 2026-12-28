@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29 03:27",
+"updated": "2026-12-29 04:54",
 "rows": [
 {
 "kind": "lead",
@@ -27,13 +27,23 @@
 },
 {
 "kind": "news",
-"title": "台股量能探一個月低點 法人：短線觀盤留意三大變數",
+"title": "國泰費城半導體(00830) 成分股、配息、折溢價｜台股 ETF",
 "text": "",
 "impact": "待觀察",
+"cat": "國際",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heUt6MzZIMDVpNXN2QTNYN1VKdFZ1UTdsWW9xdW5iSzRKNVI0RE9SazNIS1ZZVVRZWmVSWGxMenJiSmwzTnRnZ29QX2xHSFhja3l3UHNVZC1iUFlXSk9ZNw?oc=5",
+"date": "2026-12-29 03:04"
+},
+{
+"kind": "news",
+"title": "台股下跌量縮國家隊救場- 日報",
+"text": "",
+"impact": "偏空",
 "cat": "台股",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LaTJiSTd2YnRRUG11dXlOM0xuendWNlZUSUhNdm5OZ3Rpd2dpTVBOdlJFdkNaazdlc2djTWVLVkI0bmJsNnE1eEJ0QlJhMjlYTWktT1dQMklPQdIBX0FVX3lxTE5wMm9BMzhKV0ZRaTZwbFVzTFZlcTBmMDA4SXM4UXMyZ2N0VXNpMklaNnYzdmNQRzFxMWctczlvTXBMWE1HM3hqRTE1MXlnWlZMTVoxcU9IZGM5YXBHcGhJ?oc=5",
-"date": "2026-12-29 03:01"
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFlIVkwxMGsyeWI3Mk1OUFJYbEhXb3VkNnhfTDF6NjhnTEYxZUNYTFRSVTFsUzVpcEtmRTlaTzJqMUVGZUVMTEp5QzJySmwzMmFKaElETGV1NlgyN1Zz?oc=5",
+"date": "2026-12-29 03:00"
 },
 {
 "kind": "news",
@@ -124,16 +134,6 @@
 "source": "自由財經",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHU245MndBSzhMdVRLRjE0UzhvZGpubFBobXJIY3RrMDJtQWlXZW5UOXkxYWUyUWdzWGFna3g2NkktQXJKY2FNWlR0VS1nYndSYVhOOXhLb1BobHRDSDFV0gFkQVVfeXFMTmJrSXFyMGpZVEhlLUkxRkJjOHYwdDdQTkhxSXpQLWZtT0hnOTJOdldPQUdvWEN3anJCSFhHTmM3UEVldE10dU1XV0RvQXkxVVo5UWs1SUNzRlJrbGMzMW4wcWR0UA?oc=5",
 "date": "2026-12-28 15:56"
-},
-{
-"kind": "news",
-"title": "【即時新聞】聯電受美晶片管制法案變數影響ADR收黑，費半下跌0.9%牽動後市！",
-"text": "",
-"impact": "偏空",
-"cat": "國際",
-"source": "CMoney投資網誌",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQai1oZ0N6TXo3N01PVE11UmFKVm5vdWVjOFVESW14cXIxRHBkQnlkdWcwemV1aE1nM0RKWjVZRDM0MkhCMDZVb1V6Wk53MjFiQm9zLUlJamNfc3prcWhHTkd3SUpsQUFFeVNibDRmM1lqVk9oWGQ0NHB5ZUpDT2tJanBHZTgzamRYWkpGaXR1c3o?oc=5",
-"date": "2026-12-28 14:42"
 },
 {
 "kind": "news",
