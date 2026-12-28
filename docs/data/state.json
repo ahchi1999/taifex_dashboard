@@ -6,9 +6,9 @@
 "near_month": "202701",
 "basis_date": "2026-12-28 日盤",
 "tmf_total_oi": 77947.0,
-"night_close": 38013.0,
-"night_chg": -274.0,
-"night_date": "2026-12-28 夜盤",
+"night_close": 38624.0,
+"night_chg": 641.0,
+"night_date": "2026-12-29 夜盤",
 "pc_date": "2026-12-28",
 "pc_oi_pct": 44.2,
 "pc_vol_pct": 82.19,
@@ -21,19 +21,19 @@
 "margin_date": "2026-12-28",
 "margin_yi": 4177.33738,
 "margin_chg_yi": -26.61652,
-"usdtwd": 33.05500030517578,
-"usdtwd_chg": 0.001300811767578125,
+"usdtwd": 33.0620002746582,
+"usdtwd_chg": 0.00830078125,
 "fx_date": "2026-12-28",
-"adr_premium_pct": 8.460939390967015,
+"adr_premium_pct": 8.552527502173657,
 "us_date": "2026-12-28 美股",
-"sox_pct": 0.39329110858798977,
-"nasdaq_pct": -0.4670117552034836,
-"nvda_pct": 0.021151222526683,
-"us_vix": 15.520000457763672,
+"sox_pct": 0.8398041592897698,
+"nasdaq_pct": -0.38320941334405445,
+"nvda_pct": 0.014104401186409987,
+"us_vix": 15.430000305175781,
 "vix_date": "2026-12-28 美股",
 "us10y": 5.0360002517700195,
 "rates_date": "2026-12-28 美股",
-"dxy": 106.42900085449219,
+"dxy": 106.41400146484375,
 "oi_date": "2026-12-28",
 "foreign_oi": -98632,
 "foreign_oi_chg": 852,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 347.81,
+"value": 348.03,
 "unit": "美元",
-"note": "-0.09%",
+"note": "-0.02%",
 "asof": "2026-12-28 美股"
 },
 {
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2299.37,
+"value": 2301.31,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-28 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.46,
+"value": 8.55,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-28 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": 0.39,
+"value": 0.84,
 "unit": "%",
-"note": "收 9,781.57",
+"note": "收 9,825.07",
 "asof": "2026-12-28 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.47,
+"value": -0.38,
 "unit": "%",
-"note": "收 25,069.52",
+"note": "收 25,090.63",
 "asof": "2026-12-28 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": 0.02,
+"value": 0.01,
 "unit": "%",
-"note": "收 141.86",
+"note": "收 141.85",
 "asof": "2026-12-28 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.43,
+"value": 106.41,
 "unit": "",
-"note": "+0.37",
+"note": "+0.35",
 "asof": "2026-12-28 美股"
 },
 {
@@ -641,19 +641,19 @@
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202701",
 "session": "夜盤",
-"open": 38218.0,
-"high": 38745.0,
-"low": 37905.0,
-"close": 38013.0,
-"chg": -274.0,
-"volume": 164266.0,
+"open": 37998.0,
+"high": 38666.0,
+"low": 37489.0,
+"close": 38624.0,
+"chg": 641.0,
+"volume": 240467.0,
 "settle": null,
 "oi": null,
 "slot": "夜盤近月",
-"note": "2026-12-28 盤後時段（到隔天 05:00）"
+"note": "2026-12-29 盤後時段（到隔天 05:00）"
 }
 ],
 "taiex": {
@@ -1161,33 +1161,53 @@
 "news": [
 {
 "kind": "news",
-"title": "國泰費城半導體(00830) 成分股、配息、折溢價｜台股 ETF",
+"title": "美股｜美軍夜襲古巴震撼市場 3大指數盡墨 費半尾盤翻紅0.8％",
 "text": "",
 "impact": "待觀察",
 "cat": "國際",
-"source": "口袋證券",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heUt6MzZIMDVpNXN2QTNYN1VKdFZ1UTdsWW9xdW5iSzRKNVI0RE9SazNIS1ZZVVRZWmVSWGxMenJiSmwzTnRnZ29QX2xHSFhja3l3UHNVZC1iUFlXSk9ZNw?oc=5",
-"date": "2026-12-29 03:04"
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WVzl4Q2lhOE0wQldray1WTWVQMTJzNnFhU3MtbHRrWnk0ZzJ2U3YyLXJLRG9vWWtpMUxFUmxXa3BfcjJRMTJtTDVHZ0N1cjZOWGxfZFJKck1BQktIYmM4?oc=5",
+"date": "2026-12-29 06:28"
 },
 {
 "kind": "news",
-"title": "台股下跌量縮國家隊救場- 日報",
+"title": "川普放行晶片管制法＋美軍空襲古巴！美股多收黑「費半逆勢漲0.84％」",
 "text": "",
 "impact": "偏空",
-"cat": "台股",
-"source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFlIVkwxMGsyeWI3Mk1OUFJYbEhXb3VkNnhfTDF6NjhnTEYxZUNYTFRSVTFsUzVpcEtmRTlaTzJqMUVGZUVMTEp5QzJySmwzMmFKaElETGV1NlgyN1Zz?oc=5",
-"date": "2026-12-29 03:00"
+"cat": "國際",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOU3BuTG54VXRBdGl5ZHhMYUYwMFdmSUZybktlcEZGdEZMV25vMzBacUtMTkt3MzU4b2IyT0F3anUtQVd5cGRFeEF0WmhtNXdRU2lOcHRmMzByLTczRV9GTEJ1V19VVmlHUmxhblpvS0NSTnIwT0RLZkxIbmxWVDRjbWxQRlVkeTUybl9tTFh5dF9hTDBqNXZEWldGUWxLekVfcmRRUnFXMnQ4cUIwTjNNbEdPZTNSU2xpTllGT0NYaEVydjlZeGMzRWs2Z0pVQUhKSzZBbGpuTlJjRDBYaldQaHdWZUJJQjdRMUhzd2luSFYzdklwcC1iRUlvUllBQkpFS0w5bWFKV2ZPbGdLdHlfZzdGa1NGMnJRaDIzUTFFWFFPcmh0aFQ0U0dPM2xMU19UOHBCaUYyWG4yOS1oRmI4RXlGZzRBQ0hwaTlZa0hiY3BPc1JjYTM4Q0dkN2E2RWRLLXYyS1dhck5EWnJkZm1weGIwcmlNQzg5MVQxbXIzRkJzdUNvOV9oZGFFaVdEbkRI?oc=5",
+"date": "2026-12-29 06:15"
 },
 {
 "kind": "news",
-"title": "快訊／美軍空襲古巴震撼美股！四大指數全開黑「費半跌1%、輝達挫2%」 台積電ADR、聯電ADR齊跌",
+"title": "漢測吸金逾200億奪台股籌資王 半導體廠、外資怎麼都往上櫃跑？",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "天下雜誌",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iMVpfd0RUN3ZqM0VfMHRfSUFUY19NS1FKZ2ZYVndIT3picElrMU9zX3Q4UFJyWkpGS1RBc1JWSWxTa0xIbzdJbEpYYUxsdw?oc=5",
+"date": "2026-12-29 06:06"
+},
+{
+"kind": "news",
+"title": "美股收盤／三大指數小跌 費半尾盤翻紅、稀土股大漲",
+"text": "",
+"impact": "偏多",
+"cat": "國際",
+"source": "優分析 UAnalyze",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JdkNfQ00wZVVHUFJrSGw3V29Yc2JvcWpOV3hzUk5KOHFWclpEVXRIOURjTDFMcUJxbGpPazJncmc1RGU1emE2azd2S3QyTFJNZ1JwTWFB?oc=5",
+"date": "2026-12-29 05:33"
+},
+{
+"kind": "news",
+"title": "【即時新聞】輝達(NVDA)今年重挫24%！費半指數波動創2002年來新高，AI晶片股迎大洗牌",
 "text": "",
 "impact": "待觀察",
 "cat": "國際",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOQjFqWU5PNE1vOVlIdkJ5SFJaWmdibG5Ed255RmZZUFFQRTZZS0R6ZDlFal9XZzlfVzhOdmsyMXJ1MGdLT3YzcVF6UElpeVhXRnB4OUIwaklvNE1pa01NZ1JGVzRvcGhFYmF2N3pycGZ2dkwzYVJfOUc2eDNrcnFKQ2Y3N1VnakFTLWZETC1FdlB6LUVSRU4zUE5DRHRYMXpsdTRyemdOd3R3YmpmMm13RmRBd2lEdFNnVnNBanBGVzJFcmpLOHRBUUhZck5VX2p0aXBDSXpfRFZrT0RpdDZ5X0N3MDhMSjFCWGcwMTdIZ0FrQXZOWExBbk9XdzdQalFOUmxYZVpUSW5zMkJmWHUwNnRMS1o1RGhMTVFxZ1RfNzNuY2JKU0MtenF4d1V1MHlGNnZGMTJyY3JJS3VzUnlRN2RMaUFydVc3dTl1dHU0UW1MTDM3VGxaZmZpczNwb0dRbzYzR1VsRjdJWnFmYTdYRy1VQUplLVgyTjBzYjdnRkVxQlVFSm9BY1FXLUNKeFU?oc=5",
-"date": "2026-12-28 22:51"
+"source": "CMoney投資網誌",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXA3Z2Q5TkVMYXhJalBTMW1QYmgyUnlFYjVwU00xNjEydXJkRDk5YTh6dVNtVWFZdTNRMkVBR3lvYV9vbWdaRjN4MHdCeVp2QUt5czN3R3pKUnpObkc1bUdMT0I1ODZKZU42VUU5d05RRUhWaVNic0FPS2FUaGw3TkJ4X3A2c0VVdHQxZWhteEw?oc=5",
+"date": "2026-12-29 05:06"
 },
 {
 "kind": "news",
@@ -1198,26 +1218,6 @@
 "source": "TVBS新聞",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qSzg0RW1GTG5GeVU4Ul9XLTRvcUNfQTZNOE03VGRja0NjUS1ucDhjVFdyeTlFUnIyenFfWGIwSC1IaHlRNlpvWDBzNjluWlE?oc=5",
 "date": "2026-12-28 22:50"
-},
-{
-"kind": "news",
-"title": "美國打古巴！美股開盤全跌 那指及費半均跌逾1%",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "知新聞",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjODE5eXBLSnJFeV9TLVpqUTZwbWctaDhBZ0w2c0lFbFRNWFlCM2NYM2FXMlN6dmFhMk1FaXZxclc5RzlHSHJ6YTJpRkNONTJ6VWkxTmtKMVhmRzBueUs1WjlRSF9MSFY5cVgzZEdNYw?oc=5",
-"date": "2026-12-28 22:49"
-},
-{
-"kind": "news",
-"title": "美股早盤／長鑫移出美 1260H 清單 記憶體臉綠 費半摔逾1%",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tcm00ZWNBc2gtYlZoOFVZcXlMb0ZRQWxtSE0zazJMZERCS1ZCYXBoZEFGM3BIalNQWWdwYWJSYThKdmM5THdRUFFkUV9jYWRXNWs1WFlEM2RjQkdG0gFiQVVfeXFMT3VsZkJsUEhDRHNBWGI0R2tSODQ2Q2U1aTItWlpTUTBwMTRucVVneF82YjRnNDZoMG51NzFfOU85X1A0ZkZjc3k1VERhUXVrOGE5OVdZWldYU0Z1NGRYZWx1LXc?oc=5",
-"date": "2026-12-28 22:38"
 },
 {
 "kind": "news",
@@ -1251,13 +1251,13 @@
 },
 {
 "kind": "news",
-"title": "快訊／川普出手古巴震撼市場！台指期夜盤紅翻黑 盤中狂瀉493點",
+"title": "美軍「精準打擊」古巴！台指期夜盤紅翻黑 日圓貶至近5個月最低",
 "text": "",
 "impact": "待觀察",
 "cat": "台指期",
 "source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOY0NmSmVKSklnRXV0bUF6U1FnN1ZHbzhGcGdTNFNEY0VEc2JucDJfYjhzUTFYTnZzdWc0Wk5UZzdzS1N6SU5Ic0tWR2V5WW5lUTFKSXZCWVhSTUsyU3IyZWJYLXpRQksyYnFfcFJ3MWJ0b0ItUXFLSzlFN0t2NXhPTm5ZMFVpTU9aX05FTnl0bldZRFNqX3p5a3A1WWJ6WHVZS0ZwQzZkWHVkdlA2a3ZXTHVTQ0hkTnl0Z2pUSmtZVngzQVJaSl9ucWFRcHk3UVlLV0ozZURCSy1yVHZlN29QOFFnRGRlbkpraGtLMm00a0hQeHhhTDFKS2tTVURTUW9Qb3lQWjR0MU8tVEhVRXdZeXlabXQ0OVQzTDQ0QTh6S09XaGtFdWFYUEZKMEF5N3lCaTd4VjNTNDBnMEd6SHdWeWpNQV9YWnQ4aEhmcXpQeVdzcmdTczFRSUJvOTVlQ0x3Q3VNSlFteW4wMlFkMGZ0RHlCejMwbi1IY2hzOUZHblhqekhlU0lod21lckp1ZTg?oc=5",
-"date": "2026-12-28 16:00"
+"url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPOVZVbk5zYk1jZzYyUWpvWjFLVy1JZnhQM3pheHkxdUpKcDZWdVhUSXl4eXBTeFZHaklhTG1OTGNSbmd4VlRyQTJaRVVPMDl1ZDRuYVJHS0xrRVBaMmt3VEE5cUxJU2F4elJnYTJGay1HR2Nld2luRmZsT2pLWmJhWC1lcjhESVo2aV9GWlpfQUltN1F4Y0ZwUUxScHM1aFZZeDUweFhrTTRJVV9PbTdtVkExMkszSDQyZDBZN3EtX0NtdnFfeV9ESkt6N0h4M3AzOWJ1MTZEQS12UWQycG9LWkZNUk9VWUdoR3lmUE9rVWlnVVRxQk50REpsTnhsQ0J3SnNRZEdVZ2hlcnNLM3U1ZEFSQV92S2E5VG45R1Z4S2RrZk9FbWNOV3BkdElWYUJNQUYtRmpNTDhNR2JtRlNDSjZtOU1jWUI0TEpxaUdtZkNfYlAxMDNfTnVVb25HS2FJb0FTVHlyVlM2aHJ0bURKa19ERGx2bWQ4VXV5Z0JCWk5tWVQ3SHp0bjlnZjBZdw?oc=5",
+"date": "2026-12-28 16:37"
 },
 {
 "kind": "news",
