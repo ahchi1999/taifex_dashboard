@@ -1,44 +1,44 @@
 {
 "I": {
-"taiex_date": "2026-12-28",
-"taiex_close": 37870.34,
-"near_fut": 37980.0,
+"taiex_date": "2026-12-29",
+"taiex_close": 38774.44,
+"near_fut": 39068.0,
 "near_month": "202701",
-"basis_date": "2026-12-28 日盤",
-"tmf_total_oi": 77947.0,
+"basis_date": "2026-12-29 日盤",
+"tmf_total_oi": 78730.0,
 "night_close": 38624.0,
 "night_chg": 641.0,
 "night_date": "2026-12-29 夜盤",
-"pc_date": "2026-12-28",
-"pc_oi_pct": 44.2,
-"pc_vol_pct": 82.19,
+"pc_date": "2026-12-29",
+"pc_oi_pct": 63.76,
+"pc_vol_pct": 130.06,
 "call_max": 42000,
 "put_max": 30600,
-"top10_date": "2026-12-28",
-"top10_net": 15424,
+"top10_date": "2026-12-29",
+"top10_net": 18709,
 "spot_date": "2026-12-28",
 "foreign_spot_yi": 17.06151188,
 "margin_date": "2026-12-28",
 "margin_yi": 4177.33738,
 "margin_chg_yi": -26.61652,
-"usdtwd": 33.06800079345703,
-"usdtwd_chg": 0.08300018310546875,
+"usdtwd": 33.04999923706055,
+"usdtwd_chg": 0.06499862670898438,
 "fx_date": "2026-12-29",
-"adr_premium_pct": 8.572229016798483,
+"adr_premium_pct": 7.498983122709779,
 "us_date": "2026-12-28 美股",
-"sox_pct": 0.8398041592897698,
+"sox_pct": 0.8397640674312923,
 "nasdaq_pct": -0.38320941334405445,
 "nvda_pct": 0.014104401186409987,
 "us_vix": 15.430000305175781,
 "vix_date": "2026-12-28 美股",
-"us10y": 5.0360002517700195,
-"rates_date": "2026-12-28 美股",
-"dxy": 106.43399810791016,
-"oi_date": "2026-12-28",
-"foreign_oi": -98632,
-"foreign_oi_chg": 852,
-"retail_tmf_pct": 24.252376614879342,
-"retail_date": "2026-12-28",
+"us10y": 5.035999774932861,
+"rates_date": "2026-12-29 美股",
+"dxy": 106.46099853515625,
+"oi_date": "2026-12-29",
+"foreign_oi": -101994,
+"foreign_oi_chg": -3362,
+"retail_tmf_pct": 17.054490029213767,
+"retail_date": "2026-12-29",
 "us2y": 4.85
 },
 "details": [
@@ -48,10 +48,10 @@
 "item": "加權指數收盤",
 "long": null,
 "short": null,
-"value": 37870.34,
+"value": 38774.44,
 "unit": "",
-"note": "-169.68 點",
-"asof": "2026-12-28"
+"note": "+904.10 點",
+"asof": "2026-12-29"
 },
 {
 "id": "fspot",
@@ -59,175 +59,175 @@
 "item": "成交金額",
 "long": null,
 "short": null,
-"value": 5467,
+"value": 5416,
 "unit": "億",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202701（近月）",
 "long": null,
 "short": null,
-"value": 109.7,
+"value": 293.6,
 "unit": "點",
-"note": "期貨 37,980",
-"asof": "2026-12-28"
+"note": "期貨 39,068",
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202702",
 "long": null,
 "short": null,
-"value": 249.7,
+"value": 425.6,
 "unit": "點",
-"note": "期貨 38,120",
-"asof": "2026-12-28"
+"note": "期貨 39,200",
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202703",
 "long": null,
 "short": null,
-"value": 360.7,
+"value": 552.6,
 "unit": "點",
-"note": "期貨 38,231",
-"asof": "2026-12-28"
+"note": "期貨 39,327",
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202706",
 "long": null,
 "short": null,
-"value": 684.7,
+"value": 925.6,
 "unit": "點",
-"note": "期貨 38,555",
-"asof": "2026-12-28"
+"note": "期貨 39,700",
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202709",
 "long": null,
 "short": null,
-"value": 641.7,
+"value": 775.6,
 "unit": "點",
-"note": "期貨 38,512",
-"asof": "2026-12-28"
+"note": "期貨 39,550",
+"asof": "2026-12-29"
 },
 {
 "id": "basis",
-"group": "2026-12-28 日盤收盤減加權指數",
+"group": "2026-12-29 日盤收盤減加權指數",
 "item": "202712",
 "long": null,
 "short": null,
-"value": 1009.7,
+"value": 1225.6,
 "unit": "點",
-"note": "期貨 38,880",
-"asof": "2026-12-28"
+"note": "期貨 40,000",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "外資",
-"long": 6590,
-"short": 105222,
-"value": -98632,
+"long": 5134.0,
+"short": 107128.0,
+"value": -101994.0,
 "unit": "口",
-"note": "較前日 +852 口",
-"asof": "2026-12-28"
+"note": "較前日 -3,362 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "投信",
-"long": 102145,
-"short": 3828,
-"value": 98317,
+"long": 104900.0,
+"short": 3589.0,
+"value": 101311.0,
 "unit": "口",
-"note": "較前日 -300 口",
-"asof": "2026-12-28"
+"note": "較前日 +2,994 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "自營商",
-"long": 1675,
-"short": 5015,
-"value": -3340,
+"long": 1467.0,
+"short": 5831.0,
+"value": -4364.0,
 "unit": "口",
-"note": "較前日 -669 口",
-"asof": "2026-12-28"
+"note": "較前日 -1,024 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "外資",
-"long": 4188,
-"short": 3924,
-"value": 264,
+"long": 4126.0,
+"short": 4024.0,
+"value": 102.0,
 "unit": "口",
-"note": "較前日 -1,123 口",
-"asof": "2026-12-28"
+"note": "較前日 -162 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "投信",
-"long": 106,
-"short": 144,
-"value": -38,
+"long": 106.0,
+"short": 135.0,
+"value": -29.0,
 "unit": "口",
-"note": "較前日 -2 口",
-"asof": "2026-12-28"
+"note": "較前日 +9 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "自營商",
-"long": 803,
-"short": 6324,
-"value": -5521,
+"long": 1288.0,
+"short": 8860.0,
+"value": -7572.0,
 "unit": "口",
-"note": "較前日 +929 口",
-"asof": "2026-12-28"
+"note": "較前日 -2,051 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "外資",
-"long": 12074,
-"short": 886,
-"value": 11188,
+"long": 15237.0,
+"short": 817.0,
+"value": 14420.0,
 "unit": "口",
-"note": "較前日 -3,262 口",
-"asof": "2026-12-28"
+"note": "較前日 +3,232 口",
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "投信",
-"long": 0,
-"short": 0,
-"value": 0,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
 "note": "較前日 +0 口",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "自營商",
-"long": 1654,
-"short": 31746,
-"value": -30092,
+"long": 2978.0,
+"short": 30825.0,
+"value": -27847.0,
 "unit": "口",
-"note": "較前日 +52 口",
-"asof": "2026-12-28"
+"note": "較前日 +2,245 口",
+"asof": "2026-12-29"
 },
 {
 "id": "retail",
@@ -235,10 +235,10 @@
 "item": "三大法人淨未平倉",
 "long": null,
 "short": null,
-"value": -18904.0,
+"value": -13427.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "retail",
@@ -246,10 +246,10 @@
 "item": "全市場未平倉",
 "long": null,
 "short": null,
-"value": 77947.0,
+"value": 78730.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -257,10 +257,10 @@
 "item": "賣權未平倉",
 "long": null,
 "short": null,
-"value": 32233.0,
+"value": 63276.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -268,10 +268,10 @@
 "item": "買權未平倉",
 "long": null,
 "short": null,
-"value": 72925.0,
+"value": 99248.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -279,10 +279,10 @@
 "item": "未平倉比",
 "long": null,
 "short": null,
-"value": 44.2,
+"value": 63.76,
 "unit": "%",
 "note": "賣權 ÷ 買權",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -290,10 +290,10 @@
 "item": "賣權成交量",
 "long": null,
 "short": null,
-"value": 245422.0,
+"value": 190083.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -301,10 +301,10 @@
 "item": "買權成交量",
 "long": null,
 "short": null,
-"value": 298610.0,
+"value": 146146.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -312,10 +312,10 @@
 "item": "成交量比",
 "long": null,
 "short": null,
-"value": 82.19,
+"value": 130.06,
 "unit": "%",
 "note": "賣權 ÷ 買權",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -325,8 +325,8 @@
 "short": null,
 "value": 42000,
 "unit": "",
-"note": "未平倉 1,633 口",
-"asof": "2026-12-28"
+"note": "未平倉 1,697 口",
+"asof": "2026-12-29"
 },
 {
 "id": "pc",
@@ -336,19 +336,19 @@
 "short": null,
 "value": 30600,
 "unit": "",
-"note": "未平倉 1,113 口",
-"asof": "2026-12-28"
+"note": "未平倉 1,340 口",
+"asof": "2026-12-29"
 },
 {
 "id": "top10",
 "group": "所有月份",
 "item": "前十大交易人",
-"long": 102982.0,
-"short": 87558.0,
-"value": 15424.0,
+"long": 105893.0,
+"short": 87184.0,
+"value": 18709.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-28"
+"asof": "2026-12-29"
 },
 {
 "id": "fspot",
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.07,
+"value": 33.05,
 "unit": "",
 "note": "",
 "asof": "2026-12-28 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2301.73,
+"value": 2300.48,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-28 美股"
@@ -455,9 +455,9 @@
 "item": "台積電台股收盤",
 "long": null,
 "short": null,
-"value": 2120.0,
+"value": 2140.0,
 "unit": "元",
-"note": "2026-12-28",
+"note": "2026-12-29",
 "asof": "2026-12-28 美股"
 },
 {
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 8.57,
+"value": 7.5,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-28 美股"
@@ -521,10 +521,10 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.43,
+"value": 106.46,
 "unit": "",
-"note": "+0.03",
-"asof": "2026-12-28 美股"
+"note": "+0.06",
+"asof": "2026-12-29 美股"
 },
 {
 "id": "rates",
@@ -535,7 +535,7 @@
 "value": 4.85,
 "unit": "%",
 "note": "",
-"asof": "2026-12-28 美股"
+"asof": "2026-12-29 美股"
 },
 {
 "id": "rates",
@@ -546,97 +546,97 @@
 "value": 19,
 "unit": "基點",
 "note": "",
-"asof": "2026-12-28 美股"
+"asof": "2026-12-29 美股"
 }
 ],
 "futures": [
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202701",
 "session": "日盤",
-"open": 37956.0,
-"high": 38503.0,
-"low": 37311.0,
-"close": 37980.0,
-"chg": -307.0,
-"volume": 275972.0,
-"settle": 37983.0,
-"oi": 64208.0,
+"open": 38700.0,
+"high": 39279.0,
+"low": 38300.0,
+"close": 39068.0,
+"chg": 1085.0,
+"volume": 221600.0,
+"settle": 39079.0,
+"oi": 64725.0,
 "slot": "日盤近月",
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202702",
 "session": "日盤",
-"open": 38095.0,
-"high": 38643.0,
-"low": 37456.0,
-"close": 38120.0,
-"chg": -314.0,
-"volume": 8419.0,
-"settle": 38155.0,
-"oi": 7169.0,
+"open": 38864.0,
+"high": 39412.0,
+"low": 38436.0,
+"close": 39200.0,
+"chg": 1045.0,
+"volume": 7118.0,
+"settle": 39200.0,
+"oi": 7540.0,
 "slot": "",
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202703",
 "session": "日盤",
-"open": 38224.0,
-"high": 38742.0,
-"low": 37588.0,
-"close": 38231.0,
-"chg": -350.0,
-"volume": 1147.0,
-"settle": 38278.0,
-"oi": 3678.0,
+"open": 38989.0,
+"high": 39529.0,
+"low": 38600.0,
+"close": 39327.0,
+"chg": 1049.0,
+"volume": 929.0,
+"settle": 39318.0,
+"oi": 3569.0,
 "slot": "",
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202706",
 "session": "日盤",
-"open": 38591.0,
-"high": 39086.0,
-"low": 37950.0,
-"close": 38555.0,
-"chg": -404.0,
-"volume": 268.0,
-"settle": 38600.0,
-"oi": 1092.0,
+"open": 39420.0,
+"high": 39880.0,
+"low": 39019.0,
+"close": 39700.0,
+"chg": 1100.0,
+"volume": 211.0,
+"settle": 39661.0,
+"oi": 1132.0,
 "slot": "",
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202709",
 "session": "日盤",
-"open": 38600.0,
-"high": 38998.0,
-"low": 37866.0,
-"close": 38512.0,
-"chg": -342.0,
-"volume": 192.0,
-"settle": 38516.0,
-"oi": 1488.0,
+"open": 39250.0,
+"high": 39800.0,
+"low": 39072.0,
+"close": 39550.0,
+"chg": 1034.0,
+"volume": 130.0,
+"settle": 39596.0,
+"oi": 1461.0,
 "slot": "",
 "note": ""
 },
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "month": "202712",
 "session": "日盤",
-"open": 38628.0,
-"high": 39388.0,
-"low": 38250.0,
-"close": 38880.0,
-"chg": -326.0,
-"volume": 165.0,
-"settle": 38890.0,
-"oi": 312.0,
+"open": 39566.0,
+"high": 40168.0,
+"low": 39258.0,
+"close": 40000.0,
+"chg": 1110.0,
+"volume": 136.0,
+"settle": 39973.0,
+"oi": 303.0,
 "slot": "",
 "note": ""
 },
@@ -1156,18 +1156,73 @@
 "close": 37870.34,
 "chg": -169.68,
 "amount": 546716153171.0
+},
+"2026-12-29": {
+"close": 38774.44,
+"chg": 904.1,
+"amount": 541577096461.0
 }
 },
 "news": [
 {
 "kind": "news",
-"title": "台股重返3萬8！郭哲榮拉單槓認錯不看空 曝明年「這波行情」先衝4萬2",
+"title": "台股交易人數暴減75％！散戶玩不起了？股民哀叫「套到變存股族」：手上捏一堆腰斬股",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
 "source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOMU1sSk5nNjF3TnhvSU8zZXpMalNVN0R5UVdnb19waG9iOXNEcnhUMGlLY0I5ZktWNmd1Z2xNTkt4clRybzUxYTBNUTdoX1k5SkVSOWlJSWV5cVd4Vzl1UWQ3bGxFSnpmZ3BmdTFiSVF0V3RqUUQ3RWFGOW9ZRS1XNHFuYTdidmJDVDctX2N4YUZOSEprcDJoVFFSNkZNNDhXMDFDMEFaZlZxcUpXTWo1a0xQRFIyTklYcG1wcjhCWVIzenRNOEpycEdValM1NWxfM0Q4a0Q4Z2tQaUZoYmF5M3dtNktFM0FIemZWTUNVQ01NdTRWSGh5MXNBOUV4LW5US1RTazZOcFBudDN2bmhiOXlHS0RSem9MUkZGZGczaUNtc0ZfcG5kVXdva3RRQTdwNHFXZ3RObGk4ODJqMjVjS0ZBcy02ODZ5bmZTZmdwc0VvS1dOQ1dPamV4X1BrNUJwLUFxa2JJS3k1cVJyVkVsRDRSZHpoeDNBNXJoWEpRa3o4cEViYW9JcVNwaUk2SmZINnpaU0dOQVZyX2FFSkE?oc=5",
-"date": "2026-12-29 10:56"
+"url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPRXJGcWVKNmRvaVlhbHdxSlBQb21ZaVFKUVNTZmdRRkdnUEkyQW9vSG1MNzQzWUZMUFVVekgycFBmclJHUE9Ba3RVSE1KdjQzc0ZmdERKWkRlQkpYaEpuUVpQYjJKS1BqLXNMTU5Od1hlS01ybndWRmRLcHp3a2NodldmTkY4aVJwMWpRbmswSEhDcDNsQlQ3dkpZR1pxMXM2T18wYmwyV2tYN1lOYlI2ZW5vb0psc1hJVHI1UFg3VkJxUzNCVUFHZ09FaEVCaUJRMTVwUXJFd2FqcnpUQUI2aVdiemdPR3I0SFRYcGFxY21KTVd3Nkx0MXBaNlRBWV9jZDBIMUFZM2ZtWjVnYTNTQmktdHdGRTluM2R3VkRlaTZhVzRsVjV6aFpuXy1WX0duUkF1azkxOFVWNmp1OV82RF80NVdVUlJzS3NiY3ZKaEZybG5VR0JxRmN5ZF9PTXlSNXRlSlJUTnFTTUh6OUNDMFVRblZjd2k3RzJXQU15SU1qdmNZU0dGUnJMV0VxWnh5Y2FQNlkxZzZtNTdOZHlsOGZrOElwcU0?oc=5",
+"date": "2026-12-29 14:05"
+},
+{
+"kind": "news",
+"title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、00631L 元大台灣50正2、00981A 主動統一台股增長、0056 元大高股息(1229)｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxNQ3VQNG4tMEh2R1VMMndOR2pjMFRQMjZqa3piSTJRVVdfd1lwOGRxeXBYOUhJaHlxTEZwdndqdFEwdGU2MFRmZXdMZ3lwMUY4TUdLUTMxUS1FbGp5MjVzQ1p0Z0J4LUE0VkN4bFlsOTZHMHNRRjJ5UjY3ZUYzLTIxVW1qTGNUZlJsc0p4YWZsUG1QRzNCeVp3NE51SmJPbFlnd01nbllZQ0llOFJaT2ZDcnNsajZhX081aGp5VmhZNXp1MTI1d3BlMUhONzJVd2h3OXh0bTRieHpUblYwZDhxZzJOVWpXVFU2SmxRT2VBVTZlSk1xMGpsUFplWk0tTlZLX2RmbXQxMzdjN3YzVV9LalRBQWMzUGFhTE4tSmZHUzlxOE5XOVM5ZGZiNHh0MkFWS21uWjZ6emhEVUJaRTV2TWFXYXExZTVObEZNaUtIbFFhdnR1c3lFSDd1MzBNZDVxb2tyQnBSNkxscWJHRWRYUVVSdzU3THpja29pOFBkMVRXOFcxTi16aTctX1lpZVE2dDMtQU5wUDlEQ0FkMDI1bWpkbUhuY2N1RmZmZENoSUtKcFd6RFBaLUxNaUo2WFRyZEdxWUpKdHk3T0tCZHYyMGVhZUw5VGFHbDY3ODVrRUx6TUwwS1NmS1pncDVOMXZXd0UxWlo3ckhTaG0yUXM1OThBWnFSaW52aHVSTXJBdlpqQWN6V20tbnkwSU5ROHVfNW5OV0E5ZW9RMGtMQUVjYkhsR01GeURjLS03b3VrQkFBWXpwdTg1NXNfbzR1Ym0yYlJ3LUV1Vk54U0hZSmFLTmxtSUt4eTBzX1RCMkdOemZBU2pka0NhZnlvb2FYMGRUVjFHOVhvQWRqbFJqT3NoOXVJY2xqZGlFRlZKUGtiY0RCMHNNcVNVSlVUWXMyOFJHODJMMC1HUHlweFB3MVRDYVFBUWpDQQ?oc=5",
+"date": "2026-12-29 13:56"
+},
+{
+"kind": "news",
+"title": "美銀為何估費半 2027 年首季落底？博通（AVGO）名列首選，輝達沒上榜仍獲買進評等",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tYkxNREQxQS1acGozNnVxcmZOaW4zMjZWN1V1U0tOV0IwX1RPNVI3bkNKUXFLeGRwVjNSVGZXQW4zcU5nRnR4OHVxR0ZkNVBlTXVlNlZGaFZ1SjFMMWRLNE10WF9QQQ?oc=5",
+"date": "2026-12-29 13:42"
+},
+{
+"kind": "news",
+"title": "2027台股「天崩開局」是好事？阮慕驊點名「這檔ETF」含息報酬率勝0050 曝明年4大操作策略",
+"text": "",
+"impact": "偏空",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQY0dqYzJSWVZzTlcyRHBJUG5BZEUyUXpIZVNtY3pQT2gwR0NLOXRyaEhBcEdDOEtOZWZPRjVWNS1zYWtDOGRMb0duQnh3bHJHNko2ZXRFTE8wMnZ2ODRMcEVHM05vdlVNVzJ3alpTQXdWSV93bVpxN0pXY0R0eU5tclEtcjNYTl8yYm9kS1loR0E5bWVGekFsQW9DMzNxMmVidzNnX3ZPYnNqWkhFbkoyVHp6cWtuUExmNWVLRE84MUNzM3FYSlYwZ1hhNnFKRTRoT3ZNOWN6SERma2JQYWx0Rm1iRkNXQXZDX3d6bkpEVExMMm9KUUowUGNzMHkzTkRCakdpcVp0TDEtalVMZ0pOWTE3cFMzVDhvcnZrTWhMYllsMDVIVjhTTC1R?oc=5",
+"date": "2026-12-29 13:32"
+},
+{
+"kind": "news",
+"title": "12/28台美股回顧｜美股三指數跌，費半漲0.84%",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "vocus.cc",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VzN3Y2hZS2FGaHRINW82Mm1Fd1BJcnFtT1JrLS1pUE90TU93WjllUzcwRml4c24zd1JSSkx0VzA4SFQ3NHJkSUI2alVSRXRVZVA3ZTFGeW41T2tZVnfSAWNBVV95cUxNcnJiZUpQeG5XOFhxaTFLVmpkQjdCem9pcGRkMURhYzM4R2s3elVZaTdLelJhcGs4WEhhMHRnTkJucGk3TU0yZFZZV0tia1RFUTN4WU1YXy1Kb3hIR2ZSd1dUaDg?oc=5",
+"date": "2026-12-29 13:30"
+},
+{
+"kind": "news",
+"title": "台股一度漲逾千點 法人：費半指數收紅 大盤今日醞釀反彈",
+"text": "",
+"impact": "偏多",
+"cat": "國際",
+"source": "UDN",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvelVjRWtIWTc1ZTBQMXUtR0JqMHJzM1ZqUkNkRHJLczhMZjc4Y3hEQUdWN0xlaUhNb0hHWXlwa2wxT3Jjby1oMGNsdEp0XzNI0gFWQVVfeXFMUGJMOWozajd0MXVWT2lKb2FuNDNxaW5tS1ktZmlTWlRQcmtadllzbExucUpfb1dHckJISDdlRWxiXzM1cG1NOWZrZlBJN0VkU3JTMXhOWHc?oc=5",
+"date": "2026-12-29 13:01"
 },
 {
 "kind": "news",
@@ -1181,16 +1236,6 @@
 },
 {
 "kind": "news",
-"title": "權值股、千金股回來了！台股衝刺年底作帳最後3天 早盤大漲逾400點 收復38K",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52T2FTRzdwOFFmdFU4Q3NwNVZ4Z29yX2NDZGgxb3N3QVlWZ0V0aHJkMXdiclowdl90YVNwYmF3ZG54NVBtYmV0Ti1QYWR3ZFVhZkM2Z1NjbHVNTUxqY1Nn?oc=5",
-"date": "2026-12-29 09:13"
-},
-{
-"kind": "news",
 "title": "【1229台股盤前】量能急縮至5000億、盤中震盪逾千點！本周緊盯AI出口法案，主本比策略鎖定【瑞祺電通】【其陽】【雅特力-KY】｜豐雲學堂2026 年 12 月",
 "text": "",
 "impact": "待觀察",
@@ -1198,16 +1243,6 @@
 "source": "永豐金證券",
 "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOTW5JczEtT3FhUXViZk1OOGYtQWU0NTh0U1VPaG11YzNTTVFKenJ3Z09NdU55TWdCazcyVGtIRmNJZlZmSC15RHVWczhOelZMTXVQd01aelpIS2tKczg4OVZuNmF5dEJOR2hycHFuU3RyRHVuLW9JVzJMMmpxNkxKajA3M3ZXVHdqeUxOTEJvNENtdlU1LXJqeTQ2Z1RoUmVQcHpCMEU5WjAtZE93cXBpN1FJckRKeDlPeXRiMkJjSzJ2UlVQcTQwbmdmaHJVNmMzbUh4Yld4eUxvaGgyclJDajRfSEMyZ0JXdDFXZDNGU0RQS0dSSkVmOHBPcTNPa1BuRUpySUdhWVozSy1hVDd6TjlkVjRYTjI3SDBqQzQ4S3hBdjFTc3ZqNzh2bmpBWnpHelRMa2hHd2hkQndnQjhveTJKOTFTZE9EM0d2UG9QbE44MG82d1REUjhmTDlxOWJTTFNReklJWGkyZm9Td0dmeWNkdGFMejZTbjZaQjNIMk8xQ0dpRTBvbXJaSWlCc3NWOFM2eWI1RDNlYkFWN0lhZjlHbjlEM2JhVzZjSmlRVU1iYlRWdGZYS3RKcGJVNWxMeWdQekVLRjhlT2dtN05RZkNFTXRYS0xrUUcxT1ZUZXQ5VlB1TWI1N0pMUjZ2cW1Edm82VGlPMWdWSlhicVBQOHBJLV9IbnpXNWVXaGRwYm9YV0JUXzlJRGpnbktLN0JqMDNmRWdPMnMxQ05QbmRwanV6alYwVTFWNmF1cHVoTWFhX05UbWRoUTI0N2xpV3d3UDVOWi1XVUFLVHQyTVQwNGRIZVpkek9scHc3Um14ZXJDSDl0WFVCNkRnc1Q1Mk51MGpYWDZkNjVKTHRTdUE?oc=5",
 "date": "2026-12-29 08:10"
-},
-{
-"kind": "news",
-"title": "費半漲0.84%台指期夜盤揚投顧：台股觀察反彈力道| 證券",
-"text": "",
-"impact": "偏多",
-"cat": "國際",
-"source": "中央社 CNA",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVakpYT0lYMS1KY1k4RF96SlZCQjlzQWxVbGN5RkpNZmJnQ2JsSm0zTWFQell4ODdFR0FYY3ZxUlFYc3ljZ0VLNnhxenZCaFdDSUU1ZzlQN2M3TDRwd3c?oc=5",
-"date": "2026-12-29 07:55"
 },
 {
 "kind": "news",
@@ -1231,53 +1266,23 @@
 },
 {
 "kind": "news",
-"title": "《美股》美空襲古巴+晶片管制紛擾 那指跌費半揚 - 頭條新聞 - 新聞",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "MoneyDJ理財網",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemM4bHhOOHZlei1HeENqSnFONi1ncF9mRGFYcHFvVFNYa3pJM0NqeFJKTDdYVTBxQVRlN3JCT3lxUndLaG9UWlFIQkhIZUZFUVQtSWVjeFRNNlVoc1FYWFk3cXVoYnh2MjNBbGhxZVVlaUxGZWZEYldybC0tNEEteVQyOXVjdlc1WkR6RjdMenY5UQ?oc=5",
-"date": "2026-12-29 07:10"
-},
-{
-"kind": "news",
-"title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "鉅亨網",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZT05sZDhwWko2dDNxWTZET0hRWlNybDhCRjJ3YU9acHp4WUZscjNQazVzUFNueEZsMzBaVG5KMktVNDF1ZWRkWnN3bzBoVWc?oc=5",
-"date": "2026-12-29 06:24"
-},
-{
-"kind": "news",
-"title": "美股收盤／三大指數小跌 費半尾盤翻紅、稀土股大漲",
+"title": "費半逆勢漲助攻！台指期夜盤V轉狂飆收漲644點 台股今反彈有望",
 "text": "",
 "impact": "偏多",
-"cat": "國際",
-"source": "優分析 UAnalyze",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JdkNfQ00wZVVHUFJrSGw3V29Yc2JvcWpOV3hzUk5KOHFWclpEVXRIOURjTDFMcUJxbGpPazJncmc1RGU1emE2azd2S3QyTFJNZ1JwTWFB?oc=5",
-"date": "2026-12-29 05:33"
-},
-{
-"kind": "news",
-"title": "川普再出手 台指期夜盤一度下跌逾400點",
-"text": "",
-"impact": "偏空",
 "cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZ2hFVWdmY180YVQ0T2pqZU1jWWNnU1BJOVByQUxMOFF4c1Z5SjdlejAtX1BrNWRER2YwQV9pVVFVTUFfcFphQXJXZG9xNVdGZXdfR2VYYi02Sm_SAWBBVV95cUxQRXFqdEZHVlNyRk94VGdFZVBXQURLYTU0WmI0LUJWeVFjUEdCRVo0aG9OcTNZTDd4RC1CS0Z2R01DS0ZXRlNxVmlyWnFhRl9QaFI3SDZRSGZWS0Q4TnZWUHI?oc=5",
-"date": "2026-12-28 21:03"
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOOC1GVk1NdnpKYi1fLWo4Y0RncHp2X3BrNEprSE0tQVdHY3FZeEt0eEdlNVRsTmx6T1lGYUhxZlRrd1VhRTh1MzczUnJSUndJeTZ4cW1hNzNNSVk0X0E3SnNOS0w1Nl83WjEtXzVTUzA5d1JhSmozVTE1OG5mcWZKSzZxcTZnSWlsWTF4V3RJTDhNVG5mSGZlMjhLNUN4aXlFRVZhNjBvUzd1QVpjamhTQWVwaUNYaDVsTVhWVUV4b0ZqNjkzMHJqMUN0X2NueTY2TThMME1CYlVlTmlNcDJ2ejJLaGNsMHRHblFBTFJZQ2xocXdPUk83YUVBWkVjWmMtT0VhTEdDZUtJbnZTYmIzY3FCYUxoM2RyT1BGZ3RMRkc2NDd1bmY4U3AzX29qeUJoQ1JqaTc0LVhRLUJMZFRLNXY2WUdYNlg1NGppb0hZaWtFNTJhV2U4MEJzWnIyNE5SU0MzbUlFTjFpcTFoMUVZVGd6cmtLVV9hYURNbWJ2NWFkVTBKbTJwaVUyVmZ1dWM?oc=5",
+"date": "2026-12-29 06:30"
 },
 {
 "kind": "news",
-"title": "美軍「精準打擊」古巴！台指期夜盤紅翻黑 日圓貶至近5個月最低",
+"title": "12月28日 期交所夜盤行情",
 "text": "",
 "impact": "待觀察",
 "cat": "台指期",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPOVZVbk5zYk1jZzYyUWpvWjFLVy1JZnhQM3pheHkxdUpKcDZWdVhUSXl4eXBTeFZHaklhTG1OTGNSbmd4VlRyQTJaRVVPMDl1ZDRuYVJHS0xrRVBaMmt3VEE5cUxJU2F4elJnYTJGay1HR2Nld2luRmZsT2pLWmJhWC1lcjhESVo2aV9GWlpfQUltN1F4Y0ZwUUxScHM1aFZZeDUweFhrTTRJVV9PbTdtVkExMkszSDQyZDBZN3EtX0NtdnFfeV9ESkt6N0h4M3AzOWJ1MTZEQS12UWQycG9LWkZNUk9VWUdoR3lmUE9rVWlnVVRxQk50REpsTnhsQ0J3SnNRZEdVZ2hlcnNLM3U1ZEFSQV92S2E5VG45R1Z4S2RrZk9FbWNOV3BkdElWYUJNQUYtRmpNTDhNR2JtRlNDSjZtOU1jWUI0TEpxaUdtZkNfYlAxMDNfTnVVb25HS2FJb0FTVHlyVlM2aHJ0bURKa19ERGx2bWQ4VXV5Z0JCWk5tWVQ3SHp0bjlnZjBZdw?oc=5",
-"date": "2026-12-28 16:37"
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTElQdlJRczJkQ2FmeVA1Sl9RaTlDcm12TTZRTlUxV3ZVMWZUZ3JHemR2THRsb042TFB3emJ5VGhMUFIzdXA2ajRZUGZPVkJoQjNROFh4Zk94RGPSAWBBVV95cUxOUUx3OFlJTUNYeTM5UlJReFZTV3pIRU1KRHlBZFN0Q29mNkZDSHhibXBMdFJhRWF0M3kzUGx4TmpURWNRQUlSTkVaRUpzdURFdE1jVk5JcFd4bWZGVk9kM1A?oc=5",
+"date": "2026-12-29 05:13"
 }
 ]
 }
