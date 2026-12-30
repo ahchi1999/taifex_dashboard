@@ -21,19 +21,19 @@
 "margin_date": "2026-12-30",
 "margin_yi": 4202.6885,
 "margin_chg_yi": 17.46305,
-"usdtwd": 33.04800033569336,
-"usdtwd_chg": -0.012699127197265625,
+"usdtwd": 33.05699920654297,
+"usdtwd_chg": -0.00370025634765625,
 "fx_date": "2026-12-30",
-"adr_premium_pct": 3.744894884633787,
+"adr_premium_pct": 3.453967713990691,
 "us_date": "2026-12-30 美股",
-"sox_pct": -1.3911566297909905,
-"nasdaq_pct": -0.8376097844815855,
-"nvda_pct": -2.373133205165745,
-"us_vix": 16.360000610351562,
+"sox_pct": -2.081738003159328,
+"nasdaq_pct": -1.4079764550357532,
+"nvda_pct": -3.2759948025804952,
+"us_vix": 17.299999237060547,
 "vix_date": "2026-12-30 美股",
-"us10y": 5.059999942779541,
+"us10y": 5.050000190734863,
 "rates_date": "2026-12-30 美股",
-"dxy": 106.97200012207031,
+"dxy": 106.9260025024414,
 "oi_date": "2026-12-30",
 "foreign_oi": -104552,
 "foreign_oi_chg": -2558,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 341.39,
+"value": 340.34,
 "unit": "美元",
-"note": "-0.35%",
+"note": "-0.66%",
 "asof": "2026-12-30 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.05,
+"value": 33.06,
 "unit": "",
 "note": "",
 "asof": "2026-12-30 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2256.45,
+"value": 2250.12,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-30 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 3.74,
+"value": 3.45,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-30 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -1.39,
+"value": -2.08,
 "unit": "%",
-"note": "收 9,500.76",
+"note": "收 9,434.23",
 "asof": "2026-12-30 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.84,
+"value": -1.41,
 "unit": "%",
-"note": "收 24,727.46",
+"note": "收 24,585.23",
 "asof": "2026-12-30 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -2.37,
+"value": -3.28,
 "unit": "%",
-"note": "收 136.79",
+"note": "收 135.52",
 "asof": "2026-12-30 美股"
 },
 {
@@ -510,9 +510,9 @@
 "item": "美 10 年債",
 "long": null,
 "short": null,
-"value": 5.06,
+"value": 5.05,
 "unit": "%",
-"note": "-0.00",
+"note": "-0.01",
 "asof": "2026-12-30 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.97,
+"value": 106.93,
 "unit": "",
-"note": "+0.16",
+"note": "+0.12",
 "asof": "2026-12-30 美股"
 },
 {
@@ -543,7 +543,7 @@
 "item": "10 年減 2 年利差",
 "long": null,
 "short": null,
-"value": 21,
+"value": 20,
 "unit": "基點",
 "note": "",
 "asof": "2026-12-30 美股"
@@ -1171,33 +1171,33 @@
 "news": [
 {
 "kind": "news",
+"title": "封關倒數台股刷新十紀錄- 日報",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Z05zelA5WDdYUXpyR2pmNWJaYUU1TlVER0NXd3AyWVNERmh0c2N4S0RSZGNBMk44S3UwWFBHU3hQMnltei1nYm1DTmMxUk9VX04wNTdTeXc5Y2hLTXlR?oc=5",
+"date": "2026-12-31 03:00"
+},
+{
+"kind": "news",
+"title": "台指期力守39K大關- 日報",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lSVg3SmVhQTI4RlY0Tl9nSkdxekhIOUM1R1JWWjA5anQ5YjlWTmJ6UEFaQkVuc28xdHE2WFkxczJXWEtqdG9VUTNOVUZ1VnBIdzBKVmN6SnZqa3dqbnFz?oc=5",
+"date": "2026-12-31 03:00"
+},
+{
+"kind": "news",
 "title": "台指期 呈現多頭架構",
 "text": "",
 "impact": "待觀察",
 "cat": "台指期",
 "source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uOXJFVGhldXRkaHlzSlRCOXVEdENUNWRBQklJOHQxRHd2QTlENzdqSFc0SUtoaVRITFpKVkxsTlhYUFYwMmhkOHpnX3hDQ3hpQy1zWHlSZTB4TmPSAWBBVV95cUxQcVBYOUd4NzY0dWdLYjNmX2hSYi1Bd1hvZHdESjVSM2JQcl96QzhuSV9McmZPS0labUI3ei00Q09GdndRR092UGFlbndXODNOWmNmWUdocWM4Vnh4TUl4emM?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWG5EZGRfTVBGRGtzTl8yNWV0R3V1MkQ0c0hVbjJ6SzNyeGo1aEFkZkJncU1fbmJPNW54TUd2ckRjNmhEU19HNEZnOTRRS3BVTWdGVXFCbDdvWE1STjl5UnhucnI1a2lGRjYtSmliS3g2N29wXzVISUdTdnZzZy1mcUNB0gFgQVVfeXFMUHFQWDlHeDc2NHVnS2IzZl9oUmItQXdYb2R3REo1UjNiUHJfekM4bklfTHJmT0tJWm1CN3otNENPRnZ3UUdPdlBhZW53VzgzTlpjZllHaHFjOFZ4eE1JeHpj?oc=5",
 "date": "2026-12-30 23:25"
-},
-{
-"kind": "news",
-"title": "快訊》台指期夜盤站穩39K 美股開盤漲跌互見靜待Fed會議紀要- 財經",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "中時新聞網",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdjJsZnQtemRDaDgtU0M3Uzdrc2ZldTNJcVREVHoxcFN5dU01OUtMN0VDWXZBYmYySlNiem1LQ3VDT0R3TlFLOW1ZcFZPMDJ3bU1lT09rSlR1TjM1WFZOcmJZS0lxZ01GUzBPM01n?oc=5",
-"date": "2026-12-30 22:36"
-},
-{
-"kind": "news",
-"title": "台指期夜盤 12/29｜收 38,709 點 跌 370 點",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "LIFE 生活網",
-"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4zSzVVMHRTYUgwM3NraENfZ0dEaXdwTUVReXVhU19Ob1ZuNXNCTlZnSzR5dVRnZThyU2xPX0FibDk?oc=5",
-"date": "2026-12-30 21:46"
 },
 {
 "kind": "news",
@@ -1211,13 +1211,13 @@
 },
 {
 "kind": "news",
-"title": "主動施羅德AI台股 - 基本 - ETF",
+"title": "快訊／美股開盤！4大指數漲跌互見 台指期盤中翻紅重返39K",
 "text": "",
 "impact": "待觀察",
-"cat": "台股",
-"source": "MoneyDJ理財網",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
-"date": "2026-12-30 20:03"
+"cat": "台指期",
+"source": "TVBS新聞",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RFRSY2ZZRDlvR0pDR21MVzVOc1VHczJERlFpRWRFQTFlMDJDdEdScm5DaTdUNzE1UEVjQVY1bVprazZFanpXRjgzU3RfTFk?oc=5",
+"date": "2026-12-30 19:44"
 },
 {
 "kind": "news",
