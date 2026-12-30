@@ -21,19 +21,19 @@
 "margin_date": "2026-12-30",
 "margin_yi": 4202.6885,
 "margin_chg_yi": 17.46305,
-"usdtwd": 33.07899856567383,
-"usdtwd_chg": 0.018299102783203125,
+"usdtwd": 33.04800033569336,
+"usdtwd_chg": -0.012699127197265625,
 "fx_date": "2026-12-30",
-"adr_premium_pct": 4.118995910195689,
+"adr_premium_pct": 3.744894884633787,
 "us_date": "2026-12-30 美股",
-"sox_pct": -0.9419082741952578,
-"nasdaq_pct": -0.5999811551309464,
-"nvda_pct": -2.0055653032279963,
-"us_vix": 16.219999313354492,
+"sox_pct": -1.3911566297909905,
+"nasdaq_pct": -0.8376097844815855,
+"nvda_pct": -2.373133205165745,
+"us_vix": 16.360000610351562,
 "vix_date": "2026-12-30 美股",
-"us10y": 5.064000129699707,
+"us10y": 5.059999942779541,
 "rates_date": "2026-12-30 美股",
-"dxy": 106.88999938964844,
+"dxy": 106.97200012207031,
 "oi_date": "2026-12-30",
 "foreign_oi": -104552,
 "foreign_oi_chg": -2558,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 342.3,
+"value": 341.39,
 "unit": "美元",
-"note": "-0.08%",
+"note": "-0.35%",
 "asof": "2026-12-30 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.08,
+"value": 33.05,
 "unit": "",
 "note": "",
 "asof": "2026-12-30 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2264.59,
+"value": 2256.45,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-30 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 4.12,
+"value": 3.74,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-30 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -0.94,
+"value": -1.39,
 "unit": "%",
-"note": "收 9,544.05",
+"note": "收 9,500.76",
 "asof": "2026-12-30 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.6,
+"value": -0.84,
 "unit": "%",
-"note": "收 24,786.72",
+"note": "收 24,727.46",
 "asof": "2026-12-30 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -2.01,
+"value": -2.37,
 "unit": "%",
-"note": "收 137.30",
+"note": "收 136.79",
 "asof": "2026-12-30 美股"
 },
 {
@@ -512,7 +512,7 @@
 "short": null,
 "value": 5.06,
 "unit": "%",
-"note": "+0.00",
+"note": "-0.00",
 "asof": "2026-12-30 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.89,
+"value": 106.97,
 "unit": "",
-"note": "+0.08",
+"note": "+0.16",
 "asof": "2026-12-30 美股"
 },
 {
@@ -1191,6 +1191,16 @@
 },
 {
 "kind": "news",
+"title": "台指期夜盤 12/29｜收 38,709 點 跌 370 點",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "LIFE 生活網",
+"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4zSzVVMHRTYUgwM3NraENfZ0dEaXdwTUVReXVhU19Ob1ZuNXNCTlZnSzR5dVRnZThyU2xPX0FibDk?oc=5",
+"date": "2026-12-30 21:46"
+},
+{
+"kind": "news",
 "title": "多頭氣盛 台指期夜盤黑翻紅",
 "text": "",
 "impact": "待觀察",
@@ -1208,16 +1218,6 @@
 "source": "MoneyDJ理財網",
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
 "date": "2026-12-30 20:03"
-},
-{
-"kind": "news",
-"title": "快訊／美股開盤！4大指數漲跌互見 台指期盤中翻紅重返39K",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "TVBS新聞",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RFRSY2ZZRDlvR0pDR21MVzVOc1VHczJERlFpRWRFQTFlMDJDdEdScm5DaTdUNzE1UEVjQVY1bVprazZFanpXRjgzU3RfTFk?oc=5",
-"date": "2026-12-30 19:44"
 },
 {
 "kind": "news",

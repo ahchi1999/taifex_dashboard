@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31 00:34",
+"updated": "2026-12-31 01:48",
 "rows": [
 {
 "kind": "lead",
@@ -47,6 +47,16 @@
 },
 {
 "kind": "news",
+"title": "台指期夜盤 12/29｜收 38,709 點 跌 370 點",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "LIFE 生活網",
+"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4zSzVVMHRTYUgwM3NraENfZ0dEaXdwTUVReXVhU19Ob1ZuNXNCTlZnSzR5dVRnZThyU2xPX0FibDk?oc=5",
+"date": "2026-12-30 21:46"
+},
+{
+"kind": "news",
 "title": "多頭氣盛 台指期夜盤黑翻紅",
 "text": "",
 "impact": "待觀察",
@@ -64,16 +74,6 @@
 "source": "MoneyDJ理財網",
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
 "date": "2026-12-30 20:03"
-},
-{
-"kind": "news",
-"title": "快訊／美股開盤！4大指數漲跌互見 台指期盤中翻紅重返39K",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "TVBS新聞",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RFRSY2ZZRDlvR0pDR21MVzVOc1VHczJERlFpRWRFQTFlMDJDdEdScm5DaTdUNzE1UEVjQVY1bVprazZFanpXRjgzU3RfTFk?oc=5",
-"date": "2026-12-30 19:44"
 },
 {
 "kind": "news",
