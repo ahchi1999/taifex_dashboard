@@ -6,9 +6,9 @@
 "near_month": "202701",
 "basis_date": "2026-12-29 日盤",
 "tmf_total_oi": 78730.0,
-"night_close": 38624.0,
-"night_chg": 641.0,
-"night_date": "2026-12-29 夜盤",
+"night_close": 38719.0,
+"night_chg": -360.0,
+"night_date": "2026-12-30 夜盤",
 "pc_date": "2026-12-29",
 "pc_oi_pct": 63.76,
 "pc_vol_pct": 130.06,
@@ -21,19 +21,19 @@
 "margin_date": "2026-12-29",
 "margin_yi": 4185.22545,
 "margin_chg_yi": 7.88807,
-"usdtwd": 32.994998931884766,
-"usdtwd_chg": 0.009998321533203125,
-"fx_date": "2026-12-29",
-"adr_premium_pct": 5.8368558287718475,
+"usdtwd": 33.02899932861328,
+"usdtwd_chg": -0.03170013427734375,
+"fx_date": "2026-12-30",
+"adr_premium_pct": 5.751446346110423,
 "us_date": "2026-12-29 美股",
-"sox_pct": -1.9822238072405685,
-"nasdaq_pct": -0.6992229653701498,
-"nvda_pct": -1.4134683091584388,
-"us_vix": 15.609999656677246,
+"sox_pct": -1.9366114587284322,
+"nasdaq_pct": -0.6149659169185306,
+"nvda_pct": -1.2266516872013966,
+"us_vix": 15.550000190734863,
 "vix_date": "2026-12-29 美股",
 "us10y": 5.064000129699707,
 "rates_date": "2026-12-29 美股",
-"dxy": 106.8010025024414,
+"dxy": 106.77400207519531,
 "oi_date": "2026-12-29",
 "foreign_oi": -101994,
 "foreign_oi_chg": -3362,
@@ -422,9 +422,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 343.22,
+"value": 342.59,
 "unit": "美元",
-"note": "-1.38%",
+"note": "-1.56%",
 "asof": "2026-12-29 美股"
 },
 {
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 32.99,
+"value": 33.03,
 "unit": "",
 "note": "",
 "asof": "2026-12-29 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2264.91,
+"value": 2263.08,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-29 美股"
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 5.84,
+"value": 5.75,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-29 美股"
@@ -477,9 +477,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -1.98,
+"value": -1.94,
 "unit": "%",
-"note": "收 9,630.32",
+"note": "收 9,634.80",
 "asof": "2026-12-29 美股"
 },
 {
@@ -488,9 +488,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -0.7,
+"value": -0.61,
 "unit": "%",
-"note": "收 24,915.19",
+"note": "收 24,936.33",
 "asof": "2026-12-29 美股"
 },
 {
@@ -499,9 +499,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -1.41,
+"value": -1.23,
 "unit": "%",
-"note": "收 139.85",
+"note": "收 140.11",
 "asof": "2026-12-29 美股"
 },
 {
@@ -521,9 +521,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.8,
+"value": 106.77,
 "unit": "",
-"note": "+0.40",
+"note": "-0.04",
 "asof": "2026-12-29 美股"
 },
 {
@@ -641,19 +641,19 @@
 "note": ""
 },
 {
-"date": "2026-12-29",
+"date": "2026-12-30",
 "month": "202701",
 "session": "夜盤",
-"open": 37998.0,
-"high": 38666.0,
-"low": 37489.0,
-"close": 38624.0,
-"chg": 641.0,
-"volume": 240467.0,
+"open": 39089.0,
+"high": 39306.0,
+"low": 38615.0,
+"close": 38719.0,
+"chg": -360.0,
+"volume": 198723.0,
 "settle": null,
 "oi": null,
 "slot": "夜盤近月",
-"note": "2026-12-29 盤後時段（到隔天 05:00）"
+"note": "2026-12-30 盤後時段（到隔天 05:00）"
 }
 ],
 "taiex": {
@@ -1166,13 +1166,103 @@
 "news": [
 {
 "kind": "news",
-"title": "拚2026完美句點台股作帳行情發威- 日報",
+"title": "主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ka3VESVpsaE1OZDJuUjl6VkdPY0NwUFpIN0kxeVRQS2YxUW5TSE9KZmd3Qlh4STFJUTB3MHB1LVhreDJfOElyZVpOYWhNak9fckpiNnNZQkJoWHRPejBZN05n?oc=5",
+"date": "2026-12-30 10:12"
+},
+{
+"kind": "news",
+"title": "《台股瞭望台》美債殖利率攀高 美股費半收黑等5則",
+"text": "",
+"impact": "偏空",
+"cat": "國際",
+"source": "台視全球資訊網",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjY3SEhkVEt1OUJDdUc2X2F6aG9qTUNITHhOcmxWSlB2c1R3cldzZkl4cWRzS2VPdGF4SUNtV1dUbm45LWwzNDV2ZEtlaE42NmJoZnhMVkVQOElPUTllbTdoX3ZMOVNLaGZVN3ZiTnBWRzFGRnROQTlfUnRJSzJLTFpjQlNOYmZIRTJodEp0eUp5UQ?oc=5",
+"date": "2026-12-30 10:03"
+},
+{
+"kind": "news",
+"title": "美國空襲古巴、美債殖利率攀升! 美股費半跌近2％、台積電ADR下跌1.56%",
+"text": "",
+"impact": "偏空",
+"cat": "國際",
+"source": "Yahoo新聞",
+"url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPeklwX3lwbVFycDBCVUZGRm1VTDQ5dXBVbTg0N1lsREFNNkdNM2tfQlM5UU8wam56MGNFb0lYLURjTHFyV2FZek5EMEdFT09sYk9hbm1jTWloOHkzVGhoQ01NMTFkdGgwRmx1MUFCVk1YZ3JFMFAtNUg5amc3U2N6SERWRW5rb01mS1hGUkRfc2UzYmVrck1XREVUOUJWNXdpMXpoVjRSSVpQSUFISk84OC13OWEzenFDZ29Wak5pblAxalRxdzhFYnNlRVpfX042Z21Mb05lV2V2ZW4tckViWVRKRV83NTNyOHIyU2FwMk1XbzI5TmRQUEJZdERlaTVibmJNSjNNbktBU1lDRjJxYmlsS0pqTjBSSE9HOG1Wb0xKTU9xVVJCd094NjNoTEVyLU1ORHpGT0xRNXJrZUtOOC1UWlpoTkRMbndMTkxFTy1qdnE0RzNJSjJYVEh3VkRrUTRUdHppby1VNlRSMzhtUFYwbGdRb1FCY244ZXpyS2lYdw?oc=5",
+"date": "2026-12-30 08:31"
+},
+{
+"kind": "news",
+"title": "【1230台股盤前】權值領軍反彈近千點、矽晶圓與ABF載板強攻！量能未顯著放大仍屬弱勢反彈，投本比鎖定【聖暉*】【家登】【宏碁】｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "偏多",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPeHl4NXRDejVIR2JuOU9BODRhQnBIVG81Sy0wTFB5VGgxbmdtd0xBaEpZbXVuSXpkOUFwZmEzc0tpdTQ3Vk1fQzZ6R0NMVzl5b2IwQ2c3T0RZUnBRXzdTeDQtSlZTQ2lyZWpseWJiZkEtZTBPQVlDbFQ1cldpR05xNm9mU2pFTFNONzI4cEF0SDhmVGpvMS1kX0R3cGpVTTlRa2U2Snk5Qkg4N0daaHBHNmJuV1R0UGJZTmpKNGUxclRVamdaZEZiZUQ1T1hLbEc4blVXMGE4VHl0bzAxS2lPLUpScE1RQV9fRXhpZXM0TU5MdGdSSFNwYjVyYkNRc1BzU0xya2dRcFZESVdEcjk1VE05WGJTc0RlRkpwQng4NDZtS1N1bmlFRkxkdnJBckNfZ3EzX0dvUDc3eHU2TUZsaHJaV0VqTzhWeEU3Z2o3Um1DeGR5NFAyVV9FQjVLRlg0TnRHZExrV3c5UEVmQmg5Z3Zqa0ktU0szXzFSRV9oOGVkay1iM3k2UFV6QjRSNC1TMTBKa3BJeXRLd0hSS0I2RWVDUDEwSDJOcFJtU08wQVlISTdwMTJ2QTNXdlY2dVNqUkE0MEItaXgwS3NuR0VNQlVOYldxaGpIYUZfOXdNeF9DTF9rVTVGZ25Ub0FKOHBqQ2F3S2tudHpLNlZTWk1uc21udmk3Smk5V2NkWk1kWWdSSUpMazg5LXIycE5UbTFJN0owUmlqVkRqWWotM0V0VWxfUUlfTU1xSG9IVkF1OW0tdGc3UmR5enN0MFVERjE0TS1VZXQ3a3BJcUhWOTRydmdNTzlLLXBGUXZZZXBpdkhxWFdGWHNLV1JKMmlOZzB5V0FhYlNCU25VMGJBOEpfZmhQVVdsQ1g3dVplZ3B2cEQ1bjdsSlZSVElIRXlYbnpXcEdtTnkzYw?oc=5",
+"date": "2026-12-30 08:01"
+},
+{
+"kind": "news",
+"title": "台指期夜盤跌370點、費半下跌1.94%，全新(2455)漲停-CMoney研究員發文",
+"text": "",
+"impact": "偏空",
+"cat": "台指期",
+"source": "CMoney投資網誌",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQUpMbGdQOGRBTkRUSXBqMEZVeU1qSzZUMEQyTmk2S2VmblhfcWNhNGRrQlFkMWhKcldrcDFzVkllUGxFTXBlcGdRWldBNmY1UmZ2SHRySjVpUVpyRFJsVmE4NDFSVDdrdWZSNnpuX1pVakVvWjIwR0FROHpwN1ZTc0EtS0lTTE1oVXc?oc=5",
+"date": "2026-12-30 07:15"
+},
+{
+"kind": "news",
+"title": "【美股盤勢】費半急殺近2%，年末科技股補跌收場（2026.12.30）",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "CMoney投資網誌",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamtoY1QyWlZrOVg0bU9xQm1Cd3VDUDFPbEg3R0ktclBHU19ReC1mLXg5Y25yZ3czSUxHdF9qU05hdms0NDJyQ3V1c1ZfcnJBZ1pPamFXWDE2U3NyZWxYbWV6SWRlOGIxMm9nbFpsTGtzWjVNc19QRXhYSTF2bF9KaTNheUxDS1k3d3JuY2lB?oc=5",
+"date": "2026-12-30 07:02"
+},
+{
+"kind": "news",
+"title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫",
+"text": "",
+"impact": "偏空",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVVBGdmlMbzBYN29ENXpsY0FsYW1BYk1IM0hrbDJXRG1fdTZJY3hpbkhDTHNndzhSNXlWeG1iZklpcjdSUHJKVktaRUpDQ051cUduUHAwbElvWUlMMnVaRV96S3RBSkVWWXU3Z210TjYxOC13MEdVa0pURU1iSDNBcmV1TTlJOXZsZmc5ZzF0Q21ndE5MQWdEZWpoTmJ1amdoNGpkSGV6SlNUcFFlYmRGamxOZ2VPZDJoZ1hFZ3Y4aHRWOGNLdi13dWl2bi1fdHJVdE1GY0FZbEFOdnJpLWZWdEdjVWxWTE9BV3M1NmxNbWhJNnI1cHR2bHV1b2dEbGVoWlMyV05ILTh5R0JsTHhtY18temFmNFJFQnEyem80Ulp1cXJJRG1DcFlydDNlR283aUhPYkZHaDJ2YkEtaDBtTllzR3RTWGpvcklmZ0lxdHlwWU9iSmVuN3M4RW9ET01BQWhtNTl3?oc=5",
+"date": "2026-12-30 06:40"
+},
+{
+"kind": "news",
+"title": "美股｜費半挫近2％ 那指失守25K 美光崩4.5％ 台積ADR跌得比輝達多- 國際",
+"text": "",
+"impact": "偏空",
+"cat": "國際",
 "source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXOWt4ay03cW9vb1lUQ3N4Q0ZFalVaeldJbVdKZ0JtVlNYSjdIM1BFSkZFS3ZqUFd6cUpueHlfQjloU2NuWVRiczYzWmFVT1dhSG1Ya2RwNUUxOUc5MDdz?oc=5",
-"date": "2026-12-30 03:00"
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03cWxkbUtCTkplNXhzWXo3anBLSENlQzk1MFp6eUZlZGRybU1jQnNFZWZnZ0lESWZJU09BUTA5Y1ozYktWVXhDZWlwMEtHNXhiajAyblB0MWJIb2lpXzNF?oc=5",
+"date": "2026-12-30 06:40"
+},
+{
+"kind": "news",
+"title": "12月29日 期交所夜盤行情",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSWl5a1k5cVRCTmtnVFYwYVQxNHRpTXl5QS1yMEJMcEZHQkFrbnRLbFZLbEpsellDcEFIUW5DdFBrVVg0U0RnT3pIZlFyNjZxSEpMejl5WnRQVTjSAWBBVV95cUxOUkQwR0lMYjR3Ny1hdjROVHNRTHlQUkpXUUFpM0ZidnA2NEpuZTZkdEZYTml0LW1SbE9YYWlNY2h2TXdPcDhBM3VCZzRUdzRSbEktY3dnSlBZYm9CUGFLTnU?oc=5",
+"date": "2026-12-30 05:14"
+},
+{
+"kind": "news",
+"title": "台股週跌397點！資金轉向藏玄機 這族群逆勢飆近10％",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "三立新聞",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6T3cwclZRQndUQ1V5R0kwZW5LUElkOWlhM21MWEQ1NlRnUGpXaVdkUmc4SWdxbXZKMVdqUzdVcGp3MjFhUmVVLWFQRQ?oc=5",
+"date": "2026-12-30 04:38"
 },
 {
 "kind": "news",
@@ -1186,26 +1276,6 @@
 },
 {
 "kind": "news",
-"title": "主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "口袋證券",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ka3VESVpsaE1OZDJuUjl6VkdPY0NwUFpIN0kxeVRQS2YxUW5TSE9KZmd3Qlh4STFJUTB3MHB1LVhreDJfOElyZVpOYWhNak9fckpiNnNZQkJoWHRPejBZN05n?oc=5",
-"date": "2026-12-30 01:54"
-},
-{
-"kind": "news",
-"title": "台指期夜盤崩跌近300點！美股4大指數開低狹幅震盪 費半跌1%、台積電ADR下滑0.46%",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQNDRSWVlYSHhOY0NCX2pUemlVUWluaC02cUdIN0tJeFMwT01pc0N0N0NEekdCMDZaUmtGaWNxMDZJQTZSRnh4eXVsaWl4M1pEelpvMWR3N0RRRnRibE1TQm14TldDTlVHR1Jlb0ZWdm5jVElZaXpCdVdZWEVQQ3dYZmttTkxPbXl1djhHQ21aRk9KTk9kUXhuMmc2RkUwX1FvNW9VX2pQQkNreGkzMDFLRnhJT3VVem1ld21wVmhlbnhhZnpDYzZuSGkzXzR4LW1rTlVmdnNxUEw2LXZQX0FLSVVZSHlwQUdIMnM2UEJpdUFZeU9pNXpkN0ZvUVJHdXpTblNURUY4LTJQcl92YWRTSF90NnVtcW84Tmc0R1ZzNm5iLTdpd29SbjE2Qy1nT3RnRjdCN3VsMzkwdUVnaVdJb2x0T0syUU1wdE5GWVlYVVdpOTNhSVZlS09Ed29aUUtqTmlhZXhtcHJxZGo0U3VmUUYzWVVDdXYyTUlJQnBDZVJXOWI0Qy1aU24wTFNkdGQ0bktWbkd2VHVfQXJLdHRQU3NKcE5JR1hFM1M0Vk01eXJHNU12T2x4ZlA5WEVwdGc?oc=5",
-"date": "2026-12-29 22:50"
-},
-{
-"kind": "news",
 "title": "快訊／美股開盤！4大指數漲跌互見 台指期夜盤反彈叩關39K",
 "text": "",
 "impact": "偏多",
@@ -1213,76 +1283,6 @@
 "source": "TVBS新聞",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lbFRHT29valVNM0JwMHFmOTFiTlV0UUE2ZEFTM2VVY3IzRVFkRzZzangwMFhWUTVrUUptUXllbFJxRFBteE9NWi1sYnhWSWc?oc=5",
 "date": "2026-12-29 22:47"
-},
-{
-"kind": "news",
-"title": "美股早盤持平、費半下挫 避險買盤消退美債殖利率上揚",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "知新聞",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZXdacGV5LWZ4V3Rmd1FiaDJCNng0eHVoZ2NWLTNlOFlwQ2o4UDJWald2Ylphc0tETk5JTDZ6cmZra3RtVWlsdUVwU3pPYjd5ajlJZXRIZWZhQjAxQURfVW9CaG5ZR1ZId3l0RXFVZw?oc=5",
-"date": "2026-12-29 22:43"
-},
-{
-"kind": "news",
-"title": "美古衝突未見升溫 台指期夜盤醞釀表態",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sV2hralhuVXVvdGNrNkstWDhfNkVSQ0k1YTE2Nkl4T01ySGhLYWxmVENTSFFWbjBpWmF3MkdHb1ZmWXFTYnhMdDRJMFMzNkR0WE81bFJBenFTWHfSAWBBVV95cUxPcmlsUXZ0bTJPZUtNVXhQbzJ1WE4xcE0tUzcxWWhGR1RvRnlWRjZpV1FsWUZMWlNoTlV4aDRKaEk0SXJkRWo5UUlMR0FWQ3dVeEtmb1ZDRDZpRkRzbURvY3o?oc=5",
-"date": "2026-12-29 21:17"
-},
-{
-"kind": "news",
-"title": "【美股盤前1229】 美國古巴局勢增添不確定！費半卻逆勢上漲？｜豐雲學堂 2026 年 12 月",
-"text": "",
-"impact": "偏多",
-"cat": "國際",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNUXJKUFI4bUo1VHpuMTdhbFhtUElRelMybDZrbjJVRUtZZzVjWFdpWEtGTk95djhnc190aEJLU1ZYRmFCeGh4dGJSbXNjU184WDdEMndkeGRmajlYa2RqX1pHLUk3ZXRoa3g4WmctLTdub21BdzFZdzBOdnJmSXFWeVB5LVVvTTdPV0FBdm0wcC03NmVmNEdQSEp3UUNXZDVBV0lycTl4dGlwWklKbGVDTWRWQ0RsRkhCXy0yenNBUVRybDIydXlFM0lBOU9SVVA2Q2FjTDZZcmNGUFRPcVhXbFVGSllyRTloMWN2dTdiQlJwUTh2Sm83YnJWS25kU1JBbkV4azNOVXplUlBLTFBkQ3FXX3NPelNVOU9GNUxsbERGcWtOY2V2Qk90UFFEOGZ4bkxSZjlWV00wbjVNX0w3aElmSzRGZFNiV2Nhek5mYmlIQ3J0NWc1X0FlWThTODNRMlZta2RwM1dpZzM5YkwzVzBqN0owakZKWDZuVk5ZaDR0UXBjbkZfME44T0V2WHBqS2JWakt0Y2k?oc=5",
-"date": "2026-12-29 20:25"
-},
-{
-"kind": "news",
-"title": "台股飆破900點重返38K！外資趁機出清009816逾4700張 再放血「小台積電」捲1.2億元",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNbUJTX2JCZ2trVGFaLUIxZldRZlNxZVJ0ZEtoUUxLM19FNWVZRFFYQ0NGVHFDa3JScDhMcVJmTG1pc2pyeDJMYmYxTXdnTnFPOVVwNERKRGJWXzMtOWpzdWlSLUVQdDBNZDJ3cDFmSU5RdDBQOVRxbVJUbFN0QWhqVS1iOHgyaHNtN1h0RGNsNTJteUFCdUY0VzhFc2RUV2RZcFBIaThObUl2RVdnVzEzeXgtOFFBWkRSU1g2SmpTdDQ2MlZTdkMzYl9lRWNtNWoyN1dLcWp2VFJyWnZnWnZjeER1blhGZVNvcW5qX3dUT2xTeTF2ckQ1NDJoc0RqZGJyYjkzS1NuczdRNHpoQkxZT1VaZkE0SWFlcldPOFhkY2xFeExwdHdEUEtJZF9MYzRnTHRuZ1MzNm83cmJTLUQ0SnItNmE2Q1hDRnlobTZYVThWbndWMnNicHlFSFVyXy1XWE5YR2hVVUxsWGNOOVpOanhxMEF4eHlWc1cxV1ZZcmxOUk4wanQ5eDRDRQ?oc=5",
-"date": "2026-12-29 18:30"
-},
-{
-"kind": "news",
-"title": "12/28台美股回顧｜美股三指數跌，費半漲0.84%",
-"text": "",
-"impact": "待觀察",
-"cat": "國際",
-"source": "vocus.cc",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VzN3Y2hZS2FGaHRINW82Mm1Fd1BJcnFtT1JrLS1pUE90TU93WjllUzcwRml4c24zd1JSSkx0VzA4SFQ3NHJkSUI2alVSRXRVZVA3ZTFGeW41T2tZVnfSAWNBVV95cUxNcnJiZUpQeG5XOFhxaTFLVmpkQjdCem9pcGRkMURhYzM4R2s3elVZaTdLelJhcGs4WEhhMHRnTkJucGk3TU0yZFZZV0tia1RFUTN4WU1YXy1Kb3hIR2ZSd1dUaDg?oc=5",
-"date": "2026-12-29 13:30"
-},
-{
-"kind": "news",
-"title": "台股一度漲逾千點 法人：費半指數收紅 大盤今日醞釀反彈",
-"text": "",
-"impact": "偏多",
-"cat": "國際",
-"source": "UDN",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvelVjRWtIWTc1ZTBQMXUtR0JqMHJzM1ZqUkNkRHJLczhMZjc4Y3hEQUdWN0xlaUhNb0hHWXlwa2wxT3Jjby1oMGNsdEp0XzNI0gFWQVVfeXFMUGJMOWozajd0MXVWT2lKb2FuNDNxaW5tS1ktZmlTWlRQcmtadllzbExucUpfb1dHckJISDdlRWxiXzM1cG1NOWZrZlBJN0VkU3JTMXhOWHc?oc=5",
-"date": "2026-12-29 13:01"
-},
-{
-"kind": "news",
-"title": "【1229台股盤前】量能急縮至5000億、盤中震盪逾千點！本周緊盯AI出口法案，主本比策略鎖定【瑞祺電通】【其陽】【雅特力-KY】｜豐雲學堂2026 年 12 月",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOTW5JczEtT3FhUXViZk1OOGYtQWU0NTh0U1VPaG11YzNTTVFKenJ3Z09NdU55TWdCazcyVGtIRmNJZlZmSC15RHVWczhOelZMTXVQd01aelpIS2tKczg4OVZuNmF5dEJOR2hycHFuU3RyRHVuLW9JVzJMMmpxNkxKajA3M3ZXVHdqeUxOTEJvNENtdlU1LXJqeTQ2Z1RoUmVQcHpCMEU5WjAtZE93cXBpN1FJckRKeDlPeXRiMkJjSzJ2UlVQcTQwbmdmaHJVNmMzbUh4Yld4eUxvaGgyclJDajRfSEMyZ0JXdDFXZDNGU0RQS0dSSkVmOHBPcTNPa1BuRUpySUdhWVozSy1hVDd6TjlkVjRYTjI3SDBqQzQ4S3hBdjFTc3ZqNzh2bmpBWnpHelRMa2hHd2hkQndnQjhveTJKOTFTZE9EM0d2UG9QbE44MG82d1REUjhmTDlxOWJTTFNReklJWGkyZm9Td0dmeWNkdGFMejZTbjZaQjNIMk8xQ0dpRTBvbXJaSWlCc3NWOFM2eWI1RDNlYkFWN0lhZjlHbjlEM2JhVzZjSmlRVU1iYlRWdGZYS3RKcGJVNWxMeWdQekVLRjhlT2dtN05RZkNFTXRYS0xrUUcxT1ZUZXQ5VlB1TWI1N0pMUjZ2cW1Edm82VGlPMWdWSlhicVBQOHBJLV9IbnpXNWVXaGRwYm9YV0JUXzlJRGpnbktLN0JqMDNmRWdPMnMxQ05QbmRwanV6alYwVTFWNmF1cHVoTWFhX05UbWRoUTI0N2xpV3d3UDVOWi1XVUFLVHQyTVQwNGRIZVpkek9scHc3Um14ZXJDSDl0WFVCNkRnc1Q1Mk51MGpYWDZkNjVKTHRTdUE?oc=5",
-"date": "2026-12-29 08:10"
 }
 ]
 }
