@@ -1,29 +1,89 @@
 {
-"updated": "2026-12-30 14:08",
+"updated": "2026-12-31 00:34",
 "rows": [
 {
 "kind": "lead",
-"text": "加權指數 12/29 收 38,774，漲 904 點。外資現貨買超 224 億，台指期淨多單 0 口（較前日 +101,994）。13 項指標加總 +2，中性。回測訊號：P/C 偏空、60 日線出場。"
+"text": "加權指數 12/30 收 39,076，漲 301 點。外資現貨賣超 164 億，台指期淨空單 104,552 口（較前日 -2,558）。13 項指標加總 -4，偏空。回測訊號：P/C 偏空、60 日線出場。"
 },
 {
 "kind": "seg",
 "title": "偏多",
-"text": "台積電 ADR 溢價、外資現貨買賣超、外資台指期淨未平倉、美股 VIX、近月基差、前十大交易人淨部位"
+"text": "台積電 ADR 溢價、近月基差、前十大交易人淨部位"
 },
 {
 "kind": "seg",
 "title": "偏空",
-"text": "費半／那指／輝達、夜盤漲跌、選擇權 P/C 未平倉比、美 10 年債殖利率"
+"text": "費半／那指／輝達、夜盤漲跌、外資現貨買賣超、外資台指期淨未平倉、選擇權 P/C 未平倉比、微台散戶多空比、美 10 年債殖利率"
 },
 {
 "kind": "seg",
 "title": "結論",
-"text": "綜合 +2（中性）。這段是程式依數字自動寫的，不含新聞判讀。"
+"text": "綜合 -4（偏空）。這段是程式依數字自動寫的，不含新聞判讀。"
 },
 {
 "kind": "watch",
 "title": "FOMC 會議紀要（台灣時間凌晨）",
 "text": "2026-12-31（是）"
+},
+{
+"kind": "news",
+"title": "台指期 呈現多頭架構",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uOXJFVGhldXRkaHlzSlRCOXVEdENUNWRBQklJOHQxRHd2QTlENzdqSFc0SUtoaVRITFpKVkxsTlhYUFYwMmhkOHpnX3hDQ3hpQy1zWHlSZTB4TmPSAWBBVV95cUxQcVBYOUd4NzY0dWdLYjNmX2hSYi1Bd1hvZHdESjVSM2JQcl96QzhuSV9McmZPS0labUI3ei00Q09GdndRR092UGFlbndXODNOWmNmWUdocWM4Vnh4TUl4emM?oc=5",
+"date": "2026-12-30 23:25"
+},
+{
+"kind": "news",
+"title": "快訊》台指期夜盤站穩39K 美股開盤漲跌互見靜待Fed會議紀要- 財經",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "中時新聞網",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdjJsZnQtemRDaDgtU0M3Uzdrc2ZldTNJcVREVHoxcFN5dU01OUtMN0VDWXZBYmYySlNiem1LQ3VDT0R3TlFLOW1ZcFZPMDJ3bU1lT09rSlR1TjM1WFZOcmJZS0lxZ01GUzBPM01n?oc=5",
+"date": "2026-12-30 22:36"
+},
+{
+"kind": "news",
+"title": "多頭氣盛 台指期夜盤黑翻紅",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "經濟日報",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaGk1YUpHSnlaWDJaOE9LYWdFbTlrdW9XaUhEbF8xeTRKSGRvc0xuMV9pSVVtR0tfSE95MTJtOUwzSFVCY0JQZVFEa3VEY3hKRXJyNjBYOFBGTzDSAWBBVV95cUxPYjhGck9TcExRRXB0Vnh1cllWYVhUM3ZvZjRnTC1kNURsZDNiTVlsV1lUSVJ1eWpJbzY1dG92a1hTc1BHZ2ljVEJ2eTdGS2ZVbWxxeVlmTlNMc01uTm1WVmc?oc=5",
+"date": "2026-12-30 21:03"
+},
+{
+"kind": "news",
+"title": "主動施羅德AI台股 - 基本 - ETF",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "MoneyDJ理財網",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
+"date": "2026-12-30 20:03"
+},
+{
+"kind": "news",
+"title": "快訊／美股開盤！4大指數漲跌互見 台指期盤中翻紅重返39K",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "TVBS新聞",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RFRSY2ZZRDlvR0pDR21MVzVOc1VHczJERlFpRWRFQTFlMDJDdEdScm5DaTdUNzE1UEVjQVY1bVprazZFanpXRjgzU3RfTFk?oc=5",
+"date": "2026-12-30 19:44"
+},
+{
+"kind": "news",
+"title": "台股封關倒數！陳重銘點出2027年3大市場變數 開紅盤前先想好4件事：10年後差很多",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOWU1vc2JLZkdCZjU4TzAxZnFwTXBmYWRqYWRXZGlfa0FJVDJfR19WenluM1lXMkJQQlY3alVEWjJVT1RKNk82dng4OFZCV2FsTWg2OHNFMG9EanJwREQyRXdWN2dvdjc3Z05za0pGT3pYTjBhVFlDZkhDRi1VT1pqd0Q5a2FCaDQzLXVISUU0TThNVUlZbzB2Q3FKdjd4Vm51MkR4S29UM2hQOGZ5TTdnVHM2NVRpd3YtdC12bjJTdzd1VTV2dDZ6bTI3d29CdHJ5azdoQ0Q4TDdPWmN3SEFQN2FFUzNCUXRjRmJ0aVdyWVdJTi04TmhaeXhPeW5xWXczYjJ1dlYwLWRUNUVhSmRSWmI2emhZSVdVbEVpd1M3R0djbjVFYlRjdmF5bEJaZm5Va0JLamhKZU1XbjczbXBkczRrdEVuZDZFdk0yZlk1Y3g0c1FINmdBZDhBY2s1eDB3NmRIUm1XcWI3VEVKN0ZsZFlsa2QtTWxFQlo5NkdMTXlQQWpOd1NrNG5lLVF6U1RKRHFYOEY0b2hQcEJfUGpROU5nOFd4TGd2VFdUcnUwTTFTRjZpQWYydnVMNC1TRlQyMzZrT1U2RFNZYU1STGFnQm9HSGt3RkJyejEtRUtR?oc=5",
+"date": "2026-12-30 17:47"
 },
 {
 "kind": "news",
@@ -37,43 +97,13 @@
 },
 {
 "kind": "news",
-"title": "台股在跌漲間掙扎中！「瑤池金母」艱困保20元噴7.7萬 00406A小跌炸41萬張",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNNU9sUVIyOWU1VTc1dkZraXFHeUlkUWl5TTFNZW5EbHdtMjVEczIzcy1nb1dFeDJIakNOYzlvYmV4VkR6QUtwMkJESG1ZV1ZQYkVlcXhuVjZoY1RIYWVTODdYMVZwZ2NBTnBGVXV1ZG9GT0IzaWphNnBVd2QxYjl3WGljRS1JczVaS193TnV3amlDN1lpaXpsQW1lVDFzeVgzVl9RYkdqakR0WUhrZ2pUbmVvSnRWdHhEcnZLN1NkZ0JKQ05zUXpad0QtUDJuQTR0WHRJRExNaE9uM0JDX2xCUEc0M1VmX3pjRjd6MDdjcnpQd3dVTmUxT2Y1VnhfUzk3Q19kYms1bXg0TDNhUzZHUDA1YzYyeTlTZW50UFR3QjR0Q0FZQVFXdTZYdjI5eENIV1AxcEpvQkwxVTZZN1lEWFRNdUFwb1AyT2R6OWhfUVVMdGZYRjFIOGNpeTUxV0Z0WmFMREZ6S0JZcFlqSmZjcjBSTzg0M0FCazNyU2VGYWhOXzZ0ZENzV0hTRERqSm4w?oc=5",
-"date": "2026-12-30 12:31"
-},
-{
-"kind": "news",
-"title": "台股又V轉！台積電、聯發科等權值股點火 指數翻紅漲近百點",
+"title": "台股再見3萬9！台積電、聯發科扮要角 指數收漲301點",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
 "source": "自由財經",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SkI4LWhuaVRFMzdaNmJiQ2E0SWZnS2R6clowVzJSUngtQU5fYjVVX19sVncwbjMwS3ZzeTdRTW1mc2JSQXlweGs5MG5lZzlVc1U5NjlhazVnVldZcXRr0gFkQVVfeXFMTWg3bnVLNExLRnVxeGhsM2diQVAyLWtFWTBpRUc1R09ya2VfTWkwNUlnYl9WLWxsazNDN1JFQUxQNkcxSm1tcTl6Uk9aTHJvOEMxRllDa1pXWHhkY0FPdFo5MVlScw?oc=5",
-"date": "2026-12-30 11:42"
-},
-{
-"kind": "news",
-"title": "「2027天崩開局是好事」阮慕驊揭2026台股陷阱籲4招布局ETF | 存股族愛ETF | 股市",
-"text": "",
-"impact": "偏空",
-"cat": "台股",
-"source": "udn",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvTEVFblluVXlna21MQjlkWDZLaFhSTzY2SDY3eWpOX1ZFNUJxYUhMczIxMGZtWkpyRHctdjZpVER5dDRSUnZYTXA5elVMSjF2bHFV?oc=5",
-"date": "2026-12-30 11:35"
-},
-{
-"kind": "news",
-"title": "台指期早盤狹幅震盪 拚守39K",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjT3ZaYUpHNEtnQkdtNVhUN2RBc0VWUEhKSFpmSTNLWkhndERQR29FZnk2VFVKQ3NxQ2hlVUoteVk4WjVqSjhhYi04bzktVG4tT2plV2FCTzJVWUJrT0VB?oc=5",
-"date": "2026-12-30 11:32"
+"date": "2026-12-30 13:42"
 },
 {
 "kind": "news",
@@ -107,16 +137,6 @@
 },
 {
 "kind": "news",
-"title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "Yahoo股市",
-"url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVVBGdmlMbzBYN29ENXpsY0FsYW1BYk1IM0hrbDJXRG1fdTZJY3hpbkhDTHNndzhSNXlWeG1iZklpcjdSUHJKVktaRUpDQ051cUduUHAwbElvWUlMMnVaRV96S3RBSkVWWXU3Z210TjYxOC13MEdVa0pURU1iSDNBcmV1TTlJOXZsZmc5ZzF0Q21ndE5MQWdEZWpoTmJ1amdoNGpkSGV6SlNUcFFlYmRGamxOZ2VPZDJoZ1hFZ3Y4aHRWOGNLdi13dWl2bi1fdHJVdE1GY0FZbEFOdnJpLWZWdEdjVWxWTE9BV3M1NmxNbWhJNnI1cHR2bHV1b2dEbGVoWlMyV05ILTh5R0JsTHhtY18temFmNFJFQnEyem80Ulp1cXJJRG1DcFlydDNlR283aUhPYkZHaDJ2YkEtaDBtTllzR3RTWGpvcklmZ0lxdHlwWU9iSmVuN3M4RW9ET01BQWhtNTl3?oc=5",
-"date": "2026-12-30 06:40"
-},
-{
-"kind": "news",
 "title": "美股｜費半挫近2％ 那指失守25K 美光崩4.5％ 台積ADR跌得比輝達多- 國際",
 "text": "",
 "impact": "偏空",
@@ -124,26 +144,6 @@
 "source": "工商時報",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03cWxkbUtCTkplNXhzWXo3anBLSENlQzk1MFp6eUZlZGRybU1jQnNFZWZnZ0lESWZJU09BUTA5Y1ozYktWVXhDZWlwMEtHNXhiajAyblB0MWJIb2lpXzNF?oc=5",
 "date": "2026-12-30 06:40"
-},
-{
-"kind": "news",
-"title": "12月29日 期交所夜盤行情",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSWl5a1k5cVRCTmtnVFYwYVQxNHRpTXl5QS1yMEJMcEZHQkFrbnRLbFZLbEpsellDcEFIUW5DdFBrVVg0U0RnT3pIZlFyNjZxSEpMejl5WnRQVTjSAWBBVV95cUxOUkQwR0lMYjR3Ny1hdjROVHNRTHlQUkpXUUFpM0ZidnA2NEpuZTZkdEZYTml0LW1SbE9YYWlNY2h2TXdPcDhBM3VCZzRUdzRSbEktY3dnSlBZYm9CUGFLTnU?oc=5",
-"date": "2026-12-30 05:14"
-},
-{
-"kind": "news",
-"title": "快訊／美股開盤！4大指數漲跌互見 台指期夜盤反彈叩關39K",
-"text": "",
-"impact": "偏多",
-"cat": "台指期",
-"source": "TVBS新聞",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lbFRHT29valVNM0JwMHFmOTFiTlV0UUE2ZEFTM2VVY3IzRVFkRzZzangwMFhWUTVrUUptUXllbFJxRFBteE9NWi1sYnhWSWc?oc=5",
-"date": "2026-12-29 22:47"
 }
 ]
 }
