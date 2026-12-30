@@ -21,24 +21,24 @@
 "margin_date": "2026-12-29",
 "margin_yi": 4185.22545,
 "margin_chg_yi": 7.88807,
-"usdtwd": 33.02899932861328,
-"usdtwd_chg": -0.03170013427734375,
+"usdtwd": 33.07600021362305,
+"usdtwd_chg": 0.015300750732421875,
 "fx_date": "2026-12-30",
-"adr_premium_pct": 5.751446346110423,
+"adr_premium_pct": 4.197763605123583,
 "us_date": "2026-12-29 美股",
-"sox_pct": -1.9366114587284322,
-"nasdaq_pct": -0.6149659169185306,
+"sox_pct": -1.936581640239532,
+"nasdaq_pct": -0.6149737011986955,
 "nvda_pct": -1.2266516872013966,
 "us_vix": 15.550000190734863,
 "vix_date": "2026-12-29 美股",
 "us10y": 5.064000129699707,
-"rates_date": "2026-12-29 美股",
-"dxy": 106.77400207519531,
-"oi_date": "2026-12-29",
-"foreign_oi": -101994,
-"foreign_oi_chg": -3362,
-"retail_tmf_pct": 17.054490029213767,
-"retail_date": "2026-12-29",
+"rates_date": "2026-12-30 美股",
+"dxy": 106.75700378417969,
+"oi_date": "2026-12-30",
+"foreign_oi": 0,
+"foreign_oi_chg": 101994,
+"retail_tmf_pct": -0.0,
+"retail_date": "2026-12-30",
 "us2y": 4.85
 },
 "details": [
@@ -134,100 +134,100 @@
 "id": "foi",
 "group": "大台未平倉",
 "item": "外資",
-"long": 5134,
-"short": 107128,
-"value": -101994,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 -3,362 口",
-"asof": "2026-12-29"
+"note": "較前日 +101,994 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "投信",
-"long": 104900,
-"short": 3589,
-"value": 101311,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 +2,994 口",
-"asof": "2026-12-29"
+"note": "較前日 -101,311 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "大台未平倉",
 "item": "自營商",
-"long": 1467,
-"short": 5831,
-"value": -4364,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 -1,024 口",
-"asof": "2026-12-29"
+"note": "較前日 +4,364 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "外資",
-"long": 4126,
-"short": 4024,
-"value": 102,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 -162 口",
-"asof": "2026-12-29"
+"note": "較前日 -102 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "投信",
-"long": 106,
-"short": 135,
-"value": -29,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 +9 口",
-"asof": "2026-12-29"
+"note": "較前日 +29 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "小台未平倉",
 "item": "自營商",
-"long": 1288,
-"short": 8860,
-"value": -7572,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 -2,051 口",
-"asof": "2026-12-29"
+"note": "較前日 +7,572 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "外資",
-"long": 15237,
-"short": 817,
-"value": 14420,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 +3,232 口",
-"asof": "2026-12-29"
+"note": "較前日 -14,420 口",
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "投信",
-"long": 0,
-"short": 0,
-"value": 0,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
 "note": "較前日 +0 口",
-"asof": "2026-12-29"
+"asof": "2026-12-30"
 },
 {
 "id": "foi",
 "group": "微台未平倉",
 "item": "自營商",
-"long": 2978,
-"short": 30825,
-"value": -27847,
+"long": 0.0,
+"short": 0.0,
+"value": 0.0,
 "unit": "口",
-"note": "較前日 +2,245 口",
-"asof": "2026-12-29"
+"note": "較前日 +27,847 口",
+"asof": "2026-12-30"
 },
 {
 "id": "retail",
@@ -235,10 +235,10 @@
 "item": "三大法人淨未平倉",
 "long": null,
 "short": null,
-"value": -13427.0,
+"value": 0.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-29"
+"asof": "2026-12-30"
 },
 {
 "id": "retail",
@@ -249,7 +249,7 @@
 "value": 78730.0,
 "unit": "口",
 "note": "",
-"asof": "2026-12-29"
+"asof": "2026-12-30"
 },
 {
 "id": "pc",
@@ -433,7 +433,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.03,
+"value": 33.08,
 "unit": "",
 "note": "",
 "asof": "2026-12-29 美股"
@@ -444,7 +444,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2263.08,
+"value": 2266.3,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-29 美股"
@@ -455,9 +455,9 @@
 "item": "台積電台股收盤",
 "long": null,
 "short": null,
-"value": 2140.0,
+"value": 2175.0,
 "unit": "元",
-"note": "2026-12-29",
+"note": "2026-12-30",
 "asof": "2026-12-29 美股"
 },
 {
@@ -466,7 +466,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 5.75,
+"value": 4.2,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-29 美股"
@@ -521,10 +521,10 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 106.77,
+"value": 106.76,
 "unit": "",
-"note": "-0.04",
-"asof": "2026-12-29 美股"
+"note": "-0.05",
+"asof": "2026-12-30 美股"
 },
 {
 "id": "rates",
@@ -535,7 +535,7 @@
 "value": 4.85,
 "unit": "%",
 "note": "",
-"asof": "2026-12-29 美股"
+"asof": "2026-12-30 美股"
 },
 {
 "id": "rates",
@@ -546,7 +546,7 @@
 "value": 21,
 "unit": "基點",
 "note": "",
-"asof": "2026-12-29 美股"
+"asof": "2026-12-30 美股"
 }
 ],
 "futures": [
@@ -1166,13 +1166,53 @@
 "news": [
 {
 "kind": "news",
-"title": "主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF",
+"title": "【1230台股盤前】權值領軍反彈近千點、矽晶圓與ABF載板強攻！量能未顯著放大仍屬弱勢反彈，投本比鎖定【聖暉*】【家登】【宏碁】｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "偏多",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPeHl4NXRDejVIR2JuOU9BODRhQnBIVG81Sy0wTFB5VGgxbmdtd0xBaEpZbXVuSXpkOUFwZmEzc0tpdTQ3Vk1fQzZ6R0NMVzl5b2IwQ2c3T0RZUnBRXzdTeDQtSlZTQ2lyZWpseWJiZkEtZTBPQVlDbFQ1cldpR05xNm9mU2pFTFNONzI4cEF0SDhmVGpvMS1kX0R3cGpVTTlRa2U2Snk5Qkg4N0daaHBHNmJuV1R0UGJZTmpKNGUxclRVamdaZEZiZUQ1T1hLbEc4blVXMGE4VHl0bzAxS2lPLUpScE1RQV9fRXhpZXM0TU5MdGdSSFNwYjVyYkNRc1BzU0xya2dRcFZESVdEcjk1VE05WGJTc0RlRkpwQng4NDZtS1N1bmlFRkxkdnJBckNfZ3EzX0dvUDc3eHU2TUZsaHJaV0VqTzhWeEU3Z2o3Um1DeGR5NFAyVV9FQjVLRlg0TnRHZExrV3c5UEVmQmg5Z3Zqa0ktU0szXzFSRV9oOGVkay1iM3k2UFV6QjRSNC1TMTBKa3BJeXRLd0hSS0I2RWVDUDEwSDJOcFJtU08wQVlISTdwMTJ2QTNXdlY2dVNqUkE0MEItaXgwS3NuR0VNQlVOYldxaGpIYUZfOXdNeF9DTF9rVTVGZ25Ub0FKOHBqQ2F3S2tudHpLNlZTWk1uc21udmk3Smk5V2NkWk1kWWdSSUpMazg5LXIycE5UbTFJN0owUmlqVkRqWWotM0V0VWxfUUlfTU1xSG9IVkF1OW0tdGc3UmR5enN0MFVERjE0TS1VZXQ3a3BJcUhWOTRydmdNTzlLLXBGUXZZZXBpdkhxWFdGWHNLV1JKMmlOZzB5V0FhYlNCU25VMGJBOEpfZmhQVVdsQ1g3dVplZ3B2cEQ1bjdsSlZSVElIRXlYbnpXcEdtTnkzYw?oc=5",
+"date": "2026-12-30 13:56"
+},
+{
+"kind": "news",
+"title": "台股在跌漲間掙扎中！「瑤池金母」艱困保20元噴7.7萬 00406A小跌炸41萬張",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
-"source": "口袋證券",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ka3VESVpsaE1OZDJuUjl6VkdPY0NwUFpIN0kxeVRQS2YxUW5TSE9KZmd3Qlh4STFJUTB3MHB1LVhreDJfOElyZVpOYWhNak9fckpiNnNZQkJoWHRPejBZN05n?oc=5",
-"date": "2026-12-30 10:12"
+"source": "Yahoo股市",
+"url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNNU9sUVIyOWU1VTc1dkZraXFHeUlkUWl5TTFNZW5EbHdtMjVEczIzcy1nb1dFeDJIakNOYzlvYmV4VkR6QUtwMkJESG1ZV1ZQYkVlcXhuVjZoY1RIYWVTODdYMVZwZ2NBTnBGVXV1ZG9GT0IzaWphNnBVd2QxYjl3WGljRS1JczVaS193TnV3amlDN1lpaXpsQW1lVDFzeVgzVl9RYkdqakR0WUhrZ2pUbmVvSnRWdHhEcnZLN1NkZ0JKQ05zUXpad0QtUDJuQTR0WHRJRExNaE9uM0JDX2xCUEc0M1VmX3pjRjd6MDdjcnpQd3dVTmUxT2Y1VnhfUzk3Q19kYms1bXg0TDNhUzZHUDA1YzYyeTlTZW50UFR3QjR0Q0FZQVFXdTZYdjI5eENIV1AxcEpvQkwxVTZZN1lEWFRNdUFwb1AyT2R6OWhfUVVMdGZYRjFIOGNpeTUxV0Z0WmFMREZ6S0JZcFlqSmZjcjBSTzg0M0FCazNyU2VGYWhOXzZ0ZENzV0hTRERqSm4w?oc=5",
+"date": "2026-12-30 12:31"
+},
+{
+"kind": "news",
+"title": "台股又V轉！台積電、聯發科等權值股點火 指數翻紅漲近百點",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "自由財經",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SkI4LWhuaVRFMzdaNmJiQ2E0SWZnS2R6clowVzJSUngtQU5fYjVVX19sVncwbjMwS3ZzeTdRTW1mc2JSQXlweGs5MG5lZzlVc1U5NjlhazVnVldZcXRr0gFkQVVfeXFMTWg3bnVLNExLRnVxeGhsM2diQVAyLWtFWTBpRUc1R09ya2VfTWkwNUlnYl9WLWxsazNDN1JFQUxQNkcxSm1tcTl6Uk9aTHJvOEMxRllDa1pXWHhkY0FPdFo5MVlScw?oc=5",
+"date": "2026-12-30 11:42"
+},
+{
+"kind": "news",
+"title": "「2027天崩開局是好事」阮慕驊揭2026台股陷阱籲4招布局ETF | 存股族愛ETF | 股市",
+"text": "",
+"impact": "偏空",
+"cat": "台股",
+"source": "udn",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvTEVFblluVXlna21MQjlkWDZLaFhSTzY2SDY3eWpOX1ZFNUJxYUhMczIxMGZtWkpyRHctdjZpVER5dDRSUnZYTXA5elVMSjF2bHFV?oc=5",
+"date": "2026-12-30 11:35"
+},
+{
+"kind": "news",
+"title": "台指期早盤狹幅震盪 拚守39K",
+"text": "",
+"impact": "待觀察",
+"cat": "台指期",
+"source": "工商時報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjT3ZaYUpHNEtnQkdtNVhUN2RBc0VWUEhKSFpmSTNLWkhndERQR29FZnk2VFVKQ3NxQ2hlVUoteVk4WjVqSjhhYi04bzktVG4tT2plV2FCTzJVWUJrT0VB?oc=5",
+"date": "2026-12-30 11:32"
 },
 {
 "kind": "news",
@@ -1181,7 +1221,7 @@
 "impact": "偏空",
 "cat": "國際",
 "source": "台視全球資訊網",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjY3SEhkVEt1OUJDdUc2X2F6aG9qTUNITHhOcmxWSlB2c1R3cldzZkl4cWRzS2VPdGF4SUNtV1dUbm45LWwzNDV2ZEtlaE42NmJoZnhMVkVQOElPUTllbTdoX3ZMOVNLaGZVN3ZiTnBWRzFGRnROQTlfUnRJSzJLTFpjQlNOYmZIRTJodEp0eUp5UQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzJCTFVQcFJKb2VvREJ2bVhHNEN3WDI4dlBUNFA2YUF5b3FSOEFFMHRrM000WlFSblJiZS01M214ekVkVWo5VFFwdXpmUENQRUIyck0ybjNyazU1T0FfNVp2N3dsSTdsbmhLeXZKYnJsNmtXejVJSi1BZUVkNkRzUGFfdVZkcFZQUVlQYVJLenc3dEczbXlpTzgtc2U?oc=5",
 "date": "2026-12-30 10:03"
 },
 {
@@ -1193,26 +1233,6 @@
 "source": "Yahoo新聞",
 "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPeklwX3lwbVFycDBCVUZGRm1VTDQ5dXBVbTg0N1lsREFNNkdNM2tfQlM5UU8wam56MGNFb0lYLURjTHFyV2FZek5EMEdFT09sYk9hbm1jTWloOHkzVGhoQ01NMTFkdGgwRmx1MUFCVk1YZ3JFMFAtNUg5amc3U2N6SERWRW5rb01mS1hGUkRfc2UzYmVrck1XREVUOUJWNXdpMXpoVjRSSVpQSUFISk84OC13OWEzenFDZ29Wak5pblAxalRxdzhFYnNlRVpfX042Z21Mb05lV2V2ZW4tckViWVRKRV83NTNyOHIyU2FwMk1XbzI5TmRQUEJZdERlaTVibmJNSjNNbktBU1lDRjJxYmlsS0pqTjBSSE9HOG1Wb0xKTU9xVVJCd094NjNoTEVyLU1ORHpGT0xRNXJrZUtOOC1UWlpoTkRMbndMTkxFTy1qdnE0RzNJSjJYVEh3VkRrUTRUdHppby1VNlRSMzhtUFYwbGdRb1FCY244ZXpyS2lYdw?oc=5",
 "date": "2026-12-30 08:31"
-},
-{
-"kind": "news",
-"title": "【1230台股盤前】權值領軍反彈近千點、矽晶圓與ABF載板強攻！量能未顯著放大仍屬弱勢反彈，投本比鎖定【聖暉*】【家登】【宏碁】｜豐雲學堂2026 年 12 月",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPeHl4NXRDejVIR2JuOU9BODRhQnBIVG81Sy0wTFB5VGgxbmdtd0xBaEpZbXVuSXpkOUFwZmEzc0tpdTQ3Vk1fQzZ6R0NMVzl5b2IwQ2c3T0RZUnBRXzdTeDQtSlZTQ2lyZWpseWJiZkEtZTBPQVlDbFQ1cldpR05xNm9mU2pFTFNONzI4cEF0SDhmVGpvMS1kX0R3cGpVTTlRa2U2Snk5Qkg4N0daaHBHNmJuV1R0UGJZTmpKNGUxclRVamdaZEZiZUQ1T1hLbEc4blVXMGE4VHl0bzAxS2lPLUpScE1RQV9fRXhpZXM0TU5MdGdSSFNwYjVyYkNRc1BzU0xya2dRcFZESVdEcjk1VE05WGJTc0RlRkpwQng4NDZtS1N1bmlFRkxkdnJBckNfZ3EzX0dvUDc3eHU2TUZsaHJaV0VqTzhWeEU3Z2o3Um1DeGR5NFAyVV9FQjVLRlg0TnRHZExrV3c5UEVmQmg5Z3Zqa0ktU0szXzFSRV9oOGVkay1iM3k2UFV6QjRSNC1TMTBKa3BJeXRLd0hSS0I2RWVDUDEwSDJOcFJtU08wQVlISTdwMTJ2QTNXdlY2dVNqUkE0MEItaXgwS3NuR0VNQlVOYldxaGpIYUZfOXdNeF9DTF9rVTVGZ25Ub0FKOHBqQ2F3S2tudHpLNlZTWk1uc21udmk3Smk5V2NkWk1kWWdSSUpMazg5LXIycE5UbTFJN0owUmlqVkRqWWotM0V0VWxfUUlfTU1xSG9IVkF1OW0tdGc3UmR5enN0MFVERjE0TS1VZXQ3a3BJcUhWOTRydmdNTzlLLXBGUXZZZXBpdkhxWFdGWHNLV1JKMmlOZzB5V0FhYlNCU25VMGJBOEpfZmhQVVdsQ1g3dVplZ3B2cEQ1bjdsSlZSVElIRXlYbnpXcEdtTnkzYw?oc=5",
-"date": "2026-12-30 08:01"
-},
-{
-"kind": "news",
-"title": "台指期夜盤跌370點、費半下跌1.94%，全新(2455)漲停-CMoney研究員發文",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "CMoney投資網誌",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQUpMbGdQOGRBTkRUSXBqMEZVeU1qSzZUMEQyTmk2S2VmblhfcWNhNGRrQlFkMWhKcldrcDFzVkllUGxFTXBlcGdRWldBNmY1UmZ2SHRySjVpUVpyRFJsVmE4NDFSVDdrdWZSNnpuX1pVakVvWjIwR0FROHpwN1ZTc0EtS0lTTE1oVXc?oc=5",
-"date": "2026-12-30 07:15"
 },
 {
 "kind": "news",
@@ -1229,7 +1249,7 @@
 "title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫",
 "text": "",
 "impact": "偏空",
-"cat": "台股",
+"cat": "台指期",
 "source": "Yahoo股市",
 "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVVBGdmlMbzBYN29ENXpsY0FsYW1BYk1IM0hrbDJXRG1fdTZJY3hpbkhDTHNndzhSNXlWeG1iZklpcjdSUHJKVktaRUpDQ051cUduUHAwbElvWUlMMnVaRV96S3RBSkVWWXU3Z210TjYxOC13MEdVa0pURU1iSDNBcmV1TTlJOXZsZmc5ZzF0Q21ndE5MQWdEZWpoTmJ1amdoNGpkSGV6SlNUcFFlYmRGamxOZ2VPZDJoZ1hFZ3Y4aHRWOGNLdi13dWl2bi1fdHJVdE1GY0FZbEFOdnJpLWZWdEdjVWxWTE9BV3M1NmxNbWhJNnI1cHR2bHV1b2dEbGVoWlMyV05ILTh5R0JsTHhtY18temFmNFJFQnEyem80Ulp1cXJJRG1DcFlydDNlR283aUhPYkZHaDJ2YkEtaDBtTllzR3RTWGpvcklmZ0lxdHlwWU9iSmVuN3M4RW9ET01BQWhtNTl3?oc=5",
 "date": "2026-12-30 06:40"
@@ -1253,26 +1273,6 @@
 "source": "經濟日報",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSWl5a1k5cVRCTmtnVFYwYVQxNHRpTXl5QS1yMEJMcEZHQkFrbnRLbFZLbEpsellDcEFIUW5DdFBrVVg0U0RnT3pIZlFyNjZxSEpMejl5WnRQVTjSAWBBVV95cUxOUkQwR0lMYjR3Ny1hdjROVHNRTHlQUkpXUUFpM0ZidnA2NEpuZTZkdEZYTml0LW1SbE9YYWlNY2h2TXdPcDhBM3VCZzRUdzRSbEktY3dnSlBZYm9CUGFLTnU?oc=5",
 "date": "2026-12-30 05:14"
-},
-{
-"kind": "news",
-"title": "台股週跌397點！資金轉向藏玄機 這族群逆勢飆近10％",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "三立新聞",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6T3cwclZRQndUQ1V5R0kwZW5LUElkOWlhM21MWEQ1NlRnUGpXaVdkUmc4SWdxbXZKMVdqUzdVcGp3MjFhUmVVLWFQRQ?oc=5",
-"date": "2026-12-30 04:38"
-},
-{
-"kind": "news",
-"title": "台指期強彈 收復39K",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "工商時報",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XdmoydEphdjJKNUhYVzRsMWVudWxBaHNEWHV6VzNuZzhYWXpuc21Jd29pcnNNUmVWakhlQnpkWDUwWGZCVjBpcTB4SlU2SFIyOEgybXFOZlZvakZ6V0c4?oc=5",
-"date": "2026-12-30 03:00"
 },
 {
 "kind": "news",
