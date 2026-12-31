@@ -1,15 +1,23 @@
 {
-"updated": "2026-12-31 14:07",
-"failed": [],
+"updated": "2027-01-01 00:48",
+"failed": [
+"美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)"
+],
 "log": [
-"14:07:43 加權指數：到 2026-12-30，102 天",
-"14:07:43 期貨行情 TMF：日盤 2026/12/30，6 個月份",
-"14:07:44 三大法人期貨：2026-12-31（期交所）",
-"14:07:44 P/C 比：2026-12-30",
-"14:07:46 選擇權最大未平倉：2026/12/30 202701",
-"14:07:47 前十大交易人：2026-12-30",
-"14:07:47 外資現貨：2026-12-30",
-"14:07:48 融資餘額：2026-12-30",
-"14:07:49 新聞：12 則"
+"00:48:02 加權指數：到 2026-12-31，82 天",
+"00:48:03 期貨行情 TMF：日盤 2026/12/31，6 個月份",
+"00:48:03 /cht/3/futContractsDateDown 2027-01-01~2027-01-01 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:48:04 /cht/3/futContractsDateDown 2027-01-01~2027-01-01 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:48:04 /cht/3/futContractsDateDown 2027-01-01~2027-01-01 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:48:04 三大法人期貨：2026-12-31（期交所）",
+"00:48:04 P/C 比：2026-12-31",
+"00:48:07 選擇權最大未平倉：2026/12/31 202701",
+"00:48:09 /cht/3/largeTraderFutDown 2027-01-01~2027-01-01 不是 CSV：'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\\n\\n<head><meta http-equiv=\"X-UA'",
+"00:48:09 前十大交易人：2026-12-31",
+"00:48:09 外資現貨：2026-12-31",
+"00:48:09 融資餘額：2026-12-31",
+"00:48:10 財政部 2 年債失敗（404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv），改用 FRED",
+"00:49:40 [失敗] 美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)",
+"00:49:41 新聞：12 則"
 ]
 }
