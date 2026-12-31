@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01 00:48",
+"updated": "2027-01-01 01:58",
 "rows": [
 {
 "id": "fspot",
@@ -381,9 +381,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 338.47,
+"value": 337.59,
 "unit": "美元",
-"note": "-0.85%",
+"note": "-1.11%",
 "asof": "2026-12-31 美股"
 },
 {
@@ -403,7 +403,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2242.3,
+"value": 2236.35,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-31 美股"
@@ -425,7 +425,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 4.29,
+"value": 4.02,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-31 美股"
@@ -436,9 +436,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -1.76,
+"value": -2.09,
 "unit": "%",
-"note": "收 9,324.06",
+"note": "收 9,292.61",
 "asof": "2026-12-31 美股"
 },
 {
@@ -447,9 +447,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -1.43,
+"value": -1.63,
 "unit": "%",
-"note": "收 24,377.27",
+"note": "收 24,327.08",
 "asof": "2026-12-31 美股"
 },
 {
@@ -458,9 +458,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -1.13,
+"value": -1.64,
 "unit": "%",
-"note": "收 135.13",
+"note": "收 134.43",
 "asof": "2026-12-31 美股"
 },
 {
@@ -480,9 +480,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 107.33,
+"value": 107.41,
 "unit": "",
-"note": "+0.33",
+"note": "+0.41",
 "asof": "2026-12-31 美股"
 }
 ]
