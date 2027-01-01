@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02 00:56",
+"updated": "2027-01-02 02:19",
 "rows": [
 {
 "kind": "lead",
@@ -24,16 +24,6 @@
 "kind": "watch",
 "title": "美國 12 月非農就業",
 "text": "2027-01-08（預估）"
-},
-{
-"kind": "news",
-"title": "【台股12/31日盤前分析】",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "理財周刊",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJeW4zOVJaS3p1eW1ETDZVZVZlejZtdkMzc0NUR1ZkWU1ya0pISm02YWlEaGRZZW9sR1JBWm10OUF1QjhSdzB0RS1FN2FOSXlLa2tIWVdHelZORy1ZQjk4dTBJVllKVXVwV0tseTBTVQ?oc=5",
-"date": "2027-01-01 18:13"
 },
 {
 "kind": "news",
@@ -114,6 +104,16 @@
 "source": "vocus.cc",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XbHAxQnF3d25VMEJRZ2VXUDExb2QxTTRCNlBoQlEzeGQxNVNDMzVXalo2TDB6UTFudkZGUGxfRWFRUVRmWjktcHNkRWZpMWFSLUFKMzdwcFNZQi1QMGfSAWNBVV95cUxPaW1zNUZVN183NzhHX3ZzYk5LNmF0bGwtM3A0TE9QR1pZaXN1S1ZROG0wcUlTQy1yUWVodWtqRm5zWFJsQ3JXZXQxNF9TSzRwYUcxT2RpQlJBV3JoMjZXNndyT2s?oc=5",
 "date": "2027-01-01 14:35"
+},
+{
+"kind": "news",
+"title": "主動施羅德AI台股 - 基本 - ETF",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "MoneyDJ理財網",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
+"date": "2027-01-01 14:28"
 },
 {
 "kind": "news",
