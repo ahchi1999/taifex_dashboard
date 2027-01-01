@@ -1,28 +1,6 @@
 {
-"updated": "2027-01-01 03:59",
+"updated": "2027-01-01 11:11",
 "rows": [
-{
-"id": "fspot",
-"group": "大盤",
-"item": "加權指數收盤",
-"long": null,
-"short": null,
-"value": 38835.27,
-"unit": "",
-"note": "-240.64 點",
-"asof": "2026-12-31"
-},
-{
-"id": "fspot",
-"group": "大盤",
-"item": "成交金額",
-"long": null,
-"short": null,
-"value": 5501,
-"unit": "億",
-"note": "",
-"asof": "2026-12-31"
-},
 {
 "id": "basis",
 "group": "2026-12-31 日盤收盤減加權指數",
@@ -87,127 +65,6 @@
 "value": 946.7,
 "unit": "點",
 "note": "期貨 39,782",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "大台未平倉",
-"item": "外資",
-"long": 5063.0,
-"short": 107973.0,
-"value": -102910.0,
-"unit": "口",
-"note": "較前日 +1,642 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "大台未平倉",
-"item": "投信",
-"long": 103910.0,
-"short": 3593.0,
-"value": 100317.0,
-"unit": "口",
-"note": "較前日 -354 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "大台未平倉",
-"item": "自營商",
-"long": 1495.0,
-"short": 5069.0,
-"value": -3574.0,
-"unit": "口",
-"note": "較前日 -158 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "小台未平倉",
-"item": "外資",
-"long": 4589.0,
-"short": 4667.0,
-"value": -78.0,
-"unit": "口",
-"note": "較前日 +514 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "小台未平倉",
-"item": "投信",
-"long": 106.0,
-"short": 136.0,
-"value": -30.0,
-"unit": "口",
-"note": "較前日 -1 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "小台未平倉",
-"item": "自營商",
-"long": 984.0,
-"short": 8493.0,
-"value": -7509.0,
-"unit": "口",
-"note": "較前日 +493 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "微台未平倉",
-"item": "外資",
-"long": 7166.0,
-"short": 159.0,
-"value": 7007.0,
-"unit": "口",
-"note": "較前日 -3,105 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "微台未平倉",
-"item": "投信",
-"long": 0.0,
-"short": 0.0,
-"value": 0.0,
-"unit": "口",
-"note": "較前日 +0 口",
-"asof": "2026-12-31"
-},
-{
-"id": "foi",
-"group": "微台未平倉",
-"item": "自營商",
-"long": 2010.0,
-"short": 26773.0,
-"value": -24763.0,
-"unit": "口",
-"note": "較前日 +2,960 口",
-"asof": "2026-12-31"
-},
-{
-"id": "retail",
-"group": "微台",
-"item": "三大法人淨未平倉",
-"long": null,
-"short": null,
-"value": -17756.0,
-"unit": "口",
-"note": "",
-"asof": "2026-12-31"
-},
-{
-"id": "retail",
-"group": "微台",
-"item": "全市場未平倉",
-"long": null,
-"short": null,
-"value": 71862.0,
-"unit": "口",
-"note": "",
 "asof": "2026-12-31"
 },
 {
@@ -311,6 +168,149 @@
 },
 {
 "id": "fspot",
+"group": "大盤",
+"item": "加權指數收盤",
+"long": null,
+"short": null,
+"value": 38835.27,
+"unit": "",
+"note": "-240.64 點",
+"asof": "2026-12-31"
+},
+{
+"id": "fspot",
+"group": "大盤",
+"item": "成交金額",
+"long": null,
+"short": null,
+"value": 5501,
+"unit": "億",
+"note": "",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "大台未平倉",
+"item": "外資",
+"long": 5063,
+"short": 107973,
+"value": -102910,
+"unit": "口",
+"note": "較前日 +1,642 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "大台未平倉",
+"item": "投信",
+"long": 103910,
+"short": 3593,
+"value": 100317,
+"unit": "口",
+"note": "較前日 -354 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "大台未平倉",
+"item": "自營商",
+"long": 1495,
+"short": 5069,
+"value": -3574,
+"unit": "口",
+"note": "較前日 -158 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "小台未平倉",
+"item": "外資",
+"long": 4589,
+"short": 4667,
+"value": -78,
+"unit": "口",
+"note": "較前日 +514 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "小台未平倉",
+"item": "投信",
+"long": 106,
+"short": 136,
+"value": -30,
+"unit": "口",
+"note": "較前日 -1 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "小台未平倉",
+"item": "自營商",
+"long": 984,
+"short": 8493,
+"value": -7509,
+"unit": "口",
+"note": "較前日 +493 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "微台未平倉",
+"item": "外資",
+"long": 7166,
+"short": 159,
+"value": 7007,
+"unit": "口",
+"note": "較前日 -3,105 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "微台未平倉",
+"item": "投信",
+"long": 0,
+"short": 0,
+"value": 0,
+"unit": "口",
+"note": "較前日 +0 口",
+"asof": "2026-12-31"
+},
+{
+"id": "foi",
+"group": "微台未平倉",
+"item": "自營商",
+"long": 2010,
+"short": 26773,
+"value": -24763,
+"unit": "口",
+"note": "較前日 +2,960 口",
+"asof": "2026-12-31"
+},
+{
+"id": "retail",
+"group": "微台",
+"item": "三大法人淨未平倉",
+"long": null,
+"short": null,
+"value": -17756.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-31"
+},
+{
+"id": "retail",
+"group": "微台",
+"item": "全市場未平倉",
+"long": null,
+"short": null,
+"value": 71862.0,
+"unit": "口",
+"note": "",
+"asof": "2026-12-31"
+},
+{
+"id": "fspot",
 "group": "三大法人現貨買賣超",
 "item": "自營商(自行買賣)",
 "long": null,
@@ -381,9 +381,9 @@
 "item": "ADR 收盤",
 "long": null,
 "short": null,
-"value": 338.24,
+"value": 339.09,
 "unit": "美元",
-"note": "-0.92%",
+"note": "-0.67%",
 "asof": "2026-12-31 美股"
 },
 {
@@ -392,7 +392,7 @@
 "item": "新台幣匯率",
 "long": null,
 "short": null,
-"value": 33.11,
+"value": 33.07,
 "unit": "",
 "note": "",
 "asof": "2026-12-31 美股"
@@ -403,7 +403,7 @@
 "item": "換算每股台幣",
 "long": null,
 "short": null,
-"value": 2239.96,
+"value": 2242.52,
 "unit": "元",
 "note": "ADR × 匯率 ÷ 5",
 "asof": "2026-12-31 美股"
@@ -425,7 +425,7 @@
 "item": "溢價",
 "long": null,
 "short": null,
-"value": 4.18,
+"value": 4.3,
 "unit": "%",
 "note": "換算價 ÷ 台股收盤 − 1",
 "asof": "2026-12-31 美股"
@@ -436,9 +436,9 @@
 "item": "費城半導體",
 "long": null,
 "short": null,
-"value": -2.02,
+"value": -1.6,
 "unit": "%",
-"note": "收 9,299.32",
+"note": "收 9,339.92",
 "asof": "2026-12-31 美股"
 },
 {
@@ -447,9 +447,9 @@
 "item": "那斯達克",
 "long": null,
 "short": null,
-"value": -1.21,
+"value": -0.96,
 "unit": "%",
-"note": "收 24,429.81",
+"note": "收 24,493.17",
 "asof": "2026-12-31 美股"
 },
 {
@@ -458,9 +458,9 @@
 "item": "輝達",
 "long": null,
 "short": null,
-"value": -1.57,
+"value": -1.33,
 "unit": "%",
-"note": "收 134.53",
+"note": "收 134.85",
 "asof": "2026-12-31 美股"
 },
 {
@@ -480,9 +480,9 @@
 "item": "美元指數",
 "long": null,
 "short": null,
-"value": 107.44,
+"value": 107.45,
 "unit": "",
-"note": "+0.44",
+"note": "+0.45",
 "asof": "2026-12-31 美股"
 }
 ]
