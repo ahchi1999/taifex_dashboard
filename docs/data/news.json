@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02 02:19",
+"updated": "2027-01-02 04:02",
 "rows": [
 {
 "kind": "lead",
@@ -27,22 +27,22 @@
 },
 {
 "kind": "news",
+"title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "udn",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Rnl6Snc1VkZLaGh6YmdvTnpuWHRMazJCdUZYSk9TdWF6d09Jazhva20wUUtvNUF0N19WOWNjUjgzbXFBX213bGw0bWZ4cDA40gFWQVVfeXFMTlhTQ3JLQklvV1lWTjJJamRVX1hGQUthX0hvX0o1anltZFN0Zmc1MVp2Y2tLMDVSSjNCSEc1aVhqUnNuN1NjLWhUa19SdW83aTZwOTlFSnc?oc=5",
+"date": "2027-01-02 03:29"
+},
+{
+"kind": "news",
 "title": "台股資安族群為何逆勢漲停？Google Gemini 4 遭竊、MyData 外洩雙事件，中華資安等 14 檔亮燈一次看｜股市話題",
 "text": "",
 "impact": "待觀察",
 "cat": "台股",
 "source": "永豐金證券",
 "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQSXlkbTJLSzhYTkctOHdER0k4R3RNUHNLNVhaeUl3ZVhJeG83Q1VUT2VTQko5bmlwMWdMSG9KWmhnQV9sSXN4NlVQZS1RTzVuTzM3QzZuZndiWlNJYTBrMUZrbGJtNk42eXRKN0NyUUlscVBWS1NBVW1XajRNd2JWVzFNUldSal9HdVRlek1wRjJvS1kwY2FHVDQyZXZFSkpEakk5TmpZUm81YVJLLUx0WTNiVmpLa01aMWlha0dRaE1rQUNvM3VNY214bzROS1RlYkN4WGRycE50NHRwcFhtamFYVGlOZmx3V1VGeGZVeXdYcjlsRkNMbERXdXh1cXhCc2laYWxjVE5HMGF5ZVJFVzdid3hlUTNpNXdfRzFwMDB1aHJfREdYd1UzbVNfb0k3UlZLZDAtekJxcU9TOFV6eHBBTnUzT1Q0Y19icC1LdVdnZXFVNWZaMS1RdUJvV0RoYnV0RDlWRDJmMDNBOTlQTWlFRlBPSlgwMzJBVjkxMGhCX21FR0p2VHk5Q2VET2s0Mzh4RTY2VE1PMGp4MEFEMk96Tm9tRGNMZ2FCN2ZMQ2N1Q2JTaV9XbWl6TDRrWElZalB5dVJiazBtWHYtU1JnWG1IRU5vd1NRUElZOFk0bTFoc3piaU9mUVJMcFBfYTQ5bFRvWlZwNnIzNUd5dGtGdDE3ZXBJMXp4R2x1T2Z1c1N6Z01JWkFJeTl4YS1ub3h5SjMzMElJSnBZZVdkM0pXd3ItQTM1cm5QSlV1SWV3?oc=5",
-"date": "2027-01-01 17:46"
-},
-{
-"kind": "news",
-"title": "台股2027開盤前就受驚！台指期夜盤一度重挫810點，網友喊：「天崩開局！」",
-"text": "",
-"impact": "偏空",
-"cat": "台指期",
-"source": "JUKSY 街星",
-"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NZ3ZBLXRBLUZHS0dfSGFVRUhJUE1pRXZ1YWtPdkl3am1MVHBPZGFpTFd0eWlaWW9td3N1TnJCVVpuUEtlRmJMcmNjaWc?oc=5",
 "date": "2027-01-01 17:46"
 },
 {
@@ -107,16 +107,6 @@
 },
 {
 "kind": "news",
-"title": "主動施羅德AI台股 - 基本 - ETF",
-"text": "",
-"impact": "待觀察",
-"cat": "台股",
-"source": "MoneyDJ理財網",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
-"date": "2027-01-01 14:28"
-},
-{
-"kind": "news",
 "title": "台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極",
 "text": "",
 "impact": "待觀察",
@@ -134,6 +124,16 @@
 "source": "風傳媒",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MUndGQm1kem4wOUEtOU5uWDJyNVNtRk5jUXJoamV2c3RKX0FtNkZlWDVOTk5mamNraTJ1MV9NX2ZaVGRtNkg5UHNlSllSQQ?oc=5",
 "date": "2027-01-01 09:34"
+},
+{
+"kind": "news",
+"title": "美股封關日連4黑、台指期夜盤崩509點 台積電期貨失守2140關",
+"text": "",
+"impact": "偏空",
+"cat": "台指期",
+"source": "BigGo 財經",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TMjJiZ1FOU3BudVlYRXRZYnRJbXJkSWJpOUZndWJlSzBIVnktNGxCdTJNeFBEcDM0dDdLNGR2MHJmQ1hYZGd4enhTNDRIRDUtUGxxM1Zxb3Z5d2JzaTNQaTRiaks0bElWSlNpTHYybkItMlIyLWtkNXhn?oc=5",
+"date": "2027-01-01 07:55"
 },
 {
 "kind": "news",
