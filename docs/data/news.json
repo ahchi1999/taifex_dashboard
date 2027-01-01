@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01 11:11",
+"updated": "2027-01-01 14:42",
 "rows": [
 {
 "kind": "lead",
@@ -27,6 +27,36 @@
 },
 {
 "kind": "news",
+"title": "台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極",
+"text": "",
+"impact": "待觀察",
+"cat": "台股",
+"source": "自由財經",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42YnpzQWZpQ2VWLW9TU2dXQU9QT1E2NkQ4a2l0TEV0UVBsTkZGNDQyc3VZcGwwRnR5OUh4OEdwWWZ5N3p6TFh4U2RSVE9sZGh4QXpSd3c5TzY5RXVjb3JB0gFkQVVfeXFMUGMxeFpJYXVBN2hVcXVGWWJSNldkREpPaXVhWmJ1UGhjelh5dzRfeWlFVC1FZlE4Q0lTeUplZm1fZjQ3aHExMm1fOVktZ0k2WEZGZGJrMWpLSGlWTW03cE1wMG8tNQ?oc=5",
+"date": "2027-01-01 12:50"
+},
+{
+"kind": "news",
+"title": "國泰費城半導體(00830) 成分股、配息、折溢價｜台股 ETF",
+"text": "",
+"impact": "待觀察",
+"cat": "國際",
+"source": "口袋證券",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heUt6MzZIMDVpNXN2QTNYN1VKdFZ1UTdsWW9xdW5iSzRKNVI0RE9SazNIS1ZZVVRZWmVSWGxMenJiSmwzTnRnZ29QX2xHSFhja3l3UHNVZC1iUFlXSk9ZNw?oc=5",
+"date": "2027-01-01 11:32"
+},
+{
+"kind": "news",
+"title": "工程師看夜盤｜跨年夜台指期重挫 509 點，美股到底出了什麼事？",
+"text": "",
+"impact": "偏空",
+"cat": "台指期",
+"source": "vocus.cc",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WYVZoVDNJRXRNOEk4RENmVVhmczRlbjU0TjhqTlZPYnZtN2V3NzJEUl9mWHZqQS1ta3I1NG4yVUh0MnVjVU9vWDZOZ2xkRUVCWmZKSlVrb0lfQkw5ZWfSAWNBVV95cUxPMmtKTkxlMXllamxaY21YQV9icHdSYWR0eElMV1M1ZVZxeUdpWEdrYVY2WC1UNUE1RWpzbnotNDBSQ1NTY2xRTDFSdXNCMlNleDVzb0Zpa1NvTUd4SVgwYmN5bW8?oc=5",
+"date": "2027-01-01 11:03"
+},
+{
+"kind": "news",
 "title": "【即時新聞】美伊衝突台指期重摔509點！這「4檔晶圓代工概念股」大戶逢低搶進？",
 "text": "",
 "impact": "待觀察",
@@ -37,13 +67,23 @@
 },
 {
 "kind": "news",
-"title": "美股",
+"title": "標普500全年只漲6.14%連4月收黑，費半全年漲31.9%還敢追？",
 "text": "",
-"impact": "待觀察",
+"impact": "偏空",
 "cat": "國際",
 "source": "vocus.cc",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aaXFySEJRdnR4Z0lOYU1XNDBiVlRVM2xKWmNXYm04N3F2R0ozczNrRzhHc0tseFNQY1VnOVRuQnJaM2xqZVVTMDYzSUdIY1k1SXZLb2xKeHc4MUx6NlHSAWNBVV95cUxOUFY5NWREdzMxSkhnS0I2cWhlM2ZnNUw3OUtfa19CLUltNUFJVzJzWHBHLUkzLUVxREZJS2ZMUUJLQXFHaGFuOVkzeDJWRXM3NFFsMXliZzRDZDRPczBraVA3cTg?oc=5",
-"date": "2027-01-01 10:16"
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VTm5aUW1HZGlsTC03ejJULTVFdENfZDdIaHZqNHRzLWRteDNfWDE1RU41MlVpSUZXX19UdUxDNVctLW5nNVh4WFlFVDRtRlhiNWNJSlpWcmxaV1NSbGfSAWNBVV95cUxQY2F4eWJZZ1JMU2gyTTZ3U09kbW1PcXJCTDdCbU81WlEwZEI0MTB2dFYyX1JLdVFRd2JWeTZYWG90ZFh3dDNLc0ZlT29uLTlMVDVMWUhWbEtGU21aZUxLYXB5OHM?oc=5",
+"date": "2027-01-01 10:07"
+},
+{
+"kind": "news",
+"title": "【1230台股盤前】權值領軍反彈近千點、矽晶圓與ABF載板強攻！量能未顯著放大仍屬弱勢反彈，投本比鎖定【聖暉*】【家登】【宏碁】｜豐雲學堂2026 年 12 月",
+"text": "",
+"impact": "偏多",
+"cat": "台股",
+"source": "永豐金證券",
+"url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPeHl4NXRDejVIR2JuOU9BODRhQnBIVG81Sy0wTFB5VGgxbmdtd0xBaEpZbXVuSXpkOUFwZmEzc0tpdTQ3Vk1fQzZ6R0NMVzl5b2IwQ2c3T0RZUnBRXzdTeDQtSlZTQ2lyZWpseWJiZkEtZTBPQVlDbFQ1cldpR05xNm9mU2pFTFNONzI4cEF0SDhmVGpvMS1kX0R3cGpVTTlRa2U2Snk5Qkg4N0daaHBHNmJuV1R0UGJZTmpKNGUxclRVamdaZEZiZUQ1T1hLbEc4blVXMGE4VHl0bzAxS2lPLUpScE1RQV9fRXhpZXM0TU5MdGdSSFNwYjVyYkNRc1BzU0xya2dRcFZESVdEcjk1VE05WGJTc0RlRkpwQng4NDZtS1N1bmlFRkxkdnJBckNfZ3EzX0dvUDc3eHU2TUZsaHJaV0VqTzhWeEU3Z2o3Um1DeGR5NFAyVV9FQjVLRlg0TnRHZExrV3c5UEVmQmg5Z3Zqa0ktU0szXzFSRV9oOGVkay1iM3k2UFV6QjRSNC1TMTBKa3BJeXRLd0hSS0I2RWVDUDEwSDJOcFJtU08wQVlISTdwMTJ2QTNXdlY2dVNqUkE0MEItaXgwS3NuR0VNQlVOYldxaGpIYUZfOXdNeF9DTF9rVTVGZ25Ub0FKOHBqQ2F3S2tudHpLNlZTWk1uc21udmk3Smk5V2NkWk1kWWdSSUpMazg5LXIycE5UbTFJN0owUmlqVkRqWWotM0V0VWxfUUlfTU1xSG9IVkF1OW0tdGc3UmR5enN0MFVERjE0TS1VZXQ3a3BJcUhWOTRydmdNTzlLLXBGUXZZZXBpdkhxWFdGWHNLV1JKMmlOZzB5V0FhYlNCU25VMGJBOEpfZmhQVVdsQ1g3dVplZ3B2cEQ1bjdsSlZSVElIRXlYbnpXcEdtTnkzYw?oc=5",
+"date": "2027-01-01 09:46"
 },
 {
 "kind": "news",
@@ -84,46 +124,6 @@
 "source": "BigGo 財經",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TMjJiZ1FOU3BudVlYRXRZYnRJbXJkSWJpOUZndWJlSzBIVnktNGxCdTJNeFBEcDM0dDdLNGR2MHJmQ1hYZGd4enhTNDRIRDUtUGxxM1Zxb3Z5d2JzaTNQaTRiaks0bElWSlNpTHYybkItMlIyLWtkNXhn?oc=5",
 "date": "2027-01-01 07:55"
-},
-{
-"kind": "news",
-"title": "美股封關日全倒！三大指數連4跌、全年漲幅創4年最小 費半逆勢大漲31.9%",
-"text": "",
-"impact": "偏多",
-"cat": "國際",
-"source": "FTNN 新聞網",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UbTJIUmlIQzZyUG80Wnl4blB5Q055c1pnWnlfeURrSGhxLXUxQ0tFZ3pBdUE3eDlxbzZ0eTZURGF3VHhZamZoaWVwTQ?oc=5",
-"date": "2027-01-01 07:10"
-},
-{
-"kind": "news",
-"title": "台股封關 全年漲9871點創新高",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "自由財經",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjS3BUR1hvYWpwU3hHR1RxZk0zUERzZjl1YlJjaW1vV2lsSncwV2tYYVlyOHNqcWpJTVhtLUZwTERabU9xMEM4ejVxZTBBdEVPOHphU19n0gFbQVVfeXFMTkt4OEZMaE45X1M1MURJVWdRWmVEdDZPSDY5bU5KeVV2Wk1WNUh3SDdCQlRoUlhWNVJsMkxFSVY1Tzh6ek5hUFpNTmZBdFdVeS1sYUxjVlc3VjUxMA?oc=5",
-"date": "2027-01-01 05:30"
-},
-{
-"kind": "news",
-"title": "12月31日期交所夜盤行情",
-"text": "",
-"impact": "待觀察",
-"cat": "台指期",
-"source": "經濟日報",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtRWFFNHZDS0E1ZWNQdnQzdU5lSGVmSWlaRk1LZWZVaWtSRUFsZm1YcHN4ejJoUXp3ZnRfSGFpMGx0aXZFclhQWnViVHBfRXZyY25IdGs0cGpSV2vSAWBBVV95cUxQY1J0LWpmSFF4TFNDRzFzcXRkQUtzVFd3TGhLMncwbXpzVEZCVEVremR5Q0Uxekp3VDNMX0tCNno1NkdtSnRyTjFxNXAybk1GcDBwemhqTTJwN2NHa0pwYW4?oc=5",
-"date": "2027-01-01 05:10"
-},
-{
-"kind": "news",
-"title": "【1231台股盤後】加權守穩月線上震盪、櫃買創高表態！強勢動能鎖定【中華資安】【大世科】【瑞祺電通】",
-"text": "",
-"impact": "偏多",
-"cat": "台股",
-"source": "永豐金證券",
-"url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNVUJlTW5yQV9CWEw2dFdzY2dCemticE1saHZZMWRFZklpbVRCSlZObXpWNHYzdTFhWlNVV1BoVDZCMGE4b3BEOENWTEFfeXhCcEFMSzdpcTlLSDB3YVRlV1ZmZmVteklrdjdvODdRREplY3FjWmM5MG5jXzJVTkg1WWR5QS11d2dzeXVoSUZHaXV3WkZZdHlkWmJXeVZqYW14cmF6bVBCWDg1TlRMbjhzMlVGVGJhNjdWTzZieW1wUFhrb3pyaWFxNlYteHpPcWRCTy1WRS15SE54RG5PbTAzVzJjdFFpSTEwTVFFRGpudm5uWjdnUHp3RFhQUldaakdrNmFqUW9ZRWlxUlcxUGU1bjdfamszSXRpUUlGVmZFX3lGM3NkTDhEdlZaOG9wVEFScDVpUzk0NERvVFBkUWJ0R3ppdy1wcEM4QVdQZHBDVDJsNzFhbVNCSC1aNDBoNjA1MzB5eHBzRXR4Z3Y3YnJvMDhxZFh2M2F6MFM3bGhadmdDWVJyMkIwTTBCUEl6V1NvUEdRSkxCWEQ1YzZ3N24yeHQ3bldkeV9IdGdyd1JSQzBOU0dzc3FEbnhrVEpvY29BNXZjTWRLMGpYek9pdzdsMFVfUnJZd3BvMTdEOVloeXlXRjdhZDhuZUhpUjRFLTAzcEdjV2NZTTJ2SFhrR050dmg5a0QwbW00YWc1UnpJOUpWSWJmdkkyVzgzVWg1NUJMTVVxMUg3TkNwUHJqLThFazJsZ2FselRtcENQbUtDMFVCQzdk?oc=5",
-"date": "2027-01-01 05:03"
 },
 {
 "kind": "news",
