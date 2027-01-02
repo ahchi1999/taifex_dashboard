@@ -1,24 +1,25 @@
 {
-"updated": "2027-01-02 04:02",
+"updated": "2027-01-02 10:54",
 "failed": [
 "期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
 "P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
 "選擇權最大未平倉：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/optDataDown",
 "前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown",
-"美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)"
+"美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)",
+"新聞：HTTPError 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
 ],
 "log": [
-"04:02:54 加權指數：到 2026-12-31，82 天",
-"04:02:54 [失敗] 期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
-"04:02:54 期交所三大法人失敗（403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown），改用 FinMind",
-"04:02:55 三大法人期貨：2026-12-31（FinMind）",
-"04:02:55 [失敗] P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
-"04:02:55 [失敗] 選擇權最大未平倉：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/optDataDown",
-"04:02:55 [失敗] 前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown",
-"04:02:55 外資現貨：2026-12-31",
-"04:02:56 融資餘額：2026-12-31",
-"04:02:57 財政部 2 年債失敗（404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv），改用 FRED",
-"04:04:27 [失敗] 美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)",
-"04:04:28 新聞：12 則"
+"10:54:27 加權指數：到 2026-12-31，82 天",
+"10:54:27 [失敗] 期貨行情：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
+"10:54:27 期交所三大法人失敗（403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown），改用 FinMind",
+"10:54:27 三大法人期貨：2026-12-31（FinMind）",
+"10:54:27 [失敗] P/C 比：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown",
+"10:54:27 [失敗] 選擇權最大未平倉：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/optDataDown",
+"10:54:27 [失敗] 前十大交易人：HTTPError 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/largeTraderFutDown",
+"10:54:28 外資現貨：2026-12-31",
+"10:54:28 融資餘額：2026-12-31",
+"10:54:28 財政部 2 年債失敗（404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv），改用 FRED",
+"10:55:58 [失敗] 美 2 年債：ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)",
+"10:56:06 [失敗] 新聞：HTTPError 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
 ]
 }
